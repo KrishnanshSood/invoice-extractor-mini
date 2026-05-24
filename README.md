@@ -32,7 +32,7 @@ Result: every field gets a confidence and a citation. In an AP automation contex
 
 ## Stack
 
-Python 3.10+ · OpenAI API · Pydantic v2 · pdfplumber
+Python 3.10+ · Ollama (Local LLM) API · Pydantic v2 · pdfplumber
 
 ## Quick start
 
@@ -43,49 +43,91 @@ cd invoice-extractor-mini
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-export OPENAI_API_KEY=sk-...
-
 python extract.py samples/invoice_1.pdf
 python extract.py samples/invoice_1.pdf --output samples/output/invoice_1.json
 ```
 
 ## Example output
 
+Real output from running on a demo invoice with `llama3.1:8b` via Ollama:
 ```json
 {
   "invoice": {
-    "vendor_name": "Acme Corp",
-    "invoice_number": "INV-2024-0042",
-    "invoice_date": "2024-03-15",
-    "due_date": "2024-04-14",
+    "vendor_name": "DEMO - Sliced Invoices",
+    "vendor_address": null,
+    "invoice_number": "INV-3337",
+    "invoice_date": "2016-01-25",
+    "due_date": "2016-01-31",
     "line_items": [
       {
-        "description": "Consulting services",
-        "quantity": "10",
-        "unit_price": "150.00",
-        "total": "1500.00"
+        "description": "Web Design",
+        "quantity": "1.00",
+        "unit_price": "85.00",
+        "total": "85.00"
       }
     ],
-    "subtotal": "1500.00",
-    "tax": "150.00",
-    "total": "1650.00",
+    "subtotal": "85.00",
+    "tax": "8.50",
+    "total": "93.50",
     "currency": "USD"
   },
   "confidences": [
     {
       "field_name": "vendor_name",
-      "confidence": 0.98,
-      "supporting_quote": "Acme Corp\n123 Main St",
-      "reason": "Vendor name appears verbatim in the document header."
+      "confidence": 1.0,
+      "supporting_quote": "DEMO - Sliced Invoices Order Number 12345",
+      "reason": "The extracted value exactly matches the source text."
+    },
+    {
+      "field_name": "vendor_address",
+      "confidence": 0.3,
+      "supporting_quote": "",
+      "reason": "No supporting evidence found in the source text for vendor address."
+    },
+    {
+      "field_name": "invoice_number",
+      "confidence": 1.0,
+      "supporting_quote": "Invoice Number INV-3337",
+      "reason": "The extracted value exactly matches the source text."
+    },
+    {
+      "field_name": "invoice_date",
+      "confidence": 0.8,
+      "supporting_quote": "January 25, 2016",
+      "reason": "The extracted value is close to the source text but has a different format."
+    },
+    {
+      "field_name": "due_date",
+      "confidence": 0.8,
+      "supporting_quote": "January 31, 2016",
+      "reason": "The extracted value is close to the source text but has a different format."
+    },
+    {
+      "field_name": "subtotal",
+      "confidence": 1.0,
+      "supporting_quote": "Sub Total $85.00",
+      "reason": "The extracted value exactly matches the source text."
     },
     {
       "field_name": "tax",
-      "confidence": 0.65,
-      "supporting_quote": "Tax: 150",
-      "reason": "Amount is present but currency was inferred from subtotal context."
+      "confidence": 1.0,
+      "supporting_quote": "Tax $8.50",
+      "reason": "The extracted value exactly matches the source text."
+    },
+    {
+      "field_name": "total",
+      "confidence": 1.0,
+      "supporting_quote": "Total $93.50",
+      "reason": "The extracted value exactly matches the source text."
+    },
+    {
+      "field_name": "currency",
+      "confidence": 0.3,
+      "supporting_quote": "",
+      "reason": "No supporting evidence found in the source text for currency."
     }
   ],
-  "overall_confidence": 0.65
+  "overall_confidence": 0.3
 }
 ```
 
