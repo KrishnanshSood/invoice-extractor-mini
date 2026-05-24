@@ -46,7 +46,7 @@ pip install -r requirements.txt
 export OPENAI_API_KEY=sk-...
 
 python extract.py samples/invoice_1.pdf
-python extract.py samples/invoice_1.pdf --output samples/outputs/invoice_1.json
+python extract.py samples/invoice_1.pdf --output samples/output/invoice_1.json
 ```
 
 ## Example output
