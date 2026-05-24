@@ -1,0 +1,1 @@
+PDF Extraction Error: Extractor failed - invoice_date not found, subtotal and total not found. Template appears to be blank/unfilled.

@@ -1,0 +1,78 @@
+{
+  "invoice": {
+    "vendor_name": "DEMO - Sliced Invoices",
+    "vendor_address": null,
+    "invoice_number": "INV-3337",
+    "invoice_date": "2016-01-25",
+    "due_date": "2016-01-31",
+    "line_items": [
+      {
+        "description": "Web Design",
+        "quantity": "1.00",
+        "unit_price": "85.00",
+        "total": "85.00"
+      }
+    ],
+    "subtotal": "85.00",
+    "tax": "8.50",
+    "total": "93.50",
+    "currency": "USD"
+  },
+  "confidences": [
+    {
+      "field_name": "vendor_name",
+      "confidence": 1.0,
+      "supporting_quote": "DEMO - Sliced Invoices Order Number 12345",
+      "reason": "The extracted value exactly matches the source text."
+    },
+    {
+      "field_name": "vendor_address",
+      "confidence": 0.3,
+      "supporting_quote": "",
+      "reason": "No supporting evidence found in the source text for vendor address."
+    },
+    {
+      "field_name": "invoice_number",
+      "confidence": 1.0,
+      "supporting_quote": "Invoice Number INV-3337",
+      "reason": "The extracted value exactly matches the source text."
+    },
+    {
+      "field_name": "invoice_date",
+      "confidence": 0.8,
+      "supporting_quote": "January 25, 2016",
+      "reason": "The extracted value is close to the source text but has a different format."
+    },
+    {
+      "field_name": "due_date",
+      "confidence": 0.8,
+      "supporting_quote": "January 31, 2016",
+      "reason": "The extracted value is close to the source text but has a different format."
+    },
+    {
+      "field_name": "subtotal",
+      "confidence": 1.0,
+      "supporting_quote": "Sub Total $85.00",
+      "reason": "The extracted value exactly matches the source text."
+    },
+    {
+      "field_name": "tax",
+      "confidence": 1.0,
+      "supporting_quote": "Tax $8.50",
+      "reason": "The extracted value exactly matches the source text."
+    },
+    {
+      "field_name": "total",
+      "confidence": 1.0,
+      "supporting_quote": "Total $93.50",
+      "reason": "The extracted value exactly matches the source text."
+    },
+    {
+      "field_name": "currency",
+      "confidence": 0.3,
+      "supporting_quote": "",
+      "reason": "No supporting evidence found in the source text for currency."
+    }
+  ],
+  "overall_confidence": 0.3
+}
