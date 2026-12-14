@@ -10,7 +10,7 @@ For each <name>.pdf this writes:
     <out>/<name>.source.txt    the text the models saw (text layer or OCR)
 and one <out>/summary.csv with:
     file, path_taken, overall_confidence, routed_to_human, seconds,
-    grounding_checked, grounding_failed, error
+    grounding_checked, grounding_failed, checks_failed, error
 
 --resume skips PDFs that already have a JSON in <out>.
 """
@@ -35,6 +35,7 @@ SUMMARY_FIELDS = [
     "seconds",
     "grounding_checked",
     "grounding_failed",
+    "checks_failed",
     "error",
 ]
 
@@ -48,6 +49,7 @@ def summary_row(r: InvoiceResult) -> dict:
         "seconds": f"{r.elapsed_seconds:.1f}",
         "grounding_checked": r.grounding.checked,
         "grounding_failed": r.grounding.failed,
+        "checks_failed": ";".join(r.checks_failed_fields),
         "error": r.error or "",
     }
 

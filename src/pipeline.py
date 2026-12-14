@@ -1,8 +1,9 @@
 """
 End-to-end processing of one invoice PDF:
 
-    PDF -> text (text layer, or OCR fallback) -> extractor -> verifier
-        -> quote grounding -> routing decision
+    PDF -> text (text layer, or OCR fallback) -> extractor
+        -> date-order repair -> verifier -> quote grounding
+        -> deterministic checks -> routing decision
 
 Every result records which text path was taken, how long it took, how many
 supporting quotes failed grounding, and whether the invoice would be
@@ -18,6 +19,7 @@ from pathlib import Path
 
 from pydantic import BaseModel
 
+from src.checks import apply_checks, normalise_dates
 from src.extractor import extract_invoice
 from src.grounding import apply_grounding
 from src.pdf_utils import extract_text
@@ -43,6 +45,8 @@ class InvoiceResult(BaseModel):
     routed_to_human: bool
     overall_confidence: float
     grounding: GroundingSummary = GroundingSummary()
+    date_corrections: list[str] = []
+    checks_failed_fields: list[str] = []
     error: str | None = None
     result: VerifiedInvoice | None = None
 
@@ -66,8 +70,10 @@ def process_invoice(
         pdf_text = extract_text(str(pdf_path))
         source, text_path = pdf_text.text, pdf_text.path
         extracted = extract_invoice(source, model=model)
+        extracted, date_notes = normalise_dates(extracted, source)
         verified = verify_invoice(extracted, source, model=model)
         verified = apply_grounding(verified, source)
+        verified = apply_checks(verified, source)
     except Exception as exc:  # noqa: BLE001 - a batch must survive one bad file
         return (
             InvoiceResult(
@@ -92,6 +98,8 @@ def process_invoice(
             routed_to_human=verified.overall_confidence < threshold,
             overall_confidence=verified.overall_confidence,
             grounding=grounding_summary(verified),
+            date_corrections=date_notes,
+            checks_failed_fields=[c.field_name for c in verified.confidences if c.check_failures],
             result=verified,
         ),
         source,

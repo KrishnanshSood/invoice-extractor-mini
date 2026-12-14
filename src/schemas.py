@@ -92,6 +92,8 @@ class FieldConfidence(BaseModel):
     grounded: bool | None = None
     grounding_note: str | None = None
     original_confidence: float | None = None
+    # Filled in by src.checks: deterministic checks that failed for this field.
+    check_failures: list[str] = []
 
 
 class VerifiedInvoice(BaseModel):
