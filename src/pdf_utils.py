@@ -13,12 +13,14 @@ materially different and must be reported separately.
 from __future__ import annotations
 
 import os
+import re
 import shutil
 from dataclasses import dataclass
 from typing import Literal
 
 import pdfplumber
 import pypdfium2 as pdfium
+from PIL import ImageFilter
 
 TextPath = Literal["text_layer", "ocr"]
 
@@ -27,6 +29,7 @@ TextPath = Literal["text_layer", "ocr"]
 # hundreds of characters.
 MIN_USABLE_CHARS = 40
 OCR_DPI = 300
+OCR_CONFIG = "--psm 6 -c preserve_interword_spaces=1"
 
 _WINDOWS_DEFAULT = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 
@@ -38,14 +41,34 @@ class PdfText:
     text_layer_chars: int
 
 
+_GAP = re.compile(r" {2,}")
+
+
+def compact_layout(text: str) -> str:
+    """Keep column structure but not the padding.
+
+    pdfplumber's layout mode pads text with spaces to mimic positions. We
+    keep a visible column gap (3 spaces) wherever there were 2 or more
+    spaces, and drop blank lines and indentation. Single spaces survive, so
+    "1 249,89" (a French-formatted number) stays distinguishable from two
+    adjacent columns "1   249,89".
+    """
+    lines = (_GAP.sub("   ", line.strip()) for line in text.splitlines())
+    return "\n".join(line for line in lines if line)
+
+
 def extract_text_layer(pdf_path: str) -> str:
-    """All text from the PDF's text layer, pages separated by a blank line."""
+    """All text from the PDF's text layer, pages separated by a blank line.
+
+    Uses pdfplumber's layout mode: without it, table columns collapse into
+    single spaces and numbers in adjacent columns run together.
+    """
     chunks: list[str] = []
     with pdfplumber.open(pdf_path) as pdf:
         for page in pdf.pages:
-            page_text = page.extract_text()
-            if page_text:
-                chunks.append(page_text)
+            page_text = page.extract_text(layout=True)
+            if page_text and page_text.strip():
+                chunks.append(compact_layout(page_text))
     return "\n\n".join(chunks)
 
 
@@ -71,7 +94,11 @@ def ocr_pdf(pdf_path: str, dpi: int = OCR_DPI) -> str:
     try:
         for page in pdf:
             image = page.render(scale=dpi / 72).to_pil().convert("L")
-            chunks.append(pytesseract.image_to_string(image, config="--psm 6").strip())
+            # A median filter removes scanner speckle before OCR. Chosen on the
+            # dev scans: word recall 0.90 (no filter) -> 0.99 (median 5, psm 6).
+            image = image.filter(ImageFilter.MedianFilter(5))
+            text = pytesseract.image_to_string(image, config=OCR_CONFIG)
+            chunks.append(compact_layout(text))
     finally:
         pdf.close()
     return "\n\n".join(c for c in chunks if c)
