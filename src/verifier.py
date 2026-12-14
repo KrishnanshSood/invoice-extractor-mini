@@ -40,7 +40,6 @@ import ollama
 
 from src.schemas import ExtractedInvoice, FieldConfidence, VerifiedInvoice
 
-
 VERIFIER_SYSTEM_PROMPT = """You are a verifier for invoice data extraction.
 
 Given an extracted invoice and the original invoice text, you assess whether
@@ -98,9 +97,7 @@ def verify_invoice(
     raw = response["message"]["content"]
     data = json.loads(raw)
 
-    confidences = [
-        FieldConfidence.model_validate(c) for c in data["confidences"]
-    ]
+    confidences = [FieldConfidence.model_validate(c) for c in data["confidences"]]
 
     # See design note #4: min, not mean. One bad field = bad invoice.
     overall = min((c.confidence for c in confidences), default=0.0)

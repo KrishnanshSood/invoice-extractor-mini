@@ -40,7 +40,11 @@ def check_ollama_available(model: str) -> None:
         models_response = ollama.list()
         # The ollama library returns objects where each model has a 'model' attribute.
         # Handle both dict-style and object-style responses across library versions.
-        raw_models = models_response.get("models", []) if isinstance(models_response, dict) else models_response.models
+        raw_models = (
+            models_response.get("models", [])
+            if isinstance(models_response, dict)
+            else models_response.models
+        )
         available_names = []
         for m in raw_models:
             # Handle dict-style: {"name": "...", "model": "..."}
@@ -114,8 +118,7 @@ def main() -> int:
         low_conf = verified.low_confidence_fields()
         if low_conf:
             print(
-                f"\nLow-confidence fields (would need human review): "
-                f"{', '.join(low_conf)}",
+                f"\nLow-confidence fields (would need human review): {', '.join(low_conf)}",
                 file=sys.stderr,
             )
             print(

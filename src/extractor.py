@@ -36,13 +36,11 @@ NOTE: Make sure Ollama is running locally before running this:
 """
 
 import json
-from typing import Optional
 
 import ollama
 from pydantic import ValidationError
 
 from src.schemas import ExtractedInvoice
-
 
 EXTRACTOR_SYSTEM_PROMPT = """You extract structured data from invoice documents.
 
@@ -71,9 +69,7 @@ def extract_invoice(
     Raises:
         ValueError: if the LLM cannot produce valid output after retries.
     """
-    schema_json = json.dumps(
-        ExtractedInvoice.model_json_schema(), indent=2
-    )
+    schema_json = json.dumps(ExtractedInvoice.model_json_schema(), indent=2)
 
     messages = [
         {"role": "system", "content": EXTRACTOR_SYSTEM_PROMPT},
@@ -87,9 +83,9 @@ def extract_invoice(
         },
     ]
 
-    last_error: Optional[str] = None
+    last_error: str | None = None
 
-    for attempt in range(max_retries + 1):
+    for _attempt in range(max_retries + 1):
         response = ollama.chat(
             model=model,
             messages=messages,
@@ -104,9 +100,7 @@ def extract_invoice(
         except (json.JSONDecodeError, ValidationError) as e:
             last_error = str(e)
             # Feed the error back so the LLM can self-correct on retry.
-            messages.append(
-                {"role": "assistant", "content": raw_output}
-            )
+            messages.append({"role": "assistant", "content": raw_output})
             messages.append(
                 {
                     "role": "user",
@@ -117,7 +111,4 @@ def extract_invoice(
                 }
             )
 
-    raise ValueError(
-        f"Extractor failed after {max_retries + 1} attempts. "
-        f"Last error: {last_error}"
-    )
+    raise ValueError(f"Extractor failed after {max_retries + 1} attempts. Last error: {last_error}")

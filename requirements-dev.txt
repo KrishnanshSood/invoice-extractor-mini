@@ -1,0 +1,8 @@
+-r requirements.txt
+# Synthetic data generation
+reportlab>=4.0
+faker>=25.0
+numpy>=1.26
+# Tests and lint
+pytest>=8.0
+ruff>=0.5
