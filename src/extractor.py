@@ -46,13 +46,38 @@ EXTRACTOR_SYSTEM_PROMPT = """You extract structured data from invoice documents.
 
 You will be given the raw text of an invoice. Return a JSON object matching
 the provided schema exactly. Do not add fields. Do not omit required fields.
+Columns in the text are separated by three or more spaces; a single space can
+be part of a number (for example "1 249,89" is one amount).
 
-Rules:
-- If a field is not present in the invoice, omit it (for optional fields) or
-  return your best inference (for required fields). Never fabricate.
-- Money values: numbers only as strings (e.g. "1500.00"), no currency symbols.
-- Dates: ISO format (YYYY-MM-DD).
-- Line items: extract every line, even if some look like subtotals or fees.
+Field rules:
+- vendor_name / vendor_address: the business that ISSUED the invoice (the
+  seller), never the customer under "Bill to", "Billed to", "Invoiced to",
+  "To", "Customer" or "Prepared for". vendor_address is the seller's full
+  postal address with every line (street, town/city, postcode), joined with
+  ", ". Phone numbers and e-mail addresses are not part of the address. If the
+  seller's postal address is not printed, use null.
+- invoice_number: only the invoice/document/bill number itself, exactly as
+  printed. Do not include labels or neighbouring values such as a customer ID.
+- invoice_date / due_date: ISO format YYYY-MM-DD. For numeric dates decide the
+  day/month order from the document: a part greater than 12 must be the day;
+  invoices in USD normally use month/day, most other countries day/month. Use
+  the same order for every date in the document. due_date is null if no due
+  date is printed (payment terms like "Net 30" alone are not a date).
+- Money and quantities: plain numbers as strings with "." as the decimal
+  point and no thousands separators or currency symbols ("1.234,56" and
+  "1 234,56" both become "1234.56"; "1,234.56" becomes "1234.56"). Copy every
+  digit exactly as printed; do not recompute or round.
+- line_items: one entry per product/service line, in order. A description
+  that wraps over several lines is ONE item; join its lines with a space.
+  Never include subtotal, tax or total rows as items.
+- subtotal: the amount before tax. tax: the total tax amount; if several tax
+  lines are printed (e.g. CGST and SGST) add them up; null if no tax line is
+  printed. total: the final amount payable.
+- currency: ISO 4217 code. Infer it from symbols and codes on the document:
+  "$" alone = USD, "A$" = AUD, "C$" = CAD, "£" = GBP, "€" = EUR, "Rs." or
+  "₹" = INR, "CHF" = CHF. A printed code ("All amounts in AUD") wins.
+- Never fabricate. If a required value is truly absent, give your best
+  reading of the document.
 
 Return ONLY a valid JSON object. No prose, no markdown, no explanations.
 """
