@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Smith, Walker and Cartwright",
+  "vendor_address": "7 Rita Cape, Gerardmouth, G26 0BN",
+  "invoice_number": "RE-36882",
+  "invoice_date": "2024-07-16",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+      "quantity": "7.5",
+      "unit_price": "828.56",
+      "total": "6214.20"
+    },
+    {
+      "description": "Courier delivery",
+      "quantity": "3.75",
+      "unit_price": "373.13",
+      "total": "1399.24"
+    },
+    {
+      "description": "Photography (half day)",
+      "quantity": "12.5",
+      "unit_price": "705.85",
+      "total": "8823.13"
+    },
+    {
+      "description": "SEO audit",
+      "quantity": "3.75",
+      "unit_price": "761.00",
+      "total": "2853.75"
+    },
+    {
+      "description": "Bookkeeping",
+      "quantity": "24",
+      "unit_price": "2179.27",
+      "total": "52302.48"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "10",
+      "unit_price": "1204.21",
+      "total": "12042.10"
+    }
+  ],
+  "subtotal": "83634.90",
+  "tax": null,
+  "total": "83634.90",
+  "currency": "GBP"
+}

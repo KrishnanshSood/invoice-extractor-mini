@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Walker Group",
+  "vendor_address": "300 Levy Circle, Williamhaven, QC R5V3P4",
+  "invoice_number": "FAC-2025-3838",
+  "invoice_date": "2025-08-30",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "Domain renewal",
+      "quantity": "1",
+      "unit_price": "1457.00",
+      "total": "1457.00"
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": "12",
+      "unit_price": "1650.20",
+      "total": "19802.40"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "3",
+      "unit_price": "405.00",
+      "total": "1215.00"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "10",
+      "unit_price": "1305.02",
+      "total": "13050.20"
+    }
+  ],
+  "subtotal": "35524.60",
+  "tax": "4618.20",
+  "total": "40142.80",
+  "currency": "CAD"
+}

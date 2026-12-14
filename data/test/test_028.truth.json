@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Lefebvre Dupont S.A.R.L.",
+  "vendor_address": "98, avenue de Carlier, 72973 Guichard-la-Forêt",
+  "invoice_number": "INV-80183",
+  "invoice_date": "2024-02-29",
+  "due_date": "2024-04-14",
+  "line_items": [
+    {
+      "description": "Payroll processing",
+      "quantity": "1",
+      "unit_price": "2168.00",
+      "total": "2168.00"
+    },
+    {
+      "description": "Data migration",
+      "quantity": "2",
+      "unit_price": "2372.00",
+      "total": "4744.00"
+    },
+    {
+      "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+      "quantity": "2.25",
+      "unit_price": "511.35",
+      "total": "1150.54"
+    },
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "4",
+      "unit_price": "2158.62",
+      "total": "8634.48"
+    }
+  ],
+  "subtotal": "16697.02",
+  "tax": "1669.70",
+  "total": "18366.72",
+  "currency": "EUR"
+}

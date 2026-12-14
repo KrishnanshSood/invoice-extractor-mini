@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Newman-Ortiz",
+  "vendor_address": "606 Rosales Camp, Jamesfort, QC R3N 7V8",
+  "invoice_number": "FAC-60151",
+  "invoice_date": "2024-01-19",
+  "due_date": "2024-03-19",
+  "line_items": [
+    {
+      "description": "Domain renewal",
+      "quantity": "12",
+      "unit_price": "508.92",
+      "total": "6107.04"
+    },
+    {
+      "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+      "quantity": "1",
+      "unit_price": "1374.00",
+      "total": "1374.00"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "0.5",
+      "unit_price": "2443.11",
+      "total": "1221.56"
+    },
+    {
+      "description": "Consulting services",
+      "quantity": "1.5",
+      "unit_price": "332.09",
+      "total": "498.14"
+    }
+  ],
+  "subtotal": "9200.74",
+  "tax": "1196.10",
+  "total": "10396.84",
+  "currency": "CAD"
+}

@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Smith-Johnson",
+  "vendor_address": "2916 Donna Mission Suite 244, Nguyenborough, KS 98900",
+  "invoice_number": "2025/295",
+  "invoice_date": "2025-06-11",
+  "due_date": "2025-07-11",
+  "line_items": [
+    {
+      "description": "UX design workshop",
+      "quantity": "4",
+      "unit_price": "2267.04",
+      "total": "9068.16"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "3",
+      "unit_price": "903.58",
+      "total": "2710.74"
+    },
+    {
+      "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+      "quantity": "2.25",
+      "unit_price": "2326.13",
+      "total": "5233.79"
+    },
+    {
+      "description": "Office chair",
+      "quantity": "2.25",
+      "unit_price": "1156.72",
+      "total": "2602.62"
+    }
+  ],
+  "subtotal": "19615.31",
+  "tax": null,
+  "total": "19615.31",
+  "currency": "USD"
+}

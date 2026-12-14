@@ -1,0 +1,25 @@
+{
+  "vendor_name": "Carter-Grimes",
+  "vendor_address": "Apt. 936 89 Bailey Crescent, Lake Olivia, NSW, 2669",
+  "invoice_number": "RE-2025-0389",
+  "invoice_date": "2025-03-10",
+  "due_date": "2025-04-09",
+  "line_items": [
+    {
+      "description": "SSL certificate",
+      "quantity": "24",
+      "unit_price": "2424.43",
+      "total": "58186.32"
+    },
+    {
+      "description": "Data migration",
+      "quantity": "1",
+      "unit_price": "1171.82",
+      "total": "1171.82"
+    }
+  ],
+  "subtotal": "59358.14",
+  "tax": "5935.81",
+  "total": "65293.95",
+  "currency": "AUD"
+}

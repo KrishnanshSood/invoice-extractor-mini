@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Berry-Bolton",
+  "vendor_address": "606 Barton Camp, Reecebury, RG98 6PU",
+  "invoice_number": "A-82026",
+  "invoice_date": "2025-08-27",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "USB-C docking station",
+      "quantity": "4",
+      "unit_price": "900.57",
+      "total": "3602.28"
+    },
+    {
+      "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+      "quantity": "2",
+      "unit_price": "2136.00",
+      "total": "4272.00"
+    },
+    {
+      "description": "Logo design",
+      "quantity": "0.5",
+      "unit_price": "1818.35",
+      "total": "909.18"
+    },
+    {
+      "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+      "quantity": "5",
+      "unit_price": "43.00",
+      "total": "215.00"
+    },
+    {
+      "description": "Courier delivery",
+      "quantity": "0.5",
+      "unit_price": "1732.15",
+      "total": "866.08"
+    }
+  ],
+  "subtotal": "9864.54",
+  "tax": "1972.91",
+  "total": "11837.45",
+  "currency": "GBP"
+}

@@ -1,0 +1,25 @@
+{
+  "vendor_name": "Seidel Möchlichen GmbH & Co. KG",
+  "vendor_address": null,
+  "invoice_number": "2025/713",
+  "invoice_date": "2025-03-21",
+  "due_date": "2025-04-04",
+  "line_items": [
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "0.5",
+      "unit_price": "639.55",
+      "total": "319.78"
+    },
+    {
+      "description": "Office chair",
+      "quantity": "1.5",
+      "unit_price": "1131.08",
+      "total": "1696.62"
+    }
+  ],
+  "subtotal": "2016.40",
+  "tax": "141.15",
+  "total": "2157.55",
+  "currency": "EUR"
+}
