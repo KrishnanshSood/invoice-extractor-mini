@@ -19,7 +19,10 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
+import subprocess
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 from src.pipeline import DEFAULT_MODEL, DEFAULT_THRESHOLD, InvoiceResult, process_invoice
@@ -49,6 +52,44 @@ def summary_row(r: InvoiceResult) -> dict:
     }
 
 
+def _git(*args: str) -> str:
+    try:
+        return subprocess.run(
+            ["git", *args],
+            capture_output=True,
+            text=True,
+            check=True,
+            cwd=Path(__file__).resolve().parent,
+        ).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return ""
+
+
+def _model_digest(model: str) -> str:
+    try:
+        import ollama
+
+        for m in ollama.list().models:
+            name = m.model or ""
+            if name == model or name.split(":")[0] == model:
+                return (m.digest or "")[:12]
+    except Exception:  # noqa: BLE001 - metadata only
+        pass
+    return ""
+
+
+def run_info(folder: Path, model: str, threshold: float) -> dict:
+    return {
+        "input_folder": folder.as_posix(),
+        "model": model,
+        "model_digest": _model_digest(model),
+        "threshold": threshold,
+        "git_commit": _git("rev-parse", "--short", "HEAD"),
+        "git_dirty": bool(_git("status", "--porcelain", "--", "src", "batch.py")),
+        "started_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    }
+
+
 def run_batch(
     folder: Path, out: Path, model: str, threshold: float, resume: bool = False
 ) -> list[InvoiceResult]:
@@ -56,6 +97,10 @@ def run_batch(
     if not pdfs:
         raise SystemExit(f"No PDFs found in {folder}")
     out.mkdir(parents=True, exist_ok=True)
+    info = run_info(folder, model, threshold)
+    info_path = out / "run_info.json"
+    if resume and info_path.exists():
+        info = json.loads(info_path.read_text(encoding="utf-8"))
     results: list[InvoiceResult] = []
     for i, pdf in enumerate(pdfs, 1):
         json_path = out / f"{pdf.stem}.json"
@@ -73,6 +118,8 @@ def run_batch(
             file=sys.stderr,
         )
 
+    info["finished_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    info_path.write_text(json.dumps(info, indent=2) + "\n", encoding="utf-8")
     with open(out / "summary.csv", "w", newline="", encoding="utf-8") as fh:
         writer = csv.DictWriter(fh, fieldnames=SUMMARY_FIELDS)
         writer.writeheader()
