@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Brun",
+  "vendor_address": "92, rue de Clément, 09132 Perrot-sur-Joubert",
+  "invoice_number": "FAC-20083",
+  "invoice_date": "2024-01-06",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "Project management",
+      "quantity": "3",
+      "unit_price": "560.09",
+      "total": "1680.27"
+    },
+    {
+      "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+      "quantity": "5",
+      "unit_price": "2303.49",
+      "total": "11517.45"
+    },
+    {
+      "description": "Bookkeeping",
+      "quantity": "5",
+      "unit_price": "164.88",
+      "total": "824.40"
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": "12",
+      "unit_price": "2262.46",
+      "total": "27149.52"
+    },
+    {
+      "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+      "quantity": "12",
+      "unit_price": "531.24",
+      "total": "6374.88"
+    },
+    {
+      "description": "Security review",
+      "quantity": "7.5",
+      "unit_price": "1223.58",
+      "total": "9176.85"
+    },
+    {
+      "description": "SEO audit",
+      "quantity": "3.75",
+      "unit_price": "1154.41",
+      "total": "4329.04"
+    }
+  ],
+  "subtotal": "61052.41",
+  "tax": "12210.48",
+  "total": "73262.89",
+  "currency": "EUR"
+}

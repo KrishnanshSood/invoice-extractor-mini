@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Nichols LLC",
+  "vendor_address": null,
+  "invoice_number": "2025/179",
+  "invoice_date": "2025-10-02",
+  "due_date": "2025-10-16",
+  "line_items": [
+    {
+      "description": "Copywriting",
+      "quantity": "12.5",
+      "unit_price": "273.97",
+      "total": "3424.63"
+    },
+    {
+      "description": "Consulting services",
+      "quantity": "24",
+      "unit_price": "1092.10",
+      "total": "26210.40"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "3.75",
+      "unit_price": "1338.30",
+      "total": "5018.63"
+    }
+  ],
+  "subtotal": "34653.66",
+  "tax": "2165.85",
+  "total": "36819.51",
+  "currency": "USD"
+}

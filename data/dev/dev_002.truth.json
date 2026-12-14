@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Baker, Walker and Powell",
+  "vendor_address": "Flat 8, Mandy Forges, Danielleborough, LA1 3GD",
+  "invoice_number": "INV91335",
+  "invoice_date": "2024-06-28",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "SEO audit",
+      "quantity": "1.5",
+      "unit_price": "660.40",
+      "total": "990.60"
+    },
+    {
+      "description": "Photography (half day)",
+      "quantity": "4",
+      "unit_price": "646.00",
+      "total": "2584.00"
+    },
+    {
+      "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+      "quantity": "10",
+      "unit_price": "1724.50",
+      "total": "17245.00"
+    },
+    {
+      "description": "Translation services",
+      "quantity": "12",
+      "unit_price": "1559.83",
+      "total": "18717.96"
+    },
+    {
+      "description": "Copywriting",
+      "quantity": "2.25",
+      "unit_price": "2348.98",
+      "total": "5285.21"
+    }
+  ],
+  "subtotal": "44822.77",
+  "tax": "8964.55",
+  "total": "53787.32",
+  "currency": "GBP"
+}

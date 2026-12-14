@@ -1,0 +1,19 @@
+{
+  "vendor_name": "Dussen van",
+  "vendor_address": "Paulo-Barth-Straße 4588, 78854 Wittenberg",
+  "invoice_number": "2024/313",
+  "invoice_date": "2024-08-05",
+  "due_date": "2024-10-04",
+  "line_items": [
+    {
+      "description": "Logo design",
+      "quantity": "24",
+      "unit_price": "633.53",
+      "total": "15204.72"
+    }
+  ],
+  "subtotal": "15204.72",
+  "tax": "1064.33",
+  "total": "16269.05",
+  "currency": "EUR"
+}

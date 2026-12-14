@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Wright, Saunders and Brown",
+  "vendor_address": "Flat 56z, Gerald Path, East Seanville, N15 7HQ",
+  "invoice_number": "A-2024-0784",
+  "invoice_date": "2024-07-05",
+  "due_date": "2024-07-12",
+  "line_items": [
+    {
+      "description": "UX design workshop",
+      "quantity": "2.25",
+      "unit_price": "1676.96",
+      "total": "3773.16"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "1",
+      "unit_price": "1805.75",
+      "total": "1805.75"
+    },
+    {
+      "description": "Copywriting",
+      "quantity": "5",
+      "unit_price": "2101.28",
+      "total": "10506.40"
+    },
+    {
+      "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+      "quantity": "10",
+      "unit_price": "1959.76",
+      "total": "19597.60"
+    },
+    {
+      "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+      "quantity": "4",
+      "unit_price": "2424.00",
+      "total": "9696.00"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "24",
+      "unit_price": "279.86",
+      "total": "6716.64"
+    }
+  ],
+  "subtotal": "52095.55",
+  "tax": "10419.11",
+  "total": "62514.66",
+  "currency": "GBP"
+}

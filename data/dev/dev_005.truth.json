@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Gude",
+  "vendor_address": "Gilda-Paffrath-Platz 6473, 14321 Pirmasens",
+  "invoice_number": "2024/196",
+  "invoice_date": "2024-06-17",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+      "quantity": "12.5",
+      "unit_price": "2160.47",
+      "total": "27005.88"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "1",
+      "unit_price": "1193.29",
+      "total": "1193.29"
+    },
+    {
+      "description": "Security review",
+      "quantity": "1",
+      "unit_price": "2238.94",
+      "total": "2238.94"
+    },
+    {
+      "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+      "quantity": "10",
+      "unit_price": "1031.21",
+      "total": "10312.10"
+    },
+    {
+      "description": "Photography (half day)",
+      "quantity": "10",
+      "unit_price": "711.87",
+      "total": "7118.70"
+    }
+  ],
+  "subtotal": "47868.91",
+  "tax": "3350.82",
+  "total": "51219.73",
+  "currency": "EUR"
+}

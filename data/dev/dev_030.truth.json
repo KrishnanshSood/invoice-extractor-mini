@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Robinson, Jones and Hernandez",
+  "vendor_address": "15 Seth Steps, Lake William, QLD, 2627",
+  "invoice_number": "2024/806",
+  "invoice_date": "2024-01-14",
+  "due_date": "2024-02-28",
+  "line_items": [
+    {
+      "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+      "quantity": "1",
+      "unit_price": "1065.46",
+      "total": "1065.46"
+    },
+    {
+      "description": "SEO audit",
+      "quantity": "1",
+      "unit_price": "1149.39",
+      "total": "1149.39"
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": "3.75",
+      "unit_price": "374.75",
+      "total": "1405.31"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "10",
+      "unit_price": "370.30",
+      "total": "3703.00"
+    },
+    {
+      "description": "Logo design",
+      "quantity": "2.25",
+      "unit_price": "1159.00",
+      "total": "2607.75"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "12",
+      "unit_price": "2100.55",
+      "total": "25206.60"
+    },
+    {
+      "description": "Project management",
+      "quantity": "3",
+      "unit_price": "594.67",
+      "total": "1784.01"
+    }
+  ],
+  "subtotal": "36921.52",
+  "tax": "3692.15",
+  "total": "40613.67",
+  "currency": "AUD"
+}

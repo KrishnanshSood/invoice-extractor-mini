@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Ramirez LLC",
+  "vendor_address": "Suite 473 18 Sanchez Formation, North Alexis, VIC, 0879",
+  "invoice_number": "FAC-61816",
+  "invoice_date": "2024-08-28",
+  "due_date": "2024-09-11",
+  "line_items": [
+    {
+      "description": "Network switch 24-port",
+      "quantity": "3",
+      "unit_price": "317.86",
+      "total": "953.58"
+    },
+    {
+      "description": "Data migration",
+      "quantity": "1",
+      "unit_price": "1179.81",
+      "total": "1179.81"
+    },
+    {
+      "description": "SEO audit",
+      "quantity": "24",
+      "unit_price": "123.57",
+      "total": "2965.68"
+    },
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "2.25",
+      "unit_price": "1011.77",
+      "total": "2276.48"
+    },
+    {
+      "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+      "quantity": "1.5",
+      "unit_price": "716.56",
+      "total": "1074.84"
+    },
+    {
+      "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+      "quantity": "24",
+      "unit_price": "1545.64",
+      "total": "37095.36"
+    }
+  ],
+  "subtotal": "45545.75",
+  "tax": "4554.58",
+  "total": "50100.33",
+  "currency": "AUD"
+}

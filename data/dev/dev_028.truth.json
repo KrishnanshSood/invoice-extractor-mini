@@ -1,0 +1,61 @@
+{
+  "vendor_name": "Rousset",
+  "vendor_address": null,
+  "invoice_number": "FAC-2025-2036",
+  "invoice_date": "2025-01-02",
+  "due_date": "2025-01-09",
+  "line_items": [
+    {
+      "description": "Courier delivery",
+      "quantity": "1",
+      "unit_price": "355.46",
+      "total": "355.46"
+    },
+    {
+      "description": "SSL certificate",
+      "quantity": "1",
+      "unit_price": "1431.52",
+      "total": "1431.52"
+    },
+    {
+      "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+      "quantity": "24",
+      "unit_price": "2164.37",
+      "total": "51944.88"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "5",
+      "unit_price": "2243.94",
+      "total": "11219.70"
+    },
+    {
+      "description": "Onsite support visit",
+      "quantity": "4",
+      "unit_price": "2327.67",
+      "total": "9310.68"
+    },
+    {
+      "description": "SEO audit",
+      "quantity": "1",
+      "unit_price": "251.00",
+      "total": "251.00"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "3",
+      "unit_price": "48.05",
+      "total": "144.15"
+    },
+    {
+      "description": "Onsite support visit - phase 8",
+      "quantity": "0.5",
+      "unit_price": "897.00",
+      "total": "448.50"
+    }
+  ],
+  "subtotal": "75105.89",
+  "tax": "15021.18",
+  "total": "90127.07",
+  "currency": "EUR"
+}

@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Lebon et Fils",
+  "vendor_address": "rue Élisabeth Gauthier, 44914 Sainte Maryse",
+  "invoice_number": "2024/502",
+  "invoice_date": "2024-05-26",
+  "due_date": "2024-07-10",
+  "line_items": [
+    {
+      "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+      "quantity": "1.5",
+      "unit_price": "2023.95",
+      "total": "3035.93"
+    },
+    {
+      "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan - phase 2",
+      "quantity": "12.5",
+      "unit_price": "165.54",
+      "total": "2069.25"
+    },
+    {
+      "description": "Onsite support visit",
+      "quantity": "0.5",
+      "unit_price": "1459.23",
+      "total": "729.62"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "3.75",
+      "unit_price": "2193.50",
+      "total": "8225.63"
+    },
+    {
+      "description": "Monitor 27 inch - phase 5",
+      "quantity": "1.5",
+      "unit_price": "1479.30",
+      "total": "2218.95"
+    }
+  ],
+  "subtotal": "16279.38",
+  "tax": "3255.88",
+  "total": "19535.26",
+  "currency": "EUR"
+}

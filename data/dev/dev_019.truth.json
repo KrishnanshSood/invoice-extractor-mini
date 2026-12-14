@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Rose Fliegner AG",
+  "vendor_address": "Bolzmannallee 865, 78428 Borna",
+  "invoice_number": "2025/197",
+  "invoice_date": "2025-07-14",
+  "due_date": "2025-09-12",
+  "line_items": [
+    {
+      "description": "Courier delivery",
+      "quantity": "3.75",
+      "unit_price": "2065.71",
+      "total": "7746.41"
+    },
+    {
+      "description": "Consulting services",
+      "quantity": "3",
+      "unit_price": "1223.63",
+      "total": "3670.89"
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": "12",
+      "unit_price": "1611.00",
+      "total": "19332.00"
+    },
+    {
+      "description": "UX design workshop",
+      "quantity": "12",
+      "unit_price": "190.00",
+      "total": "2280.00"
+    },
+    {
+      "description": "Project management",
+      "quantity": "1.5",
+      "unit_price": "1381.20",
+      "total": "2071.80"
+    },
+    {
+      "description": "Logo design",
+      "quantity": "1",
+      "unit_price": "1811.00",
+      "total": "1811.00"
+    }
+  ],
+  "subtotal": "36912.10",
+  "tax": null,
+  "total": "36912.10",
+  "currency": "EUR"
+}

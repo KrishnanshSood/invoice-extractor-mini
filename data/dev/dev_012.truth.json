@@ -1,0 +1,61 @@
+{
+  "vendor_name": "Rojas PLC",
+  "vendor_address": "24561 Amy Spurs, Stevenborough, KY 89507",
+  "invoice_number": "#73087",
+  "invoice_date": "2025-08-22",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+      "quantity": "1",
+      "unit_price": "1370.42",
+      "total": "1370.42"
+    },
+    {
+      "description": "SEO audit",
+      "quantity": "0.5",
+      "unit_price": "327.00",
+      "total": "163.50"
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": "4",
+      "unit_price": "2017.00",
+      "total": "8068.00"
+    },
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "1",
+      "unit_price": "2460.00",
+      "total": "2460.00"
+    },
+    {
+      "description": "UX design workshop",
+      "quantity": "1",
+      "unit_price": "2303.00",
+      "total": "2303.00"
+    },
+    {
+      "description": "SSL certificate",
+      "quantity": "1",
+      "unit_price": "2350.84",
+      "total": "2350.84"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "1",
+      "unit_price": "2042.37",
+      "total": "2042.37"
+    },
+    {
+      "description": "Courier delivery",
+      "quantity": "2",
+      "unit_price": "846.32",
+      "total": "1692.64"
+    }
+  ],
+  "subtotal": "20450.77",
+  "tax": "1687.19",
+  "total": "22137.96",
+  "currency": "USD"
+}

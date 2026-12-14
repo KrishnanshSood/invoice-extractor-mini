@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Boone, Kerr and Ryan",
+  "vendor_address": "83934 Schwartz Forest Suite 714, East Christopher, YT J4V7N7",
+  "invoice_number": "#64450",
+  "invoice_date": "2025-09-18",
+  "due_date": "2025-11-17",
+  "line_items": [
+    {
+      "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+      "quantity": "0.5",
+      "unit_price": "2395.00",
+      "total": "1197.50"
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": "3.75",
+      "unit_price": "2069.00",
+      "total": "7758.75"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "3",
+      "unit_price": "2322.01",
+      "total": "6966.03"
+    },
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "1",
+      "unit_price": "1299.00",
+      "total": "1299.00"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "1",
+      "unit_price": "1638.68",
+      "total": "1638.68"
+    },
+    {
+      "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+      "quantity": "3",
+      "unit_price": "1320.82",
+      "total": "3962.46"
+    },
+    {
+      "description": "Office chair",
+      "quantity": "7.5",
+      "unit_price": "585.64",
+      "total": "4392.30"
+    }
+  ],
+  "subtotal": "27214.72",
+  "tax": "3537.91",
+  "total": "30752.63",
+  "currency": "CAD"
+}

@@ -1,0 +1,19 @@
+{
+  "vendor_name": "Rüegg GmbH",
+  "vendor_address": null,
+  "invoice_number": "2024-2598",
+  "invoice_date": "2024-09-12",
+  "due_date": "2024-10-27",
+  "line_items": [
+    {
+      "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+      "quantity": "1",
+      "unit_price": "1758.00",
+      "total": "1758.00"
+    }
+  ],
+  "subtotal": "1758.00",
+  "tax": null,
+  "total": "1758.00",
+  "currency": "CHF"
+}
