@@ -30,6 +30,23 @@ from decimal import Decimal
 
 from pydantic import BaseModel, Field
 
+# The fields the verifier scores and the evaluation compares. line_items is
+# scored as a whole.
+CANONICAL_FIELDS = [
+    "vendor_name",
+    "vendor_address",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "line_items",
+    "subtotal",
+    "tax",
+    "total",
+    "currency",
+]
+
+MISSING_ASSESSMENT_REASON = "verifier returned no assessment for this field"
+
 
 class LineItem(BaseModel):
     """A single line on an invoice (one product/service)."""
@@ -71,6 +88,10 @@ class FieldConfidence(BaseModel):
     confidence: float = Field(ge=0.0, le=1.0)
     supporting_quote: str | None = None
     reason: str
+    # Filled in by src.grounding after the verifier runs.
+    grounded: bool | None = None
+    grounding_note: str | None = None
+    original_confidence: float | None = None
 
 
 class VerifiedInvoice(BaseModel):

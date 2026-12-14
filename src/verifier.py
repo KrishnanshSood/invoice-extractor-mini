@@ -37,8 +37,15 @@ NOTE: Make sure Ollama is running locally:
 import json
 
 import ollama
+from pydantic import ValidationError
 
-from src.schemas import ExtractedInvoice, FieldConfidence, VerifiedInvoice
+from src.schemas import (
+    CANONICAL_FIELDS,
+    MISSING_ASSESSMENT_REASON,
+    ExtractedInvoice,
+    FieldConfidence,
+    VerifiedInvoice,
+)
 
 VERIFIER_SYSTEM_PROMPT = """You are a verifier for invoice data extraction.
 
@@ -63,10 +70,31 @@ Return ONLY a valid JSON object with a "confidences" array.
 """
 
 
+def normalise_confidences(confidences: list[FieldConfidence]) -> list[FieldConfidence]:
+    """One assessment per canonical field, in canonical order.
+
+    A field the verifier did not assess gets confidence 0: silence is not
+    evidence. Duplicates keep the first assessment; unknown names are dropped.
+    """
+    by_name: dict[str, FieldConfidence] = {}
+    for c in confidences:
+        by_name.setdefault(c.field_name, c)
+    return [
+        by_name.get(name)
+        or FieldConfidence(
+            field_name=name,
+            confidence=0.0,
+            supporting_quote=None,
+            reason=MISSING_ASSESSMENT_REASON,
+        )
+        for name in CANONICAL_FIELDS
+    ]
+
+
 def verify_invoice(
     extracted: ExtractedInvoice,
     pdf_text: str,
-    model: str = "llama3",
+    model: str = "llama3.1",
 ) -> VerifiedInvoice:
     """
     Score each field in the extracted invoice for confidence,
@@ -97,7 +125,13 @@ def verify_invoice(
     raw = response["message"]["content"]
     data = json.loads(raw)
 
-    confidences = [FieldConfidence.model_validate(c) for c in data["confidences"]]
+    parsed: list[FieldConfidence] = []
+    for item in data.get("confidences", []) if isinstance(data, dict) else []:
+        try:
+            parsed.append(FieldConfidence.model_validate(item))
+        except ValidationError:
+            continue  # malformed assessment -> treated as missing (confidence 0)
+    confidences = normalise_confidences(parsed)
 
     # See design note #4: min, not mean. One bad field = bad invoice.
     overall = min((c.confidence for c in confidences), default=0.0)
