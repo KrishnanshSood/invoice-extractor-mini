@@ -4,7 +4,9 @@ CLI entry point (Ollama version).
 Usage:
     python extract.py <invoice.pdf>
     python extract.py <invoice.pdf> --output result.json
-    python extract.py <invoice.pdf> --model llama3
+    python extract.py <invoice.pdf> --model llama3.1
+
+For a folder of invoices use batch.py.
 
 Design choices:
 
@@ -29,9 +31,7 @@ import sys
 
 import ollama
 
-from src.extractor import extract_invoice
-from src.pdf_utils import extract_text_from_pdf
-from src.verifier import verify_invoice
+from src.pipeline import DEFAULT_MODEL, DEFAULT_THRESHOLD, process_invoice
 
 
 def check_ollama_available(model: str) -> None:
@@ -85,8 +85,14 @@ def main() -> int:
     )
     parser.add_argument(
         "--model",
-        default="llama3",
-        help="Ollama model to use (default: llama3)",
+        default=DEFAULT_MODEL,
+        help=f"Ollama model to use (default: {DEFAULT_MODEL})",
+    )
+    parser.add_argument(
+        "--threshold",
+        type=float,
+        default=DEFAULT_THRESHOLD,
+        help="Every field must reach this confidence to auto-approve",
     )
     args = parser.parse_args()
 
@@ -94,43 +100,37 @@ def main() -> int:
         print(f"Error: file not found: {args.pdf_path}", file=sys.stderr)
         return 1
 
-    # check_ollama_available(args.model)
+    check_ollama_available(args.model)
 
-    try:
-        print(f"Reading PDF: {args.pdf_path}", file=sys.stderr)
-        pdf_text = extract_text_from_pdf(args.pdf_path)
+    print(f"Processing: {args.pdf_path}", file=sys.stderr)
+    result, _source = process_invoice(args.pdf_path, model=args.model, threshold=args.threshold)
+    output_json = result.model_dump_json(indent=2)
+    if args.output:
+        with open(args.output, "w", encoding="utf-8") as f:
+            f.write(output_json + "\n")
+        print(f"Wrote output to {args.output}", file=sys.stderr)
+    else:
+        print(output_json)
 
-        print("Running extractor...", file=sys.stderr)
-        extracted = extract_invoice(pdf_text, model=args.model)
-
-        print("Running verifier...", file=sys.stderr)
-        verified = verify_invoice(extracted, pdf_text, model=args.model)
-
-        output_json = verified.model_dump_json(indent=2)
-
-        if args.output:
-            with open(args.output, "w") as f:
-                f.write(output_json)
-            print(f"Wrote output to {args.output}", file=sys.stderr)
-        else:
-            print(output_json)
-
-        low_conf = verified.low_confidence_fields()
-        if low_conf:
-            print(
-                f"\nLow-confidence fields (would need human review): {', '.join(low_conf)}",
-                file=sys.stderr,
-            )
-            print(
-                f"Overall confidence: {verified.overall_confidence:.2f}",
-                file=sys.stderr,
-            )
-
-        return 0
-
-    except Exception as e:
-        print(f"Error: {e}", file=sys.stderr)
+    if result.error:
+        print(f"Error: {result.error}", file=sys.stderr)
         return 1
+    print(
+        f"Text path: {result.text_path} | overall confidence "
+        f"{result.overall_confidence:.2f} | "
+        f"{'sent to human review' if result.routed_to_human else 'auto-approved'}",
+        file=sys.stderr,
+    )
+    low = result.result.low_confidence_fields(args.threshold) if result.result else []
+    if low:
+        print(f"Low-confidence fields: {', '.join(low)}", file=sys.stderr)
+    if result.grounding.failed:
+        print(
+            f"Quotes not found in source (confidence set to 0): "
+            f"{', '.join(result.grounding.failed_fields)}",
+            file=sys.stderr,
+        )
+    return 0
 
 
 if __name__ == "__main__":
