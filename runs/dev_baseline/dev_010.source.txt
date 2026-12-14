@@ -1,0 +1,20 @@
+Boone, Kerr and Ryan Invoice
+Apt. 839 473 Maddox Broadway, Jamesland, WA, 4537
+Tel (03).6631.6743
+BILLED TO INVOICE NUMBER CUSTOMER ID
+Pearson PLC 2024-4479 C70723
+63/16 Smith Pass
+East Michael, ACT, 2975 DATE OF ISSUE
+18 March 2024
+Item Rate Qty Line Total
+Website maintenance A$1,663.00 3 A$4,989.00
+UX design workshop A$1,020.30 5 A$5,101.50
+Annual software licence renewal for the project management suite, 25 A$1,235.91 12.5 A$15,448.88
+named seats, billed upfront for the period of twelve months
+Annual software licence renewal for the project management suite, 25 A$294.00 1.5 A$441.00
+named seats, billed upfront for the period of twelve months - phase 4
+Subtotal A$25,980.38
+GST (10%) A$2,598.04
+Amount Due A$28,578.42
+All-amounts in AUD
+Terms: Net 30. Thank you for your business.

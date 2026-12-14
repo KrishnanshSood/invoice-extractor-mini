@@ -1,0 +1,155 @@
+{
+  "file": "dev_023.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 36.33,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 1,
+    "failed_fields": [
+      "vendor_address"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Hermann GmbH & Co. KG",
+      "vendor_address": "Annekatrin-Juncken-Platz 34, 06979 Husum",
+      "invoice_number": "2025-6907",
+      "invoice_date": "2025-09-29",
+      "due_date": "2025-10-29",
+      "line_items": [
+        {
+          "description": "Copywriting",
+          "quantity": "2.25",
+          "unit_price": "275.74",
+          "total": "620.42"
+        },
+        {
+          "description": "Printer toner cartridge",
+          "quantity": "24",
+          "unit_price": "858.90",
+          "total": "20613.60"
+        },
+        {
+          "description": "Cloud hosting (monthly)",
+          "quantity": "2",
+          "unit_price": "1614.71",
+          "total": "3229.42"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "12",
+          "unit_price": "779.00",
+          "total": "9348.00"
+        },
+        {
+          "description": "Training session",
+          "quantity": "2",
+          "unit_price": "1497.17",
+          "total": "2989.34"
+        }
+      ],
+      "subtotal": "36805.78",
+      "tax": "2576.40",
+      "total": "39382.18",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "From: Hermann GmbH & Co. KG",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "Annekatrin-Juncken-Platz 34, 06979 Husum",
+        "reason": "The extracted value exactly matches the source text, except for the company name which is not present in the source.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice no : 2025-6907",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.8,
+        "supporting_quote": "Issued : 29.09.2025",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.8,
+        "supporting_quote": "Due : 29.10.2025",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.6,
+        "supporting_quote": "Copywriting 2,25 275,74 620,42\nPrinter toner cartridge 24 858,90 20.613,60\nCloud hosting (monthly) 2 1.614,71 3.229,42\nBookkeeping 12 779,00 9.348,00\nTraining session 2 1.497,17 2.994,34",
+        "reason": "The extracted values are close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "Subtotal 36.805,78",
+        "reason": "The extracted value exactly matches the source text, except for the formatting.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "MwSt. (7%) 2.576,40",
+        "reason": "The extracted value exactly matches the source text, except for the formatting.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "Total EUR 39.382,18",
+        "reason": "The extracted value exactly matches the source text, except for the formatting.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Total EUR",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

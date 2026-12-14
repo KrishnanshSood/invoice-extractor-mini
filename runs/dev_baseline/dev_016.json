@@ -1,0 +1,129 @@
+{
+  "file": "dev_016.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 20.88,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "SAHOTA-AHUJA",
+      "vendor_address": "15/05, Andra Path, Phusro-0624 12",
+      "invoice_number": "A-2025-0868",
+      "invoice_date": "2025-07-30",
+      "due_date": "2025-08-06",
+      "line_items": [
+        {
+          "description": "Photography (half day)",
+          "quantity": "10",
+          "unit_price": "883.00",
+          "total": "8830.00"
+        }
+      ],
+      "subtotal": "8830.00",
+      "tax": null,
+      "total": "8830.00",
+      "currency": "INR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "SAHOTA-AHUJA",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "15/05, Andra Path, Phusro-0624 12",
+        "reason": "The extracted value exactly matches the source text, with minor formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Number A-2025-0868",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.8,
+        "supporting_quote": "Warrior-Sathe Invoice date 30-07-2025",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.8,
+        "supporting_quote": "Payment due by 06-08-2025",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.6,
+        "supporting_quote": "Photography (half day) 10x Rs.883.00 Rs.8,830.00",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Sub-total Rs.8,830.00",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Total payable Rs.8,830.00",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "All amounts in INR",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

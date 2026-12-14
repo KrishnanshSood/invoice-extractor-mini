@@ -1,0 +1,131 @@
+{
+  "file": "dev_026.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 18.54,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "invoice_number"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Smith Group",
+      "vendor_address": "0049 Hayley Road, Morganland, FL 62047",
+      "invoice_number": "BILLED TO INVOICE NUMBER CUSTOMER ID",
+      "invoice_date": "2025-09-25",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Website maintenance",
+          "quantity": "4",
+          "unit_price": "938.18",
+          "total": "3752.72"
+        }
+      ],
+      "subtotal": "3752.72",
+      "tax": "262.69",
+      "total": "4015.41",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Smith Group Invoice",
+        "reason": "The vendor name exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 1.0,
+        "supporting_quote": "0049 Hayley Road, Morganland, FL 62047",
+        "reason": "The vendor address exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No invoice number is provided in the source text.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Sep 25, 2025",
+        "reason": "The invoice date exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No due date is provided in the source text.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "Website maintenance $938.18 4 $3,752.72",
+        "reason": "The line item description and total match the source text, but the quantity and unit price are not explicitly mentioned.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "$3,752.72",
+        "reason": "The subtotal exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "$262.69",
+        "reason": "The tax amount exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "$4,015.41",
+        "reason": "The total amount exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.6,
+        "supporting_quote": "Tel 001-461-440-3538x133",
+        "reason": "The currency is not explicitly mentioned in the source text, but it is implied to be USD based on the phone number format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

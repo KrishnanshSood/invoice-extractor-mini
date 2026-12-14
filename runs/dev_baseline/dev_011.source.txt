@@ -1,0 +1,15 @@
+TAX INVOICE
+Invoice no : RE-88795
+Issued : 27 Mar 2024
+Due : 11 May 2024
+Terms : Net 45
+To: Handa-Sodhi
+66/316, Modi Chowk, Bhubaneswar 466361
+From: Hayer, Zacharia and Parmer
+----------------------------------------------------------------------------------------
+DESCRIPTION QTY PRICE AMOUNT
+----------------------------------------------------------------------------------------
+USB-C docking station 7.5 227.52 1,706.40
+----------------------------------------------------------------------------------------
+Subtotal 1,706.40
+Total INR 1,706.40

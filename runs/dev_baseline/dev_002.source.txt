@@ -1,0 +1,19 @@
+Baker, Walker and Powell Invoice
+Flat 8, Mandy Forges, Danielleborough, LA1 3GD
+accounts@moran-owen.info
+BILLED TO INVOICE NUMBER CUSTOMER ID
+Smith-James INV91335 C97153
+6 Rogers Creek
+Rosieview DATE OF ISSUE
+TN63 1RS 28/06/2024
+Item Rate Qty Line Total
+SEO audit £660.40 1.5 £990.60
+Photography (half day) £646.00 4 £2,584.00
+Migration of legacy customer database to managed cloud instance with £1,724.50 10 £17,245.00
+validation scripts and rollback plan
+Translation services £1,559.83 12 £18,717.96
+Copywriting £2,348.98 2.25 £5,285.21
+Subtotal £44,822.77
+VAT (20%) £8,964.55
+Amount Due £53,787.32
+Terms: Net 45. Thank you for your business.

@@ -1,0 +1,21 @@
+INVOICE
+Marks, Mckay and Jones
+99722 Joanna Plaza Suite 212
+Matthewland, AB T5B6J2 Invoice #: INV-11408
+Tel 1-224-736-1853 Date: August 23, 2025
+accounts@valdez-clay.com Due Date: August 30, 2025
+BILL TO
+Schultz PLC
+3473 Cook Dale
+Michaelstad, NS B2K4X3
+Description Qty Unit Price Amount
+Payroll processing 1 2,398.26 2,398.26
+SEO audit 3 2,248.00 6,744.00
+Project management 0.5 1,484.17 742.09
+Monitor 27 inch 5 1,017.85 5,089.25
+Subtotal C$14,973.60
+HST (13%) C$1,946.57
+TOTAL C$16,920.17
+All amounts in CAD
+Payment terms: Net 7
+Bank account: 31-2731-781621

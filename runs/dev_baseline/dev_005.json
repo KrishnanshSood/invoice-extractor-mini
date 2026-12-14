@@ -1,0 +1,153 @@
+{
+  "file": "dev_005.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 18.4,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Gude",
+      "vendor_address": "Gilda-Paffrath-Platz 6473, 14321 Pirmasens",
+      "invoice_number": "2024/196",
+      "invoice_date": "2024-06-17",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "12.5",
+          "unit_price": "2160.47",
+          "total": "27005.88"
+        },
+        {
+          "description": "Printer toner cartridge",
+          "quantity": "1",
+          "unit_price": "1193.29",
+          "total": "1193.29"
+        },
+        {
+          "description": "Security review",
+          "quantity": "1",
+          "unit_price": "2238.94",
+          "total": "2238.94"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+          "quantity": "10",
+          "unit_price": "1031.21",
+          "total": "10312.10"
+        },
+        {
+          "description": "Photography (half day)",
+          "quantity": "10",
+          "unit_price": "711.87",
+          "total": "7118.70"
+        }
+      ],
+      "subtotal": "47868.91",
+      "tax": "3350.82",
+      "total": "51219.73",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Gude",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.8,
+        "supporting_quote": "Gilda-Paffrath-Platz 6473",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice #: 2024/196",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.6,
+        "supporting_quote": "Date: 17.06.2024",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off (e.g., day/month vs. month/day).",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "Migration of legacy customer database to managed cloud instance 12,5 2.160,47 27.005,88",
+        "reason": "The extracted values are close to the source text, but the formatting is slightly off (e.g., quantity and price formatting).",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal 47.868,91 €",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "MwSt. (7%) 3.350,82 €",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "TOTAL 51.219,73 €",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal 47.868,91 €",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

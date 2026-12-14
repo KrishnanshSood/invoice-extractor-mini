@@ -1,0 +1,156 @@
+{
+  "file": "dev_021.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 26.18,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 2,
+    "failed_fields": [
+      "vendor_address",
+      "currency"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Knowles, Walker and Griffiths",
+      "vendor_address": "Studio 99, Henry Lodge, M8 1NN",
+      "invoice_number": "#1728",
+      "invoice_date": "2024-04-16",
+      "due_date": "2024-05-31",
+      "line_items": [
+        {
+          "description": "Office chair",
+          "quantity": "5",
+          "unit_price": "896.00",
+          "total": "4480.00"
+        },
+        {
+          "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+          "quantity": "12.5",
+          "unit_price": "403.00",
+          "total": "5037.50"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "7.5",
+          "unit_price": "1754.96",
+          "total": "13162.20"
+        },
+        {
+          "description": "Website maintenance",
+          "quantity": "24",
+          "unit_price": "2027.58",
+          "total": "48661.92"
+        },
+        {
+          "description": "Translation services",
+          "quantity": "24",
+          "unit_price": "265.90",
+          "total": "6381.60"
+        }
+      ],
+      "subtotal": "77723.22",
+      "tax": "15544.64",
+      "total": "93267.86",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Knowles, Walker and Griffiths",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "Studio 99, Henry Lodge, M8 1NN",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.8
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "#1728",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.6,
+        "supporting_quote": "16 April 2024",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.6,
+        "supporting_quote": "31 May 2024",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "Office chair 5 896.00 4,480.00\nDiscovery and requirements workshop with finance stakeholders, 12.5 403.00 5,037.50\nincluding written summary of findings and recommendations\nCopywriting 7.5 1,754.96 13,162.20\nWebsite maintenance 24 2,027.58 48,661.92\nTranslation services 24 265.90 6,381.60",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "£77,723.22",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "£15,544.64",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "£93,267.86",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "file": "dev_030.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 26.21,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 1,
+    "failed_fields": [
+      "line_items"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Robinson, Jones and Hernandez",
+      "vendor_address": "15 Seth Steps, Lake William, QLD, 2627",
+      "invoice_number": "Lane LLC 2024/806 C89217",
+      "invoice_date": "2024-01-14",
+      "due_date": "2024-02-28",
+      "line_items": [
+        {
+          "description": "Annual software licence renewal for the project management suite, named seats, billed upfront for the period of twelve months",
+          "quantity": "1",
+          "unit_price": "1065.46",
+          "total": "1065.46"
+        },
+        {
+          "description": "SEO audit",
+          "quantity": "1",
+          "unit_price": "1149.39",
+          "total": "1149.39"
+        },
+        {
+          "description": "USB-C docking station",
+          "quantity": "3.75",
+          "unit_price": "374.75",
+          "total": "1405.31"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "10",
+          "unit_price": "370.30",
+          "total": "3703.00"
+        },
+        {
+          "description": "Logo design",
+          "quantity": "2.25",
+          "unit_price": "1159.00",
+          "total": "2607.75"
+        },
+        {
+          "description": "Laptop stand",
+          "quantity": "12",
+          "unit_price": "2100.55",
+          "total": "25206.60"
+        },
+        {
+          "description": "Project management",
+          "quantity": "3",
+          "unit_price": "594.67",
+          "total": "1784.01"
+        }
+      ],
+      "subtotal": "36921.52",
+      "tax": "3692.15",
+      "total": "40613.67",
+      "currency": "AUD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Robinson, Jones and Hernandez Invoice",
+        "reason": "The vendor name exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "15 Seth Steps, Lake William, QLD, 2627",
+        "reason": "The vendor address exactly matches the invoice body.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Lane LLC 2024/806 C89217",
+        "reason": "The invoice number exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.6,
+        "supporting_quote": "14/01/2024",
+        "reason": "The invoice date is close but in a different format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.8,
+        "supporting_quote": "28/02/2024",
+        "reason": "The due date is close but in a different format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": "Annual software licence renewal for the project management suite, named seats, billed upfront for the period of twelve months",
+        "reason": "The line items are mostly correct but some formatting is off.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.8
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "A$36,921.52",
+        "reason": "The subtotal exactly matches the invoice body.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "A$3,692.15",
+        "reason": "The tax amount exactly matches the invoice body.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "A$40,613.67",
+        "reason": "The total amount exactly matches the invoice body.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "All amounts in AUD",
+        "reason": "The currency exactly matches the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}
