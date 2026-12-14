@@ -28,7 +28,7 @@ def test_quote_not_found_or_empty():
     assert quote_in_source("2024-09-05", SOURCE) == (False, "quote not found in source text")
     assert quote_in_source("", SOURCE) == (False, "no supporting quote given")
     assert quote_in_source(None, SOURCE)[0] is False
-    assert quote_in_source(" £ ", SOURCE)[0] is False
+    assert quote_in_source(" ¥ ", SOURCE)[0] is False  # symbol not printed
 
 
 def _verified(confs):
@@ -93,3 +93,10 @@ def test_normalise_confidences_orders_and_dedupes():
     assert [c.field_name for c in out][-2:] == ["total", "currency"]
     assert len(out) == 10
     assert next(c for c in out if c.field_name == "total").confidence == 0.9
+
+
+def test_multiline_quote_and_bare_symbol():
+    assert quote_in_source("ACME Supplies Ltd\nOffice chair      2", SOURCE)[0]
+    assert quote_in_source("£", SOURCE)[0]
+    assert not quote_in_source("€", SOURCE)[0]
+    assert not quote_in_source("ACME Supplies Ltd, Leeds", SOURCE)[0]

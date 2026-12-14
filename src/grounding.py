@@ -12,6 +12,9 @@ Matching is a normalised substring test. Both quote and source are:
   - stripped of currency symbols ($ £ € ¥ ₹),
   - stripped of all whitespace (line breaks and column gaps in PDF text and
     OCR output rarely survive in a quote exactly).
+A quote spanning several lines is also accepted when every one of its lines
+is found on its own (the lines may not be adjacent in the extracted text). A
+quote that is only a currency symbol is accepted if that symbol is printed.
 
 Fields whose extracted value is null are not checked: there is nothing to
 quote for an absent field. Fields the verifier did not assess at all already
@@ -41,9 +44,16 @@ def quote_in_source(quote: str | None, source: str) -> tuple[bool, str]:
         return False, "no supporting quote given"
     q = normalise(quote)
     if not q:
+        # A bare currency symbol is valid evidence for the currency field.
+        if quote.strip() in source:
+            return True, "currency symbol found in source"
         return False, "quote is only whitespace or currency symbols"
-    if q in normalise(source):
+    src = normalise(source)
+    if q in src:
         return True, "quote found in source"
+    lines = [normalise(line) for line in quote.splitlines() if normalise(line)]
+    if len(lines) > 1 and all(line in src for line in lines):
+        return True, "each line of the quote found in source"
     return False, "quote not found in source text"
 
 

@@ -47,24 +47,43 @@ from src.schemas import (
     VerifiedInvoice,
 )
 
-VERIFIER_SYSTEM_PROMPT = """You are a verifier for invoice data extraction.
+VERIFIER_SYSTEM_PROMPT = """You are a strict verifier for invoice data extraction.
 
-Given an extracted invoice and the original invoice text, you assess whether
-each extracted field is correct by finding supporting evidence in the source.
+Given the original invoice text and an extracted invoice, check every field
+against the source and say how confident you are that the extracted value is
+exactly right. A wrong value that you score highly causes a wrong payment, so
+be sceptical: look for the value yourself and compare digit by digit.
 
-For each field, return:
-- field_name: the name of the field being verified
-- confidence (0.0 to 1.0): how confident you are that the extracted value is correct
-- supporting_quote: the exact text from the source that supports the value
-  (use empty string if you cannot find supporting text)
-- reason: one sentence explaining your confidence
+For each field return:
+- field_name
+- confidence (0.0 to 1.0) that the extracted value is exactly correct
+- supporting_quote: ONE line copied character-for-character from the source
+  that shows the value (at most about 80 characters). Copy it; do not
+  reformat dates or numbers, do not join several lines. Use "" only when the
+  field is absent from the document.
+- reason: one sentence
 
-Rules:
-- If the extracted value EXACTLY matches what's in the source → confidence 0.9-1.0
-- If the value is close but slightly off (e.g., formatting) → 0.6-0.8
-- If you cannot find ANY supporting evidence → 0.0-0.3
-- Never give 1.0 unless you found an exact quote
-- supporting_quote must be a verbatim substring of the source text
+How to score:
+- Value found in the source and matches exactly (after converting the date
+  to ISO or the number to plain digits) -> 0.9 to 1.0.
+- Plausible but you had to guess (ambiguous day/month order, unclear which
+  party is the seller, text looks garbled by OCR) -> 0.4 to 0.7.
+- Value differs from the source, or you cannot find it -> 0.0 to 0.3.
+- Extracted value is null AND the document does not print that field: this
+  is CORRECT, so give confidence 0.95 with an empty quote, e.g.
+  {"field_name": "due_date", "confidence": 0.95, "supporting_quote": "",
+   "reason": "No due date is printed on the invoice."}
+- Extracted value is null but the document does print the field -> 0.0.
+
+Field notes:
+- vendor_name/vendor_address must belong to the seller, not the customer
+  ("Bill to", "Invoiced to", "Customer"...). The address must include all of
+  the seller's address lines; quote just one of those lines.
+- currency: quote the line with the invoice total exactly as printed,
+  including its currency symbol or code.
+- line_items: quote the first item's line. Check that the number of items and
+  every quantity, unit price and line total match the source.
+- tax: if several tax lines are printed, the value should be their sum.
 
 Return ONLY a valid JSON object with a "confidences" array.
 """
