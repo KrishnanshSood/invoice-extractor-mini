@@ -60,7 +60,7 @@ Return ONLY a valid JSON object. No prose, no markdown, no explanations.
 
 def extract_invoice(
     pdf_text: str,
-    model: str = "llama3",
+    model: str = "llama3.1",
     max_retries: int = 2,
 ) -> ExtractedInvoice:
     """
