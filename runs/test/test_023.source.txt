@@ -1,0 +1,21 @@
+Collins-Wright
+C
+6881 Underwood Gardens Suite 781
+Lindsaystad, PA 55265
+Tel +1-572-509-8375x539
+Statement   / Invoice
+Invoice No   Issue Date   Due Date   Customer ID
+INV2025-2175   05/04/2025   05/18/2025   C50494
+Account: Villa Ltd, 43270 Heather Valleys, Matthewberg, FL 96133
+#   Description   Hours/Qty   Rate   Amount
+1   Project management   1.5   328.00   492.00
+2   Bookkeeping   2   827.01   1,654.02
+3   Copywriting   1.5   1,000.78 1,501.17
+4   Monitor 27 inch   12   903.74   10,844.88
+5   Office chair   12.5   409.00   5,112.50
+6   SEO audit   1   535.55   535.55
+7   Training session   1   952.00   952.00
+Total before tax   $21,092.12
+Sales Tax (6.25%)   $1,318.26
+Balance Due   $22,410.38
+Remit to account 78-9958-944613 within net 14 days.

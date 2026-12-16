@@ -1,0 +1,160 @@
+{
+  "file": "test_005.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 20.57,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Imbert",
+      "vendor_address": "73, avenue Pichon 57136 Germain-sur-Mer",
+      "invoice_number": "2024/557",
+      "invoice_date": "2024-01-10",
+      "due_date": "2024-02-09",
+      "line_items": [
+        {
+          "description": "Bookkeeping",
+          "quantity": "24",
+          "unit_price": "622.45",
+          "total": "14938.80"
+        },
+        {
+          "description": "Laptop stand",
+          "quantity": "24",
+          "unit_price": "2037.23",
+          "total": "48893.52"
+        },
+        {
+          "description": "Onsite support visit",
+          "quantity": "12",
+          "unit_price": "1406.00",
+          "total": "16872.00"
+        },
+        {
+          "description": "Photography (half day)",
+          "quantity": "2",
+          "unit_price": "2439.23",
+          "total": "4878.46"
+        }
+      ],
+      "subtotal": "85582.78",
+      "tax": "8558.28",
+      "total": "94141.06",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Imbert",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "73, avenue Pichon",
+        "reason": "Address lines match, but only one line is quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "2024/557",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "10/01/2024",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "09/02/2024",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 1.0,
+        "supporting_quote": "G6085   Bookkeeping   24   622,45   14 938,80",
+        "reason": "All items match, including quantity, unit price, and total.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "85 582,78 €",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "8 558,28 €",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "94 141,06 €",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "€",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "currency symbol found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

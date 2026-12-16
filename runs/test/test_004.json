@@ -1,0 +1,175 @@
+{
+  "file": "test_004.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 19.79,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 2,
+    "failed_fields": [
+      "vendor_address",
+      "line_items"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 5: 5 x 1732.15 = 8660.75, not 866.08"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Berry-Bolton",
+      "vendor_address": "Pew iteteer, Smith, Smith and Jones Flat 2 lan Light A-82026 L15 3HS",
+      "invoice_number": "Markburgh",
+      "invoice_date": "2025-08-27",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "potest isnsinonrpnpeenoeioaripeeens neice pte en",
+          "quantity": "4",
+          "unit_price": "900.57",
+          "total": "3602.28"
+        },
+        {
+          "description": "Discovery and requirements workshop with finance stakeholders. including written summary of findings and recommendations",
+          "quantity": "2",
+          "unit_price": "2136.00",
+          "total": "4272.00"
+        },
+        {
+          "description": "Logo design",
+          "quantity": "0.5",
+          "unit_price": "1818.35",
+          "total": "909.18"
+        },
+        {
+          "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+          "quantity": "5",
+          "unit_price": "43.00",
+          "total": "215.00"
+        },
+        {
+          "description": "Courier delivery",
+          "quantity": "5",
+          "unit_price": "1732.15",
+          "total": "866.08"
+        }
+      ],
+      "subtotal": "9864.54",
+      "tax": "1972.91",
+      "total": "11837.45",
+      "currency": "GBP"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Berry-Bolton",
+        "reason": "No vendor address is printed on the invoice, but the vendor name is.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "The extracted address is incorrect and does not match any line from the invoice.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.9,
+        "supporting_quote": "REFERENCE   Markburgh",
+        "reason": "The invoice number is found in the source and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "27 Aug 2025",
+        "reason": "The invoice date is found in the source and matches exactly after converting to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "The due date is not printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "The extracted line items are incorrect and do not match any line from the invoice.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0,
+        "check_failures": [
+          "item 5: 5 x 1732.15 = 8660.75, not 866.08"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "Subtotal   £9,864.54",
+        "reason": "The subtotal is found in the source and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "VAT (20%)   £1,972.91",
+        "reason": "The tax amount is found in the source and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "Total due   £11,837.45",
+        "reason": "The total amount is found in the source and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.9,
+        "supporting_quote": "Subtotal   £9,864.54",
+        "reason": "The currency is found in the source and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

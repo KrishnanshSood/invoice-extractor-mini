@@ -1,0 +1,28 @@
+Document No.   Document date
+SUPPLIER
+Dominguez, Park and Francis   BL38382   October 23, 2024
+3011 Jones Center Suite 658
+Due   Currency
+Jamesview, WY 03436
+Tel 001-553-703-5868x3852   November 06, 2024 USD
+INVOICE
+CUSTOMER   CUSTOMER NO.
+Hutchinson, Marshall and Gordon   C30056
+367 Alvarado Hills
+Adamstown, MA 48444
+PAYMENT TERMS
+Net 14
+Art. no. Description   Quantity Unit price Net amount
+N3872   Emergency call-out for server room power fault outside business hours, engineer 10 836.99 8,369.90
+time and parts
+H3749   Bookkeeping   24   2,012.86 48,308.64
+F9519   Payroll processing   2   1,878.79 3,757.58
+T823   Cloud hosting (monthly)   7.5   2,428.00 18,210.00
+F552   Cloud hosting (monthly) - phase 5   24   2,488.95 59,734.80
+B5721   Migration of legacy customer database to managed cloud instance with validation 3.75 2,197.45 8,240.44
+scripts and rollback plan
+B6275   SSL certificate   4   1,184.60 4,738.40
+Net total   $155,359.76
+Sales Tax (8.25%)   $12,487.18
+Gross total   $167,846.94
+Bank details: 18-3628-936606

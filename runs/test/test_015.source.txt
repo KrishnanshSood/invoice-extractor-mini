@@ -1,0 +1,24 @@
+Trujillo Inc
+T
+3813 Mcdonald Camp
+Katelynfort, IA 85753
+accounts@horn.org
+Statement   / Invoice
+Invoice No   Issue Date   Due Date   Customer ID
+73208   01/22/2024   02/21/2024   C81739
+Account: Jones Group, 83006 Deborah Parkways, Hurstfurt, OK 64405
+#   Description   Hours/Qty   Rate   Amount
+1   Discovery and requirements workshop with finance stakeholders, including 3.75 883.34 3,312.53
+written summary of findings and recommendations
+2   Courier delivery   5   1,662.00 8,310.00
+3   Copywriting   1   1,939.70 1,939.70
+4   Design and print of trade show banners (2 x roll-up, 1 x backdrop), 2.25 1,182.53 2,660.69
+delivered to venue
+5   Migration of legacy customer database to managed cloud instance with 5 1,077.00 5,385.00
+validation scripts and rollback plan
+6   Training session   12   1,068.01 12,816.12
+7   Consulting services   5   943.77   4,718.85
+8   Laptop stand   1   1,446.72 1,446.72
+Total before tax   $40,589.61
+Balance Due   $40,589.61
+Remit to account 45-1110-535933 within net 30 days.

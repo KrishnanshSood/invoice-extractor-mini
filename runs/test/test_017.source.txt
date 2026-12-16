@@ -1,0 +1,22 @@
+Document No.   Document date
+SUPPLIER
+Seidel Möchlichen GmbH & Co. KG   2025/713   21.03.2025
+Tel 02670 834777
+Due   Currency
+accounts@bien.com
+04.04.2025   EUR
+INVOICE
+CUSTOMER   CUSTOMER NO.
+Kramer GbR   C96481
+Silke-Gutknecht-Gasse 42/73
+45344 Mittweida
+PAYMENT TERMS
+Net 14
+Art. no. Description   Quantity Unit price Net amount
+N2749   Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered 0,5 639,55 319,78
+to venue
+T4640   Office chair   1,5   1.131,08   1.696,62
+Net total   2.016,40 €
+MwSt. (7%)   141,15 €
+Gross total   2.157,55 €
+Bank details: 73-5954-796399

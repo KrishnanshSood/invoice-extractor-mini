@@ -1,0 +1,160 @@
+{
+  "file": "test_026.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 18.84,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Didier SA",
+      "vendor_address": "10, rue de Mahe, 49106 Leclercq",
+      "invoice_number": "RE-2025-4066",
+      "invoice_date": "2025-07-27",
+      "due_date": "2025-08-26",
+      "line_items": [
+        {
+          "description": "Project management",
+          "quantity": "2",
+          "unit_price": "967.07",
+          "total": "1934.14"
+        },
+        {
+          "description": "Network switch 24-port",
+          "quantity": "0.5",
+          "unit_price": "80.77",
+          "total": "40.39"
+        },
+        {
+          "description": "Project management - phase 3",
+          "quantity": "12",
+          "unit_price": "2350.57",
+          "total": "28206.84"
+        },
+        {
+          "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+          "quantity": "24",
+          "unit_price": "666.79",
+          "total": "16002.96"
+        }
+      ],
+      "subtotal": "46184.33",
+      "tax": "4618.43",
+      "total": "50802.76",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Didier SA",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "10, rue de Mahe",
+        "reason": "Address found in the source invoice text, but only one line is quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Bill No.   RE-2025-4066",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Issued   27/07/2025",
+        "reason": "Exact match in the source invoice text, date converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "Pay by   26/08/2025",
+        "reason": "Exact match in the source invoice text, date converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 1.0,
+        "supporting_quote": "2 @ 967,07   1 934,14",
+        "reason": "All line items match the source invoice text, including quantities, unit prices, and line totals.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Items total   46 184,33",
+        "reason": "Exact match in the source invoice text, number converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "TVA (10%)   4 618,43",
+        "reason": "Exact match in the source invoice text, number converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (EUR)   50 802,76 €",
+        "reason": "Exact match in the source invoice text, number and currency converted to plain digits and ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (EUR)   50 802,76 €",
+        "reason": "Exact match in the source invoice text, currency symbol included.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

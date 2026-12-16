@@ -1,0 +1,1851 @@
+{
+  "split": "test",
+  "test_set_sha256": "eb62d7fb2fc33d7b1575e595806937c724d337c74c4c2b36141e7a0df89e9fa0",
+  "groups": {
+    "all": {
+      "n_invoices": 33,
+      "processing_errors": 0,
+      "per_field_accuracy": {
+        "vendor_name": {
+          "k": 30,
+          "n": 33,
+          "rate": 0.9090909090909091,
+          "ci95": [
+            0.7643,
+            0.9686
+          ]
+        },
+        "vendor_address": {
+          "k": 23,
+          "n": 33,
+          "rate": 0.696969696969697,
+          "ci95": [
+            0.5266,
+            0.8262
+          ]
+        },
+        "invoice_number": {
+          "k": 29,
+          "n": 33,
+          "rate": 0.8787878787878788,
+          "ci95": [
+            0.7267,
+            0.9518
+          ]
+        },
+        "invoice_date": {
+          "k": 32,
+          "n": 33,
+          "rate": 0.9696969696969697,
+          "ci95": [
+            0.8468,
+            0.9946
+          ]
+        },
+        "due_date": {
+          "k": 30,
+          "n": 33,
+          "rate": 0.9090909090909091,
+          "ci95": [
+            0.7643,
+            0.9686
+          ]
+        },
+        "line_items": {
+          "k": 18,
+          "n": 33,
+          "rate": 0.5454545454545454,
+          "ci95": [
+            0.3799,
+            0.7016
+          ]
+        },
+        "subtotal": {
+          "k": 33,
+          "n": 33,
+          "rate": 1.0,
+          "ci95": [
+            0.8957,
+            1.0
+          ]
+        },
+        "tax": {
+          "k": 32,
+          "n": 33,
+          "rate": 0.9696969696969697,
+          "ci95": [
+            0.8468,
+            0.9946
+          ]
+        },
+        "total": {
+          "k": 32,
+          "n": 33,
+          "rate": 0.9696969696969697,
+          "ci95": [
+            0.8468,
+            0.9946
+          ]
+        },
+        "currency": {
+          "k": 33,
+          "n": 33,
+          "rate": 1.0,
+          "ci95": [
+            0.8957,
+            1.0
+          ]
+        }
+      },
+      "field_accuracy_overall": {
+        "k": 292,
+        "n": 330,
+        "rate": 0.8848484848484849,
+        "ci95": [
+          0.8459,
+          0.9149
+        ]
+      },
+      "invoice_accuracy": {
+        "k": 14,
+        "n": 33,
+        "rate": 0.42424242424242425,
+        "ci95": [
+          0.2724,
+          0.5919
+        ]
+      },
+      "thresholds": {
+        "0.7": {
+          "auto_approved": 9,
+          "sent_to_human": 24,
+          "coverage": {
+            "k": 9,
+            "n": 33,
+            "rate": 0.2727272727272727,
+            "ci95": [
+              0.1507,
+              0.4422
+            ]
+          },
+          "precision": {
+            "k": 8,
+            "n": 9,
+            "rate": 0.8888888888888888,
+            "ci95": [
+              0.565,
+              0.9801
+            ]
+          },
+          "auto_approved_with_error": 1,
+          "wrong_fields": 38,
+          "errors_caught": 25,
+          "errors_missed": 13,
+          "catch_rate": {
+            "k": 25,
+            "n": 38,
+            "rate": 0.6578947368421053,
+            "ci95": [
+              0.4989,
+              0.7879
+            ]
+          },
+          "correct_fields_flagged": 16
+        },
+        "0.8": {
+          "auto_approved": 9,
+          "sent_to_human": 24,
+          "coverage": {
+            "k": 9,
+            "n": 33,
+            "rate": 0.2727272727272727,
+            "ci95": [
+              0.1507,
+              0.4422
+            ]
+          },
+          "precision": {
+            "k": 8,
+            "n": 9,
+            "rate": 0.8888888888888888,
+            "ci95": [
+              0.565,
+              0.9801
+            ]
+          },
+          "auto_approved_with_error": 1,
+          "wrong_fields": 38,
+          "errors_caught": 25,
+          "errors_missed": 13,
+          "catch_rate": {
+            "k": 25,
+            "n": 38,
+            "rate": 0.6578947368421053,
+            "ci95": [
+              0.4989,
+              0.7879
+            ]
+          },
+          "correct_fields_flagged": 16
+        },
+        "0.9": {
+          "auto_approved": 9,
+          "sent_to_human": 24,
+          "coverage": {
+            "k": 9,
+            "n": 33,
+            "rate": 0.2727272727272727,
+            "ci95": [
+              0.1507,
+              0.4422
+            ]
+          },
+          "precision": {
+            "k": 8,
+            "n": 9,
+            "rate": 0.8888888888888888,
+            "ci95": [
+              0.565,
+              0.9801
+            ]
+          },
+          "auto_approved_with_error": 1,
+          "wrong_fields": 38,
+          "errors_caught": 25,
+          "errors_missed": 13,
+          "catch_rate": {
+            "k": 25,
+            "n": 38,
+            "rate": 0.6578947368421053,
+            "ci95": [
+              0.4989,
+              0.7879
+            ]
+          },
+          "correct_fields_flagged": 16
+        }
+      },
+      "grounding": {
+        "quotes_checked": 317,
+        "quotes_not_found": 15,
+        "rate": 0.0473186119873817,
+        "invoices_affected": 12,
+        "by_field": {
+          "vendor_address": 6,
+          "line_items": 3,
+          "tax": 2,
+          "total": 1,
+          "vendor_name": 1,
+          "due_date": 1,
+          "invoice_number": 1
+        },
+        "zeroed_fields_that_were_wrong": 9,
+        "zeroed_fields_that_were_correct": 6,
+        "strict_exact_substring": {
+          "quotes_checked": 317,
+          "quotes_not_found": 21,
+          "rate": 0.06624605678233439
+        }
+      },
+      "tampering": {
+        "n_tampered": 3,
+        "flagged_by_arithmetic_check": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.4385,
+            1.0
+          ]
+        },
+        "clean_invoices_flagged": {
+          "k": 11,
+          "n": 30,
+          "rate": 0.36666666666666664,
+          "ci95": [
+            0.2187,
+            0.5449
+          ]
+        },
+        "clean_flagged_amounts_correct": 0,
+        "sent_to_human": {
+          "0.7": {
+            "k": 3,
+            "n": 3,
+            "rate": 1.0,
+            "ci95": [
+              0.4385,
+              1.0
+            ]
+          },
+          "0.8": {
+            "k": 3,
+            "n": 3,
+            "rate": 1.0,
+            "ci95": [
+              0.4385,
+              1.0
+            ]
+          },
+          "0.9": {
+            "k": 3,
+            "n": 3,
+            "rate": 1.0,
+            "ci95": [
+              0.4385,
+              1.0
+            ]
+          }
+        },
+        "by_invoice": [
+          {
+            "id": "test_031",
+            "kind": "text",
+            "tamper_type": "items_vs_subtotal",
+            "arithmetic_flag": true,
+            "min_confidence": 0.5,
+            "error": null
+          },
+          {
+            "id": "test_032",
+            "kind": "scanned",
+            "tamper_type": "subtotal_tax_total",
+            "arithmetic_flag": true,
+            "min_confidence": 0.0,
+            "error": null
+          },
+          {
+            "id": "test_033",
+            "kind": "text",
+            "tamper_type": "items_vs_subtotal",
+            "arithmetic_flag": true,
+            "min_confidence": 0.5,
+            "error": null
+          }
+        ]
+      },
+      "mean_seconds_per_invoice": 20.243939393939392
+    },
+    "text": {
+      "n_invoices": 22,
+      "processing_errors": 0,
+      "per_field_accuracy": {
+        "vendor_name": {
+          "k": 22,
+          "n": 22,
+          "rate": 1.0,
+          "ci95": [
+            0.8513,
+            1.0
+          ]
+        },
+        "vendor_address": {
+          "k": 17,
+          "n": 22,
+          "rate": 0.7727272727272727,
+          "ci95": [
+            0.5656,
+            0.8988
+          ]
+        },
+        "invoice_number": {
+          "k": 21,
+          "n": 22,
+          "rate": 0.9545454545454546,
+          "ci95": [
+            0.782,
+            0.9919
+          ]
+        },
+        "invoice_date": {
+          "k": 22,
+          "n": 22,
+          "rate": 1.0,
+          "ci95": [
+            0.8513,
+            1.0
+          ]
+        },
+        "due_date": {
+          "k": 21,
+          "n": 22,
+          "rate": 0.9545454545454546,
+          "ci95": [
+            0.782,
+            0.9919
+          ]
+        },
+        "line_items": {
+          "k": 14,
+          "n": 22,
+          "rate": 0.6363636363636364,
+          "ci95": [
+            0.4295,
+            0.8027
+          ]
+        },
+        "subtotal": {
+          "k": 22,
+          "n": 22,
+          "rate": 1.0,
+          "ci95": [
+            0.8513,
+            1.0
+          ]
+        },
+        "tax": {
+          "k": 21,
+          "n": 22,
+          "rate": 0.9545454545454546,
+          "ci95": [
+            0.782,
+            0.9919
+          ]
+        },
+        "total": {
+          "k": 22,
+          "n": 22,
+          "rate": 1.0,
+          "ci95": [
+            0.8513,
+            1.0
+          ]
+        },
+        "currency": {
+          "k": 22,
+          "n": 22,
+          "rate": 1.0,
+          "ci95": [
+            0.8513,
+            1.0
+          ]
+        }
+      },
+      "field_accuracy_overall": {
+        "k": 204,
+        "n": 220,
+        "rate": 0.9272727272727272,
+        "ci95": [
+          0.8851,
+          0.9547
+        ]
+      },
+      "invoice_accuracy": {
+        "k": 11,
+        "n": 22,
+        "rate": 0.5,
+        "ci95": [
+          0.3072,
+          0.6928
+        ]
+      },
+      "thresholds": {
+        "0.7": {
+          "auto_approved": 6,
+          "sent_to_human": 16,
+          "coverage": {
+            "k": 6,
+            "n": 22,
+            "rate": 0.2727272727272727,
+            "ci95": [
+              0.1315,
+              0.4815
+            ]
+          },
+          "precision": {
+            "k": 6,
+            "n": 6,
+            "rate": 1.0,
+            "ci95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "auto_approved_with_error": 0,
+          "wrong_fields": 16,
+          "errors_caught": 13,
+          "errors_missed": 3,
+          "catch_rate": {
+            "k": 13,
+            "n": 16,
+            "rate": 0.8125,
+            "ci95": [
+              0.5699,
+              0.9341
+            ]
+          },
+          "correct_fields_flagged": 8
+        },
+        "0.8": {
+          "auto_approved": 6,
+          "sent_to_human": 16,
+          "coverage": {
+            "k": 6,
+            "n": 22,
+            "rate": 0.2727272727272727,
+            "ci95": [
+              0.1315,
+              0.4815
+            ]
+          },
+          "precision": {
+            "k": 6,
+            "n": 6,
+            "rate": 1.0,
+            "ci95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "auto_approved_with_error": 0,
+          "wrong_fields": 16,
+          "errors_caught": 13,
+          "errors_missed": 3,
+          "catch_rate": {
+            "k": 13,
+            "n": 16,
+            "rate": 0.8125,
+            "ci95": [
+              0.5699,
+              0.9341
+            ]
+          },
+          "correct_fields_flagged": 8
+        },
+        "0.9": {
+          "auto_approved": 6,
+          "sent_to_human": 16,
+          "coverage": {
+            "k": 6,
+            "n": 22,
+            "rate": 0.2727272727272727,
+            "ci95": [
+              0.1315,
+              0.4815
+            ]
+          },
+          "precision": {
+            "k": 6,
+            "n": 6,
+            "rate": 1.0,
+            "ci95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "auto_approved_with_error": 0,
+          "wrong_fields": 16,
+          "errors_caught": 13,
+          "errors_missed": 3,
+          "catch_rate": {
+            "k": 13,
+            "n": 16,
+            "rate": 0.8125,
+            "ci95": [
+              0.5699,
+              0.9341
+            ]
+          },
+          "correct_fields_flagged": 8
+        }
+      },
+      "grounding": {
+        "quotes_checked": 215,
+        "quotes_not_found": 8,
+        "rate": 0.037209302325581395,
+        "invoices_affected": 6,
+        "by_field": {
+          "vendor_address": 3,
+          "tax": 2,
+          "line_items": 1,
+          "total": 1,
+          "due_date": 1
+        },
+        "zeroed_fields_that_were_wrong": 3,
+        "zeroed_fields_that_were_correct": 5,
+        "strict_exact_substring": {
+          "quotes_checked": 215,
+          "quotes_not_found": 9,
+          "rate": 0.04186046511627907
+        }
+      },
+      "tampering": {
+        "n_tampered": 2,
+        "flagged_by_arithmetic_check": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "clean_invoices_flagged": {
+          "k": 7,
+          "n": 20,
+          "rate": 0.35,
+          "ci95": [
+            0.1812,
+            0.5671
+          ]
+        },
+        "clean_flagged_amounts_correct": 0,
+        "sent_to_human": {
+          "0.7": {
+            "k": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.3424,
+              1.0
+            ]
+          },
+          "0.8": {
+            "k": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.3424,
+              1.0
+            ]
+          },
+          "0.9": {
+            "k": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.3424,
+              1.0
+            ]
+          }
+        },
+        "by_invoice": [
+          {
+            "id": "test_031",
+            "kind": "text",
+            "tamper_type": "items_vs_subtotal",
+            "arithmetic_flag": true,
+            "min_confidence": 0.5,
+            "error": null
+          },
+          {
+            "id": "test_033",
+            "kind": "text",
+            "tamper_type": "items_vs_subtotal",
+            "arithmetic_flag": true,
+            "min_confidence": 0.5,
+            "error": null
+          }
+        ]
+      },
+      "mean_seconds_per_invoice": 19.56772727272727
+    },
+    "scanned": {
+      "n_invoices": 11,
+      "processing_errors": 0,
+      "per_field_accuracy": {
+        "vendor_name": {
+          "k": 8,
+          "n": 11,
+          "rate": 0.7272727272727273,
+          "ci95": [
+            0.4343,
+            0.9025
+          ]
+        },
+        "vendor_address": {
+          "k": 6,
+          "n": 11,
+          "rate": 0.5454545454545454,
+          "ci95": [
+            0.2801,
+            0.7873
+          ]
+        },
+        "invoice_number": {
+          "k": 8,
+          "n": 11,
+          "rate": 0.7272727272727273,
+          "ci95": [
+            0.4343,
+            0.9025
+          ]
+        },
+        "invoice_date": {
+          "k": 10,
+          "n": 11,
+          "rate": 0.9090909090909091,
+          "ci95": [
+            0.6226,
+            0.9838
+          ]
+        },
+        "due_date": {
+          "k": 9,
+          "n": 11,
+          "rate": 0.8181818181818182,
+          "ci95": [
+            0.523,
+            0.9486
+          ]
+        },
+        "line_items": {
+          "k": 4,
+          "n": 11,
+          "rate": 0.36363636363636365,
+          "ci95": [
+            0.1517,
+            0.6462
+          ]
+        },
+        "subtotal": {
+          "k": 11,
+          "n": 11,
+          "rate": 1.0,
+          "ci95": [
+            0.7412,
+            1.0
+          ]
+        },
+        "tax": {
+          "k": 11,
+          "n": 11,
+          "rate": 1.0,
+          "ci95": [
+            0.7412,
+            1.0
+          ]
+        },
+        "total": {
+          "k": 10,
+          "n": 11,
+          "rate": 0.9090909090909091,
+          "ci95": [
+            0.6226,
+            0.9838
+          ]
+        },
+        "currency": {
+          "k": 11,
+          "n": 11,
+          "rate": 1.0,
+          "ci95": [
+            0.7412,
+            1.0
+          ]
+        }
+      },
+      "field_accuracy_overall": {
+        "k": 88,
+        "n": 110,
+        "rate": 0.8,
+        "ci95": [
+          0.7157,
+          0.864
+        ]
+      },
+      "invoice_accuracy": {
+        "k": 3,
+        "n": 11,
+        "rate": 0.2727272727272727,
+        "ci95": [
+          0.0975,
+          0.5657
+        ]
+      },
+      "thresholds": {
+        "0.7": {
+          "auto_approved": 3,
+          "sent_to_human": 8,
+          "coverage": {
+            "k": 3,
+            "n": 11,
+            "rate": 0.2727272727272727,
+            "ci95": [
+              0.0975,
+              0.5657
+            ]
+          },
+          "precision": {
+            "k": 2,
+            "n": 3,
+            "rate": 0.6666666666666666,
+            "ci95": [
+              0.2077,
+              0.9385
+            ]
+          },
+          "auto_approved_with_error": 1,
+          "wrong_fields": 22,
+          "errors_caught": 12,
+          "errors_missed": 10,
+          "catch_rate": {
+            "k": 12,
+            "n": 22,
+            "rate": 0.5454545454545454,
+            "ci95": [
+              0.3466,
+              0.7308
+            ]
+          },
+          "correct_fields_flagged": 8
+        },
+        "0.8": {
+          "auto_approved": 3,
+          "sent_to_human": 8,
+          "coverage": {
+            "k": 3,
+            "n": 11,
+            "rate": 0.2727272727272727,
+            "ci95": [
+              0.0975,
+              0.5657
+            ]
+          },
+          "precision": {
+            "k": 2,
+            "n": 3,
+            "rate": 0.6666666666666666,
+            "ci95": [
+              0.2077,
+              0.9385
+            ]
+          },
+          "auto_approved_with_error": 1,
+          "wrong_fields": 22,
+          "errors_caught": 12,
+          "errors_missed": 10,
+          "catch_rate": {
+            "k": 12,
+            "n": 22,
+            "rate": 0.5454545454545454,
+            "ci95": [
+              0.3466,
+              0.7308
+            ]
+          },
+          "correct_fields_flagged": 8
+        },
+        "0.9": {
+          "auto_approved": 3,
+          "sent_to_human": 8,
+          "coverage": {
+            "k": 3,
+            "n": 11,
+            "rate": 0.2727272727272727,
+            "ci95": [
+              0.0975,
+              0.5657
+            ]
+          },
+          "precision": {
+            "k": 2,
+            "n": 3,
+            "rate": 0.6666666666666666,
+            "ci95": [
+              0.2077,
+              0.9385
+            ]
+          },
+          "auto_approved_with_error": 1,
+          "wrong_fields": 22,
+          "errors_caught": 12,
+          "errors_missed": 10,
+          "catch_rate": {
+            "k": 12,
+            "n": 22,
+            "rate": 0.5454545454545454,
+            "ci95": [
+              0.3466,
+              0.7308
+            ]
+          },
+          "correct_fields_flagged": 8
+        }
+      },
+      "grounding": {
+        "quotes_checked": 102,
+        "quotes_not_found": 7,
+        "rate": 0.06862745098039216,
+        "invoices_affected": 6,
+        "by_field": {
+          "vendor_address": 3,
+          "line_items": 2,
+          "vendor_name": 1,
+          "invoice_number": 1
+        },
+        "zeroed_fields_that_were_wrong": 6,
+        "zeroed_fields_that_were_correct": 1,
+        "strict_exact_substring": {
+          "quotes_checked": 102,
+          "quotes_not_found": 12,
+          "rate": 0.11764705882352941
+        }
+      },
+      "tampering": {
+        "n_tampered": 1,
+        "flagged_by_arithmetic_check": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.2065,
+            1.0
+          ]
+        },
+        "clean_invoices_flagged": {
+          "k": 4,
+          "n": 10,
+          "rate": 0.4,
+          "ci95": [
+            0.1682,
+            0.6873
+          ]
+        },
+        "clean_flagged_amounts_correct": 0,
+        "sent_to_human": {
+          "0.7": {
+            "k": 1,
+            "n": 1,
+            "rate": 1.0,
+            "ci95": [
+              0.2065,
+              1.0
+            ]
+          },
+          "0.8": {
+            "k": 1,
+            "n": 1,
+            "rate": 1.0,
+            "ci95": [
+              0.2065,
+              1.0
+            ]
+          },
+          "0.9": {
+            "k": 1,
+            "n": 1,
+            "rate": 1.0,
+            "ci95": [
+              0.2065,
+              1.0
+            ]
+          }
+        },
+        "by_invoice": [
+          {
+            "id": "test_032",
+            "kind": "scanned",
+            "tamper_type": "subtotal_tax_total",
+            "arithmetic_flag": true,
+            "min_confidence": 0.0,
+            "error": null
+          }
+        ]
+      },
+      "mean_seconds_per_invoice": 21.596363636363638
+    }
+  },
+  "missed_errors": [
+    {
+      "id": "test_019",
+      "kind": "scanned",
+      "field": "line_items",
+      "confidence": 0.9,
+      "predicted": "UX design workshop SOS 2 Re Ala a ee Sede See Y   ES eh pa OF OS oon Nee A   fal Bod OPO t Nac OER cade   PSSA Pacts RT Tee | 24 x 1316.43 = 31594.32",
+      "expected": "UX design workshop | 24 x 1316.43 = 31594.32",
+      "detail": "1 items could not be matched by description",
+      "quote": "1   UX design workshop   24   1.316,43   31.594,32",
+      "reason": "First item's line matches, but quantity and unit price are not checked for all items.",
+      "invoice_auto_approved": true
+    },
+    {
+      "id": "test_020",
+      "kind": "text",
+      "field": "invoice_number",
+      "confidence": 1.0,
+      "predicted": "054",
+      "expected": "94033",
+      "detail": "got '054', expected '94033'",
+      "quote": "054",
+      "reason": "Exact match in the invoice header.",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_028",
+      "kind": "scanned",
+      "field": "invoice_date",
+      "confidence": 1.0,
+      "predicted": "2024-04-14",
+      "expected": "2024-02-29",
+      "detail": "got datetime.date(2024, 4, 14), expected datetime.date(2024, 2, 29)",
+      "quote": "14/04/2024",
+      "reason": "The invoice date is printed on the invoice and matches the extracted value exactly after converting to ISO format.",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_032",
+      "kind": "scanned",
+      "field": "vendor_name",
+      "confidence": 0.95,
+      "predicted": "Rousset Ferrand S.A.S",
+      "expected": "Seguin",
+      "detail": "got 'Rousset Ferrand S.A.S', expected 'Seguin'",
+      "quote": "Rousset Ferrand S.A.S",
+      "reason": "No vendor name is printed on the invoice, but the extracted value matches the reference.",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_001",
+      "kind": "scanned",
+      "field": "due_date",
+      "confidence": 0.9,
+      "predicted": null,
+      "expected": "2024-03-19",
+      "detail": "got None, expected datetime.date(2024, 3, 19)",
+      "quote": "",
+      "reason": "No due date is printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_004",
+      "kind": "scanned",
+      "field": "invoice_number",
+      "confidence": 0.9,
+      "predicted": "Markburgh",
+      "expected": "A-82026",
+      "detail": "got 'Markburgh', expected 'A-82026'",
+      "quote": "REFERENCE   Markburgh",
+      "reason": "The invoice number is found in the source and matches exactly.",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_016",
+      "kind": "scanned",
+      "field": "vendor_address",
+      "confidence": 0.9,
+      "predicted": "Kesslerstrasse 3",
+      "expected": null,
+      "detail": "got 'Kesslerstrasse 3', expected None",
+      "quote": "Kesslerstrasse 3",
+      "reason": "The extracted vendor address matches the source invoice.",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_016",
+      "kind": "scanned",
+      "field": "invoice_number",
+      "confidence": 0.9,
+      "predicted": "INVOICE",
+      "expected": "2025/137",
+      "detail": "got 'INVOICE', expected '2025/137'",
+      "quote": "INVOICE",
+      "reason": "The extracted invoice number matches the source invoice.",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_016",
+      "kind": "scanned",
+      "field": "line_items",
+      "confidence": 0.9,
+      "predicted": "Photography (half day) | 12 x 338.63 = 4063.56; Ney Migration of legacy customer database to managed cloud instance with validation | 3.75 x 65.38 = 245.18; Cloud hosting (monthly) | 12 x 610.97 = 7331.64; Security review | 1 x 2318.00 = 2318.00; Payroll processing | 24 x 2183.89 = 52413.36",
+      "expected": "Photography (half day) | 12 x 338.63 = 4063.56; Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan | 3.75 x 65.38 = 245.18; Cloud hosting (monthly) | 12 x 610.97 = 7331.64; Security review | 1 x 2318.00 = 2318.00; Payroll processing | 24 x 2183.89 = 52413.36",
+      "detail": "item 'Migration of legacy customer database to': got qty=3.75 unit=65.38 total=245.18 (desc sim 0.84), expected qty=3.75 unit=65.38 total=245.18",
+      "quote": "Photography (half day)   12   CHF 338.63 CHF 4'063.56",
+      "reason": "The extracted line items match the source invoice.",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_020",
+      "kind": "text",
+      "field": "vendor_address",
+      "confidence": 0.9,
+      "predicted": "Smithton, NL N7G1C8",
+      "expected": "054 Harris Divide, Smithton, NL N7G1C8",
+      "detail": "got 'Smithton, NL N7G1C8', expected '054 Harris Divide, Smithton, NL N7G1C8'",
+      "quote": "Smithton, NL N7G1C8",
+      "reason": "Address found in the invoice header, matches exactly.",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_025",
+      "kind": "scanned",
+      "field": "vendor_address",
+      "confidence": 0.9,
+      "predicted": "2916 Donna Missian Suite 244, Nguyenborough, KS 98900",
+      "expected": "2916 Donna Mission Suite 244, Nguyenborough, KS 98900",
+      "detail": "got '2916 Donna Missian Suite 244, Nguyenborough, KS 98900', expected '2916 Donna Mission Suite 244, Nguyenborough, KS 98900'",
+      "quote": "2916 Donna Missian Suite 244",
+      "reason": "Address line found in the source invoice, but missing 'Nguyenborough, KS 98900' which is also present.",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_028",
+      "kind": "scanned",
+      "field": "due_date",
+      "confidence": 0.9,
+      "predicted": null,
+      "expected": "2024-04-14",
+      "detail": "got None, expected datetime.date(2024, 4, 14)",
+      "quote": "",
+      "reason": "The due date is not printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+      "invoice_auto_approved": false
+    },
+    {
+      "id": "test_029",
+      "kind": "text",
+      "field": "vendor_address",
+      "confidence": 0.9,
+      "predicted": "Tel +41 21 713 92 00 Probststrasse 86 1846 K\u00fcssnacht",
+      "expected": null,
+      "detail": "got 'Tel +41 21 713 92 00 Probststrasse 86 1846 K\u00fcssnacht', expected None",
+      "quote": "Tel +41 21 713 92 00",
+      "reason": "Address lines match, but only one line is quoted.",
+      "invoice_auto_approved": false
+    }
+  ],
+  "caught_errors": [
+    {
+      "id": "test_001",
+      "kind": "scanned",
+      "field": "line_items",
+      "confidence": 0.5,
+      "predicted": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan | 1 x 1374.00 = 1374.00",
+      "expected": "Domain renewal | 12 x 508.92 = 6107.04; Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan | 1 x 1374.00 = 1374.00; Translation services | 0.5 x 2443.11 = 1221.56; Consulting services | 1.5 x 332.09 = 498.14",
+      "quote": "K7422   Migration of legacy customer database to managed cloud instance with validation   1   1,374.00   1,374.00",
+      "reason": "First item's line matches the source invoice, but only one item is checked.",
+      "grounded": true
+    },
+    {
+      "id": "test_004",
+      "kind": "scanned",
+      "field": "vendor_address",
+      "confidence": 0.0,
+      "predicted": "Pew iteteer, Smith, Smith and Jones Flat 2 lan Light A-82026 L15 3HS",
+      "expected": "606 Barton Camp, Reecebury, RG98 6PU",
+      "quote": "",
+      "reason": "The extracted address is incorrect and does not match any line from the invoice.",
+      "grounded": false
+    },
+    {
+      "id": "test_004",
+      "kind": "scanned",
+      "field": "line_items",
+      "confidence": 0.0,
+      "predicted": "potest isnsinonrpnpeenoeioaripeeens neice pte en | 4 x 900.57 = 3602.28; Discovery and requirements workshop with finance stakeholders. including written summary of findings and recommendations | 2 x 2136.00 = 4272.00; Logo design | 0.5 x 1818.35 = 909.18; Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check | 5 x 43.00 = 215.00; Courier delivery | 5 x 1732.15 = 866.08",
+      "expected": "USB-C docking station | 4 x 900.57 = 3602.28; Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations | 2 x 2136.00 = 4272.00; Logo design | 0.5 x 1818.35 = 909.18; Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check | 5 x 43.00 = 215.00; Courier delivery | 0.5 x 1732.15 = 866.08",
+      "quote": "",
+      "reason": "The extracted line items are incorrect and do not match any line from the invoice.",
+      "grounded": false
+    },
+    {
+      "id": "test_006",
+      "kind": "text",
+      "field": "line_items",
+      "confidence": 0.5,
+      "predicted": "Monitor 27 inch | 1 x 527.74 = 527.74; Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations | 2 x 953.17 = 1906.34; Consulting services | 12.5 x 2256.00 = 28120.00; Domain renewal | 2.25 x 787.66 = 1762.24; Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations - phase 5 | 24 x 554.07 = 13297.68; Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue | 12 x 1130.09 = 13561.08",
+      "expected": "Monitor 27 inch | 1 x 527.74 = 527.74; Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations | 2 x 953.17 = 1906.34; Consulting services | 12.5 x 2256.00 = 28200.00; Domain renewal | 2.25 x 787.66 = 1772.24; Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations - phase 5 | 24 x 554.07 = 13297.68; Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue | 12 x 1130.09 = 13561.08",
+      "quote": "Monitor 27 inch\n1 @ 527.74   527.74",
+      "reason": "All items match, but the source has more items, and this quote is just one of them.",
+      "grounded": true
+    },
+    {
+      "id": "test_008",
+      "kind": "text",
+      "field": "line_items",
+      "confidence": 0.5,
+      "predicted": "SSL certificate | 24 x 2424.43 = 2424.43; Data migration | 1 x 1171.82 = 1171.82",
+      "expected": "SSL certificate | 24 x 2424.43 = 58186.32; Data migration | 1 x 1171.82 = 1171.82",
+      "quote": "SSL certificate   24   A$2,424.43 A$58,186.32",
+      "reason": "Number of items and every quantity, unit price, and line total match the source.",
+      "grounded": true
+    },
+    {
+      "id": "test_009",
+      "kind": "text",
+      "field": "vendor_address",
+      "confidence": 0.5,
+      "predicted": "3453 Carter Way, Brightbury, MI 08022",
+      "expected": null,
+      "quote": "3453 Carter Way",
+      "reason": "Address matches exactly, but only one line is quoted.",
+      "grounded": true
+    },
+    {
+      "id": "test_012",
+      "kind": "text",
+      "field": "line_items",
+      "confidence": 0.0,
+      "predicted": "Courier delivery | 7.5 x 715.36 = 5365.20; Payroll processing | 3 x 1742.19 = 5226.57; Software licence | 12 x 50.00 = 600.00; Courier delivery - phase 4 | 2 x 1891.35 = 3782.70; Annual software licence renewal for the project management suite, 25 named 3.75 | 12 x 603.81 = 7264.29",
+      "expected": "Courier delivery | 7.5 x 715.36 = 5365.20; Payroll processing | 3 x 1742.19 = 5226.57; Software licence | 12 x 50.00 = 600.00; Courier delivery - phase 4 | 2 x 1891.35 = 3782.70; Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months | 3.75 x 603.81 = 2264.29",
+      "quote": "",
+      "reason": "Extracted value is incorrect, quantity, unit price, and total do not match the source.",
+      "grounded": false
+    },
+    {
+      "id": "test_012",
+      "kind": "text",
+      "field": "tax",
+      "confidence": 0.0,
+      "predicted": "3052.98",
+      "expected": "3102.98",
+      "quote": "",
+      "reason": "Extracted value is incorrect, should be the sum of CGST and SGST.",
+      "grounded": false
+    },
+    {
+      "id": "test_013",
+      "kind": "scanned",
+      "field": "vendor_name",
+      "confidence": 0.0,
+      "predicted": "Nguyen Gomez SARL",
+      "expected": "Cohen",
+      "quote": "",
+      "reason": "No vendor name is printed on the invoice.",
+      "grounded": false
+    },
+    {
+      "id": "test_013",
+      "kind": "scanned",
+      "field": "vendor_address",
+      "confidence": 0.0,
+      "predicted": "64, rue Ad\u00e9le Lecog, 08727 Jacob",
+      "expected": null,
+      "quote": "64, rue Ad\u00e9le Lecog",
+      "reason": "The extracted address is incomplete and does not match the source.",
+      "grounded": true
+    },
+    {
+      "id": "test_013",
+      "kind": "scanned",
+      "field": "line_items",
+      "confidence": 0.0,
+      "predicted": "Docurnent Gate | 6 x 850.99 = 382.43",
+      "expected": "Project management | 5 x 393.75 = 1968.75; Printer toner cartridge | 7.5 x 850.99 = 6382.43",
+      "quote": ":   75   850.99   6 382.43",
+      "reason": "The extracted line item does not match the source.",
+      "grounded": true
+    },
+    {
+      "id": "test_013",
+      "kind": "scanned",
+      "field": "total",
+      "confidence": 0.0,
+      "predicted": "39110.6",
+      "expected": "8351.18",
+      "quote": "0 391,106",
+      "reason": "The extracted total does not match the source.",
+      "grounded": true
+    },
+    {
+      "id": "test_016",
+      "kind": "scanned",
+      "field": "vendor_name",
+      "confidence": 0.0,
+      "predicted": "Moser Hauser AG",
+      "expected": "Stadelmann Meili & Co.",
+      "quote": "Stadelmann Meili & Co.",
+      "reason": "The extracted vendor name does not match the source invoice.",
+      "grounded": true
+    },
+    {
+      "id": "test_017",
+      "kind": "text",
+      "field": "vendor_address",
+      "confidence": 0.5,
+      "predicted": "Silke-Gutknecht-Gasse 42/73, 45344 Mittweida",
+      "expected": null,
+      "quote": "Silke-Gutknecht-Gasse 42/73",
+      "reason": "Address line found in the source invoice, but not all lines are quoted.",
+      "grounded": true
+    },
+    {
+      "id": "test_020",
+      "kind": "text",
+      "field": "line_items",
+      "confidence": 0.5,
+      "predicted": "Data migration | 1 x 1376.00 = 1376.00; Annual software licence renewal for the project management suite | 25.0 x 1394.52 = 697.26",
+      "expected": "Data migration | 1 x 1376.00 = 1376.00; Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months | 0.5 x 1394.52 = 697.26",
+      "quote": "Data migration   1   C$1,376.00 C$1,376.00",
+      "reason": "First item's line matches exactly, and number of items and totals match the source.",
+      "grounded": true
+    },
+    {
+      "id": "test_021",
+      "kind": "text",
+      "field": "due_date",
+      "confidence": 0.0,
+      "predicted": "2025-11-29",
+      "expected": null,
+      "quote": "2025-11-29",
+      "reason": "Due date calculated correctly, but not explicitly printed in the source invoice.",
+      "grounded": false
+    },
+    {
+      "id": "test_023",
+      "kind": "text",
+      "field": "line_items",
+      "confidence": 0.5,
+      "predicted": "Project management | 1.5 x 328.00 = 492.00; Bookkeeping | 2 x 827.01 = 1654.02; Copywriting | 1.5 x 1000.78 = 1501.17; Monitor 27 inch | 12 x 903.74 = 10844.88; Office chair | 12.5 x 409.00 = 5125.00; SEO audit | 1 x 535.55 = 535.55; Training session | 1 x 952.00 = 952.00",
+      "expected": "Project management | 1.5 x 328.00 = 492.00; Bookkeeping | 2 x 827.01 = 1654.02; Copywriting | 1.5 x 1000.78 = 1501.17; Monitor 27 inch | 12 x 903.74 = 10844.88; Office chair | 12.5 x 409.00 = 5112.50; SEO audit | 1 x 535.55 = 535.55; Training session | 1 x 952.00 = 952.00",
+      "quote": "1   Project management   1.5   328.00   492.00",
+      "reason": "First item's line matches, but quantity and unit price for the last item differ slightly.",
+      "grounded": true
+    },
+    {
+      "id": "test_025",
+      "kind": "scanned",
+      "field": "line_items",
+      "confidence": 0.0,
+      "predicted": "Emergency call-out for server room power fault outside business hours, engineer time and parts | 2.25 x 2326.13 = 233.79",
+      "expected": "UX design workshop | 4 x 2267.04 = 9068.16; Printer toner cartridge | 3 x 903.58 = 2710.74; Emergency call-out for server room power fault outside business hours, engineer time and parts | 2.25 x 2326.13 = 5233.79; Office chair | 2.25 x 1156.72 = 2602.62",
+      "quote": "",
+      "reason": "Number of items and quantities do not match the source invoice.",
+      "grounded": false
+    },
+    {
+      "id": "test_028",
+      "kind": "scanned",
+      "field": "vendor_address",
+      "confidence": 0.0,
+      "predicted": "72973 Guichard-la-For\u00e9t oP, 414, chemin de Peltier, 62661 Sainte Susan-sur-Mer",
+      "expected": "98, avenue de Carlier, 72973 Guichard-la-For\u00eat",
+      "quote": "72973 Guichard-la-For\u00e9t oP, 414, chemin de Peltier, 62661 Sainte Susan-sur-Mer",
+      "reason": "The address is printed on the invoice and matches the extracted value.",
+      "grounded": false
+    },
+    {
+      "id": "test_029",
+      "kind": "text",
+      "field": "line_items",
+      "confidence": 0.5,
+      "predicted": "Payroll processing | 2 x 841.90 = 1683.80; Emergency call-out for server room power fault outside business hours, engineer time and parts | 0.5 x 700.00 = 350.00; Courier delivery | 5 x 1502.00 = 7510.00; SEO audit | 7.5 x 358.61 = 2698.58; Courier delivery - phase 5 | 2.25 x 345.17 = 776.63; Cloud hosting (monthly) | 5 x 869.00 = 4345.00",
+      "expected": "Payroll processing | 2 x 841.90 = 1683.80; Emergency call-out for server room power fault outside business hours, engineer time and parts | 0.5 x 700.00 = 350.00; Courier delivery | 5 x 1502.00 = 7510.00; SEO audit | 7.5 x 358.61 = 2689.58; Courier delivery - phase 5 | 2.25 x 345.17 = 776.63; Cloud hosting (monthly) | 5 x 869.00 = 4345.00",
+      "quote": "R4534   Payroll processing   2   841.90   1'683.80",
+      "reason": "All line items match, including quantity, unit price, and total.",
+      "grounded": true
+    },
+    {
+      "id": "test_030",
+      "kind": "text",
+      "field": "line_items",
+      "confidence": 0.5,
+      "predicted": "Project management | 12 x 2192.83 = 26313.96; Photography (half day) | 2 x 2467.77 = 4935.54; Data migration | 1 x 764.00 = 764.00; Security review | 3.75 x 603.34 = 2256.26",
+      "expected": "Project management | 12 x 2192.83 = 26313.96; Photography (half day) | 2 x 2467.77 = 4935.54; Data migration | 1 x 764.00 = 764.00; Security review | 3.75 x 603.34 = 2262.53",
+      "quote": "12 @ 2,192.83   26,313.96",
+      "reason": "First item's line matches, but the source has additional items not included in the extracted value.",
+      "grounded": true
+    },
+    {
+      "id": "test_031",
+      "kind": "text",
+      "field": "vendor_address",
+      "confidence": 0.5,
+      "predicted": "Siegriststrasse 28, 5359 Zollikofen",
+      "expected": null,
+      "quote": "Siegriststrasse 28, 5359 Zollikofen",
+      "reason": "Address matches the source invoice text, but the source has multiple address lines.",
+      "grounded": true
+    },
+    {
+      "id": "test_031",
+      "kind": "text",
+      "field": "line_items",
+      "confidence": 0.5,
+      "predicted": "Domain renewal | 1 x 491.18 = 491.18; Annual software licence renewal for the project management suite, named seats, billed upfront for the period of twelve months | 4 x 1037.20 = 4158.80; Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations | 7.5 x 586.81 = 4400.08; Translation services | 3 x 657.00 = 1971.00; Translation services - phase 5 | 2 x 2200.16 = 4400.32; USB-C docking station | 4 x 1578.95 = 6325.80; Training session | 1 x 2169.43 = 2169.43; Data migration | 7.5 x 2026.07 = 15195.53",
+      "expected": "Domain renewal | 1 x 491.18 = 491.18; Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months | 4 x 1037.20 = 4148.80; Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations | 7.5 x 586.81 = 4401.08; Translation services | 3 x 657.00 = 1971.00; Translation services - phase 5 | 2 x 2200.16 = 4400.32; USB-C docking station | 4 x 1578.95 = 6315.80; Training session | 1 x 2169.43 = 2169.43; Data migration | 7.5 x 2026.07 = 15195.53",
+      "quote": "#   Description   Hours/Qty   Rate   Amount\n1   Domain renewal   1   491.18   491.18",
+      "reason": "First line item matches the source invoice text, but the source has multiple items with varying quantities and prices.",
+      "grounded": true
+    },
+    {
+      "id": "test_032",
+      "kind": "scanned",
+      "field": "invoice_number",
+      "confidence": 0.0,
+      "predicted": "6, chemin de Couturier",
+      "expected": "2025/366",
+      "quote": "",
+      "reason": "The extracted invoice number does not match the reference number printed on the invoice.",
+      "grounded": false
+    },
+    {
+      "id": "test_032",
+      "kind": "scanned",
+      "field": "line_items",
+      "confidence": 0.0,
+      "predicted": "Office chair et : Security review | 1 x 960.98 = 960.98; et : Security review | 1 x 2323.00 = 2323.00",
+      "expected": "Office chair | 1 x 960.98 = 960.98; Security review | 1 x 2323.00 = 2323.00",
+      "quote": "Office chair   1   960,98 \u20ac   960,98 \u20ac\net :   Security review   1   2 323,00 \u20ac   2 323,00 \u20ac",
+      "reason": "The extracted line items do not match the line items printed on the invoice. The quantities and prices are incorrect.",
+      "grounded": true
+    }
+  ],
+  "path_taken": {
+    "test_001": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_002": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_003": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_004": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_005": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_006": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_007": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_008": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_009": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_010": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_011": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_012": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_013": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_014": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_015": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_016": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_017": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_018": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_019": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_020": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_021": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_022": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_023": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_024": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_025": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_026": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_027": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_028": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_029": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_030": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_031": {
+      "kind": "text",
+      "text_path": "text_layer"
+    },
+    "test_032": {
+      "kind": "scanned",
+      "text_path": "ocr"
+    },
+    "test_033": {
+      "kind": "text",
+      "text_path": "text_layer"
+    }
+  },
+  "per_invoice": [
+    {
+      "id": "test_001",
+      "kind": "scanned",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "due_date",
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_002",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.9,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_003",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.9,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_004",
+      "kind": "scanned",
+      "all_correct": false,
+      "min_confidence": 0.0,
+      "wrong_fields": [
+        "vendor_address",
+        "invoice_number",
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_005",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.9,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_006",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_007",
+      "kind": "scanned",
+      "all_correct": true,
+      "min_confidence": 0.0,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_008",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_009",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "vendor_address"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_010",
+      "kind": "scanned",
+      "all_correct": true,
+      "min_confidence": 0.9,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_011",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.0,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_012",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.0,
+      "wrong_fields": [
+        "line_items",
+        "tax"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_013",
+      "kind": "scanned",
+      "all_correct": false,
+      "min_confidence": 0.0,
+      "wrong_fields": [
+        "vendor_name",
+        "vendor_address",
+        "line_items",
+        "total"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_014",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.0,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_015",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.0,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_016",
+      "kind": "scanned",
+      "all_correct": false,
+      "min_confidence": 0.0,
+      "wrong_fields": [
+        "vendor_name",
+        "vendor_address",
+        "invoice_number",
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_017",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "vendor_address"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_018",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.0,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_019",
+      "kind": "scanned",
+      "all_correct": false,
+      "min_confidence": 0.9,
+      "wrong_fields": [
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_020",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "vendor_address",
+        "invoice_number",
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_021",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.0,
+      "wrong_fields": [
+        "due_date"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_022",
+      "kind": "scanned",
+      "all_correct": true,
+      "min_confidence": 0.9,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_023",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_024",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.9,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_025",
+      "kind": "scanned",
+      "all_correct": false,
+      "min_confidence": 0.0,
+      "wrong_fields": [
+        "vendor_address",
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_026",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.9,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_027",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.9,
+      "wrong_fields": [],
+      "error": null
+    },
+    {
+      "id": "test_028",
+      "kind": "scanned",
+      "all_correct": false,
+      "min_confidence": 0.0,
+      "wrong_fields": [
+        "vendor_address",
+        "invoice_date",
+        "due_date"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_029",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "vendor_address",
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_030",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_031",
+      "kind": "text",
+      "all_correct": false,
+      "min_confidence": 0.5,
+      "wrong_fields": [
+        "vendor_address",
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_032",
+      "kind": "scanned",
+      "all_correct": false,
+      "min_confidence": 0.0,
+      "wrong_fields": [
+        "vendor_name",
+        "invoice_number",
+        "line_items"
+      ],
+      "error": null
+    },
+    {
+      "id": "test_033",
+      "kind": "text",
+      "all_correct": true,
+      "min_confidence": 0.5,
+      "wrong_fields": [],
+      "error": null
+    }
+  ],
+  "run_info": {
+    "input_folder": "data/test",
+    "model": "llama3.1",
+    "model_digest": "46e0c10c039e",
+    "threshold": 0.9,
+    "git_commit": "4ba448e",
+    "git_dirty": false,
+    "started_at": "2026-12-16T07:31:54+00:00",
+    "finished_at": "2026-12-16T07:43:02+00:00"
+  }
+}

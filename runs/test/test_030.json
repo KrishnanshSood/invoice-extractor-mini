@@ -1,0 +1,169 @@
+{
+  "file": "test_030.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 17.7,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 4: 3.75 x 603.34 = 2262.53, not 2256.26",
+    "line totals sum to 34269.76, subtotal is 34276.03"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Morrison PLC",
+      "vendor_address": "88/434 Kelley Close, Lindsaystad, VIC, 0872",
+      "invoice_number": "94684",
+      "invoice_date": "2025-09-04",
+      "due_date": "2025-09-18",
+      "line_items": [
+        {
+          "description": "Project management",
+          "quantity": "12",
+          "unit_price": "2192.83",
+          "total": "26313.96"
+        },
+        {
+          "description": "Photography (half day)",
+          "quantity": "2",
+          "unit_price": "2467.77",
+          "total": "4935.54"
+        },
+        {
+          "description": "Data migration",
+          "quantity": "1",
+          "unit_price": "764.00",
+          "total": "764.00"
+        },
+        {
+          "description": "Security review",
+          "quantity": "3.75",
+          "unit_price": "603.34",
+          "total": "2256.26"
+        }
+      ],
+      "subtotal": "34276.03",
+      "tax": "3427.60",
+      "total": "37703.63",
+      "currency": "AUD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Morrison PLC",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "88/434 Kelley Close",
+        "reason": "Address lines match, but the source has additional lines not included in the extracted value.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Bill No.   94684",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Issued   04 September 2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "Pay by   18 September 2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "12 @ 2,192.83   26,313.96",
+        "reason": "First item's line matches, but the source has additional items not included in the extracted value.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 4: 3.75 x 603.34 = 2262.53, not 2256.26",
+          "line totals sum to 34269.76, subtotal is 34276.03",
+          "item 4 total 2256.26 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Items total   34,276.03",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "GST (10%)   3,427.60",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (AUD)   A$37,703.63",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (AUD)   A$37,703.63",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

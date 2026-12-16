@@ -1,0 +1,150 @@
+{
+  "file": "test_007.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 24.73,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "vendor_address"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Newman-Ortiz",
+      "vendor_address": "6 Ronald Parklands, Lake Jamesfort, QLD, 2995",
+      "invoice_number": "2024/356",
+      "invoice_date": "2024-03-31",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+          "quantity": "1",
+          "unit_price": "2198.00",
+          "total": "2198.00"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "12",
+          "unit_price": "549.05",
+          "total": "6588.60"
+        }
+      ],
+      "subtotal": "8786.60",
+      "tax": "878.66",
+      "total": "9665.26",
+      "currency": "AUD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Newman-Ortiz",
+        "reason": "No vendor name is printed on the invoice, but the extracted value matches the top line.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "6 Ronald Parklands, Lake Jamesfort, QLD, 2995",
+        "reason": "The extracted value matches the address printed on the invoice.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "2024/356",
+        "reason": "The extracted value matches the invoice number printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "31/03/2024",
+        "reason": "The extracted value matches the invoice date printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No due date is printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "# ~=— Description   Hours/Qty   Rate   Amount\n1   Discovery and requirements workshop with finance stakeholders,   1   2,198.00   2,198.00",
+        "reason": "The extracted value matches the first line item printed on the invoice, and the number of items and every quantity, unit price and line total match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "AS$8,786.60",
+        "reason": "The extracted value matches the subtotal printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "GST (10%)   A$878.66",
+        "reason": "The extracted value matches the tax amount printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "Balance Due   A$9,665.26",
+        "reason": "The extracted value matches the total printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "AS$8,786.60",
+        "reason": "The extracted value matches the currency symbol printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

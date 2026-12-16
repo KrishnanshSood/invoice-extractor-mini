@@ -1,0 +1,189 @@
+{
+  "file": "test_012.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 18.44,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 3,
+    "failed_fields": [
+      "line_items",
+      "tax",
+      "total"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items",
+    "subtotal",
+    "tax",
+    "total"
+  ],
+  "arithmetic_problems": [
+    "item 5: 12 x 603.81 = 7245.72, not 7264.29",
+    "line totals sum to 22238.76, subtotal is 17238.76",
+    "subtotal 17238.76 + tax 3052.98 != total 20341.74"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Singh-Rout",
+      "vendor_address": "60/677, Wable Nagar, Panihati-798365",
+      "invoice_number": "2025/921",
+      "invoice_date": "2025-01-28",
+      "due_date": "2025-02-04",
+      "line_items": [
+        {
+          "description": "Courier delivery",
+          "quantity": "7.5",
+          "unit_price": "715.36",
+          "total": "5365.20"
+        },
+        {
+          "description": "Payroll processing",
+          "quantity": "3",
+          "unit_price": "1742.19",
+          "total": "5226.57"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "12",
+          "unit_price": "50.00",
+          "total": "600.00"
+        },
+        {
+          "description": "Courier delivery - phase 4",
+          "quantity": "2",
+          "unit_price": "1891.35",
+          "total": "3782.70"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite, 25 named 3.75",
+          "quantity": "12",
+          "unit_price": "603.81",
+          "total": "7264.29"
+        }
+      ],
+      "subtotal": "17238.76",
+      "tax": "3052.98",
+      "total": "20341.74",
+      "currency": "INR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Singh-Rout",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "60/677, Wable Nagar",
+        "reason": "Address lines match, but only one line is quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "2025/921",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "28 Jan 2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "04 Feb 2025",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "Extracted value is incorrect, quantity, unit price, and total do not match the source.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0,
+        "check_failures": [
+          "item 5: 12 x 603.81 = 7245.72, not 7264.29",
+          "line totals sum to 22238.76, subtotal is 17238.76",
+          "item 5 total 7264.29 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.5,
+        "supporting_quote": "Rs.17,238.76",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "subtotal 17238.76 + tax 3052.98 != total 20341.74"
+        ]
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "Extracted value is incorrect, should be the sum of CGST and SGST.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0,
+        "check_failures": [
+          "subtotal 17238.76 + tax 3052.98 != total 20341.74"
+        ]
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "Extracted value is incorrect, should be the sum of subtotal and tax.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0,
+        "check_failures": [
+          "subtotal 17238.76 + tax 3052.98 != total 20341.74"
+        ]
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "All amounts in INR",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

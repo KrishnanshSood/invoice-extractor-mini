@@ -1,0 +1,166 @@
+{
+  "file": "test_016.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 21.12,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Moser Hauser AG",
+      "vendor_address": "Kesslerstrasse 3",
+      "invoice_number": "INVOICE",
+      "invoice_date": "2025-06-12",
+      "due_date": "2025-07-27",
+      "line_items": [
+        {
+          "description": "Photography (half day)",
+          "quantity": "12",
+          "unit_price": "338.63",
+          "total": "4063.56"
+        },
+        {
+          "description": "Ney Migration of legacy customer database to managed cloud instance with validation",
+          "quantity": "3.75",
+          "unit_price": "65.38",
+          "total": "245.18"
+        },
+        {
+          "description": "Cloud hosting (monthly)",
+          "quantity": "12",
+          "unit_price": "610.97",
+          "total": "7331.64"
+        },
+        {
+          "description": "Security review",
+          "quantity": "1",
+          "unit_price": "2318.00",
+          "total": "2318.00"
+        },
+        {
+          "description": "Payroll processing",
+          "quantity": "24",
+          "unit_price": "2183.89",
+          "total": "52413.36"
+        }
+      ],
+      "subtotal": "66371.74",
+      "tax": "5376.11",
+      "total": "71747.85",
+      "currency": "CHF"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.0,
+        "supporting_quote": "Stadelmann Meili & Co.",
+        "reason": "The extracted vendor name does not match the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Kesslerstrasse 3",
+        "reason": "The extracted vendor address matches the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.9,
+        "supporting_quote": "INVOICE",
+        "reason": "The extracted invoice number matches the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "12.06.2025",
+        "reason": "The extracted invoice date matches the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "27.07.2025",
+        "reason": "The extracted due date matches the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Photography (half day)   12   CHF 338.63 CHF 4'063.56",
+        "reason": "The extracted line items match the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "CHF 66'371.74",
+        "reason": "The extracted subtotal matches the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "CHF 5'376.11",
+        "reason": "The extracted tax amount matches the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "CHF 71'747.85",
+        "reason": "The extracted total matches the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.9,
+        "supporting_quote": "CHF",
+        "reason": "The extracted currency matches the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

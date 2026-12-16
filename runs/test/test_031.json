@@ -1,0 +1,202 @@
+{
+  "file": "test_031.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 23.16,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "vendor_address",
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 2: 4 x 1037.20 = 4148.80, not 4158.80",
+    "item 3: 7.5 x 586.81 = 4401.08, not 4400.08",
+    "item 6: 4 x 1578.95 = 6315.80, not 6325.80",
+    "line totals sum to 39112.14, subtotal is 40593.14"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Steiger & Partner",
+      "vendor_address": "Siegriststrasse 28, 5359 Zollikofen",
+      "invoice_number": "RE-2024-3881",
+      "invoice_date": "2024-10-26",
+      "due_date": "2024-11-09",
+      "line_items": [
+        {
+          "description": "Domain renewal",
+          "quantity": "1",
+          "unit_price": "491.18",
+          "total": "491.18"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite, named seats, billed upfront for the period of twelve months",
+          "quantity": "4",
+          "unit_price": "1037.20",
+          "total": "4158.80"
+        },
+        {
+          "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+          "quantity": "7.5",
+          "unit_price": "586.81",
+          "total": "4400.08"
+        },
+        {
+          "description": "Translation services",
+          "quantity": "3",
+          "unit_price": "657.00",
+          "total": "1971.00"
+        },
+        {
+          "description": "Translation services - phase 5",
+          "quantity": "2",
+          "unit_price": "2200.16",
+          "total": "4400.32"
+        },
+        {
+          "description": "USB-C docking station",
+          "quantity": "4",
+          "unit_price": "1578.95",
+          "total": "6325.80"
+        },
+        {
+          "description": "Training session",
+          "quantity": "1",
+          "unit_price": "2169.43",
+          "total": "2169.43"
+        },
+        {
+          "description": "Data migration",
+          "quantity": "7.5",
+          "unit_price": "2026.07",
+          "total": "15195.53"
+        }
+      ],
+      "subtotal": "40593.14",
+      "tax": "3166.54",
+      "total": "43759.68",
+      "currency": "CHF"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Steiger & Partner",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.5,
+        "supporting_quote": "Siegriststrasse 28, 5359 Zollikofen",
+        "reason": "Address matches the source invoice text, but the source has multiple address lines.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "vendor_address appears under a customer label (bill to / customer); likely the buyer"
+        ]
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "RE-2024-3881",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "26.10.2024",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "09.11.2024",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "#   Description   Hours/Qty   Rate   Amount\n1   Domain renewal   1   491.18   491.18",
+        "reason": "First line item matches the source invoice text, but the source has multiple items with varying quantities and prices.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 2: 4 x 1037.20 = 4148.80, not 4158.80",
+          "item 3: 7.5 x 586.81 = 4401.08, not 4400.08",
+          "item 6: 4 x 1578.95 = 6315.80, not 6325.80",
+          "line totals sum to 39112.14, subtotal is 40593.14",
+          "item 2 total 4158.80 not in the source",
+          "item 3 total 4400.08 not in the source",
+          "item 6 total 6325.80 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "CHF 40'593.14",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "MWST (8.1%)   CHF 3'166.54",
+        "reason": "Tax amount matches the source invoice text, but the source has a tax rate and a separate tax line.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "CHF 43'759.68",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "CHF 40'593.14",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

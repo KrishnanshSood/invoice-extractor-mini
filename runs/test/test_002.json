@@ -1,0 +1,166 @@
+{
+  "file": "test_002.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 17.16,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Moore-Peters",
+      "vendor_address": "39501 Hudson Island Apt. 424, Mullenport, QC Y8H 3Y8",
+      "invoice_number": "FAC-2024-5717",
+      "invoice_date": "2024-06-25",
+      "due_date": "2024-07-02",
+      "line_items": [
+        {
+          "description": "Cloud hosting (monthly)",
+          "quantity": "12",
+          "unit_price": "1027.14",
+          "total": "12325.68"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "12.5",
+          "unit_price": "1780.74",
+          "total": "22259.25"
+        },
+        {
+          "description": "Network switch 24-port",
+          "quantity": "1",
+          "unit_price": "1158.00",
+          "total": "1158.00"
+        },
+        {
+          "description": "SSL certificate",
+          "quantity": "24",
+          "unit_price": "362.00",
+          "total": "8688.00"
+        },
+        {
+          "description": "Laptop stand",
+          "quantity": "1",
+          "unit_price": "2115.56",
+          "total": "2115.56"
+        }
+      ],
+      "subtotal": "46546.49",
+      "tax": "6051.04",
+      "total": "52597.53",
+      "currency": "CAD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Moore-Peters",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "39501 Hudson Island Apt. 424",
+        "reason": "Address matches exactly, but missing the city and postal code in the extracted value.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Bill No.   FAC-2024-5717",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Issued   2024-06-25",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "Pay by   2024-07-02",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Cloud hosting (monthly)\n12 @ 1,027.14   12,325.68",
+        "reason": "Number of items and every quantity, unit price, and line total match the source, but missing the last item's description in the extracted value.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Items total   46,546.49",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "HST (13%)   6,051.04",
+        "reason": "Tax value matches exactly, but missing the tax rate in the extracted value.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (CAD)   C$52,597.53",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (CAD)   C$52,597.53",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

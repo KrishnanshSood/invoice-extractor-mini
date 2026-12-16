@@ -1,0 +1,27 @@
+Document No.   Document date
+SUPPLIER
+Dijoux   INV-2025-3446   30/09/2025
+42, chemin de Barre
+Due   Currency
+15302 Germain-sur-Garcia
+Tel +33 (0)5 34 95 14 24   -   EUR
+accounts@mendes.org
+INVOICE
+CUSTOMER   CUSTOMER NO.
+Vaillant Gonzalez et Fils   C97072
+10, chemin Pages
+83554 Letellier-les-Bains
+PAYMENT TERMS
+Net 60
+Art. no. Description   Quantity Unit price Net amount
+B7622   Consulting services   1   694,11   694,11
+N4422   Security review   1   2 407,45   2 407,45
+P2387   Emergency call-out for server room power fault outside business hours, 1,5 1 483,00 2 224,50
+engineer time and parts
+C6517   Bookkeeping   0,5   614,42   307,21
+F4937   Translation services   12   1 866,00 22 392,00
+T8060   Security review - phase 6   1   1 681,12   1 681,12
+Net total   29 706,39 €
+TVA (10%)   2 970,64 €
+Gross total   32 677,03 €
+Bank details: 14-8107-102074

@@ -1,0 +1,187 @@
+{
+  "file": "test_033.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 21.87,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items",
+    "subtotal"
+  ],
+  "arithmetic_problems": [
+    "line totals sum to 151359.76, subtotal is 155359.76"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Dominguez, Park and Francis",
+      "vendor_address": "3011 Jones Center Suite 658, Jamesview, WY 03436",
+      "invoice_number": "BL38382",
+      "invoice_date": "2024-10-23",
+      "due_date": "2024-11-06",
+      "line_items": [
+        {
+          "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+          "quantity": "10",
+          "unit_price": "836.99",
+          "total": "8369.90"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "24",
+          "unit_price": "2012.86",
+          "total": "48308.64"
+        },
+        {
+          "description": "Payroll processing",
+          "quantity": "2",
+          "unit_price": "1878.79",
+          "total": "3757.58"
+        },
+        {
+          "description": "Cloud hosting (monthly)",
+          "quantity": "7.5",
+          "unit_price": "2428.00",
+          "total": "18210.00"
+        },
+        {
+          "description": "Cloud hosting (monthly) - phase 5",
+          "quantity": "24",
+          "unit_price": "2488.95",
+          "total": "59734.80"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "3.75",
+          "unit_price": "2197.45",
+          "total": "8240.44"
+        },
+        {
+          "description": "SSL certificate",
+          "quantity": "4",
+          "unit_price": "1184.60",
+          "total": "4738.40"
+        }
+      ],
+      "subtotal": "155359.76",
+      "tax": "12487.18",
+      "total": "167846.94",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Dominguez, Park and Francis",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "3011 Jones Center Suite 658",
+        "reason": "Address matches exactly, but the source invoice text has an extra line with the city and zip code.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "BL38382",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "October 23, 2024",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "November 06, 2024",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "N3872   Emergency call-out for server room power fault outside business hours, engineer 10 836.99 8,369.90",
+        "reason": "First item matches exactly, but the source invoice text has an extra item and the quantities and prices match exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "line totals sum to 151359.76, subtotal is 155359.76"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.5,
+        "supporting_quote": "$155,359.76",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "line totals sum to 151359.76, subtotal is 155359.76"
+        ]
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "$12,487.18",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "$167,846.94",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "USD",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "file": "test_028.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 23.03,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "vendor_address"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Lefebvre Dupont S.A.R.L.",
+      "vendor_address": "72973 Guichard-la-Forét oP, 414, chemin de Peltier, 62661 Sainte Susan-sur-Mer",
+      "invoice_number": "INV-80183",
+      "invoice_date": "2024-04-14",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Payroll processing",
+          "quantity": "1",
+          "unit_price": "2168.00",
+          "total": "2168.00"
+        },
+        {
+          "description": "Data migration",
+          "quantity": "2",
+          "unit_price": "2372.00",
+          "total": "4744.00"
+        },
+        {
+          "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+          "quantity": "2.25",
+          "unit_price": "511.35",
+          "total": "1150.54"
+        },
+        {
+          "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+          "quantity": "4",
+          "unit_price": "2158.62",
+          "total": "8634.48"
+        }
+      ],
+      "subtotal": "16697.02",
+      "tax": "1669.70",
+      "total": "18366.72",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Lefebvre Dupont",
+        "reason": "No vendor name is explicitly printed on the invoice, but the company name is mentioned in the address.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "72973 Guichard-la-Forét oP, 414, chemin de Peltier, 62661 Sainte Susan-sur-Mer",
+        "reason": "The address is printed on the invoice and matches the extracted value.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "REFERENCE INV-80183",
+        "reason": "The invoice number is printed on the invoice and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "14/04/2024",
+        "reason": "The invoice date is printed on the invoice and matches the extracted value exactly after converting to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "The due date is not printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Payroll processing 1 2 168,00 € 2 168,00 €",
+        "reason": "The first line item is printed on the invoice and matches the extracted value exactly. However, the quantity and unit price of the second line item are not explicitly printed, so the confidence is lower.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal 16 697,02 €",
+        "reason": "The subtotal is printed on the invoice and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "TVA (10%) 1 669,70 €",
+        "reason": "The tax amount is printed on the invoice and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Total due 18 366,72 €",
+        "reason": "The total amount is printed on the invoice and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "2 168,00 €",
+        "reason": "The currency symbol is printed on the invoice and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

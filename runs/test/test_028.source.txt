@@ -1,0 +1,19 @@
+Lefebvre Dupont   INVOICE
+S.A.R.L.
+72973 Guichard-la-Forét   oP
+Tel +33 3 84 31 98 88   Costa
+414, chemin de Peltier
+62661 Sainte Susan-sur-Mer
+REFERENCE
+INV-80183
+Saran   Service   Units   Price/unit   Total
+Payroll processing   1   2 168,00 €   2 168,00 €
+SETTLE BY
+14/04/2024   Data migration   2   2 372,00 €   4 744,00 €
+TERMS   Quarterly preventive maintenance of air conditioning units on floors 2 and 3,   2,25   511,35 €   1 150,54 €
+Net 45   including filter replacement and refrigerant check
+Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to   4   2 158,62 €   8 634,48 €
+venue
+Subtotal   16 697,02 €
+TVA (10%)   1 669,70 €
+Total due   18 366,72 €

@@ -1,0 +1,181 @@
+{
+  "file": "test_029.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 19.93,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 4: 7.5 x 358.61 = 2689.58, not 2698.58",
+    "line totals sum to 17364.01, subtotal is 17355.01"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Haas & Söhne",
+      "vendor_address": "Tel +41 21 713 92 00 Probststrasse 86 1846 Küssnacht",
+      "invoice_number": "2025/636",
+      "invoice_date": "2025-01-31",
+      "due_date": "2025-02-07",
+      "line_items": [
+        {
+          "description": "Payroll processing",
+          "quantity": "2",
+          "unit_price": "841.90",
+          "total": "1683.80"
+        },
+        {
+          "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+          "quantity": "0.5",
+          "unit_price": "700.00",
+          "total": "350.00"
+        },
+        {
+          "description": "Courier delivery",
+          "quantity": "5",
+          "unit_price": "1502.00",
+          "total": "7510.00"
+        },
+        {
+          "description": "SEO audit",
+          "quantity": "7.5",
+          "unit_price": "358.61",
+          "total": "2698.58"
+        },
+        {
+          "description": "Courier delivery - phase 5",
+          "quantity": "2.25",
+          "unit_price": "345.17",
+          "total": "776.63"
+        },
+        {
+          "description": "Cloud hosting (monthly)",
+          "quantity": "5",
+          "unit_price": "869.00",
+          "total": "4345.00"
+        }
+      ],
+      "subtotal": "17355.01",
+      "tax": "1405.76",
+      "total": "18760.77",
+      "currency": "CHF"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Haas & Söhne",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Tel +41 21 713 92 00",
+        "reason": "Address lines match, but only one line is quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "2025/636",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "31.01.2025",
+        "reason": "Exact match in the source invoice, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "07.02.2025",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "R4534   Payroll processing   2   841.90   1'683.80",
+        "reason": "All line items match, including quantity, unit price, and total.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "item 4: 7.5 x 358.61 = 2689.58, not 2698.58",
+          "line totals sum to 17364.01, subtotal is 17355.01",
+          "item 4 total 2698.58 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "CHF 17'355.01",
+        "reason": "Exact match in the source invoice, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "CHF 1'405.76",
+        "reason": "Exact match in the source invoice, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "CHF 18'760.77",
+        "reason": "Exact match in the source invoice, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "CHF",
+        "reason": "Exact match in the source invoice, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}
