@@ -34,6 +34,7 @@ from decimal import Decimal
 from src.schemas import CANONICAL_FIELDS, ExtractedInvoice, LineItem
 
 THRESHOLDS = (0.7, 0.8, 0.9)
+AMOUNT_FIELDS = ("line_items", "subtotal", "tax", "total")
 MATCH_MIN = 0.6
 DESC_OK = 0.9
 
@@ -374,6 +375,13 @@ def aggregate(scores: list[InvoiceScore], thresholds=THRESHOLDS) -> dict:
             sum(s.arithmetic_flag for s in tampered), len(tampered)
         ),
         "clean_invoices_flagged": rate(sum(s.arithmetic_flag for s in clean), len(clean)),
+        # A flag on a clean document is right to fire when the extraction got
+        # an amount wrong; it is a false alarm only if every amount was correct.
+        "clean_flagged_amounts_correct": sum(
+            1
+            for s in clean
+            if s.arithmetic_flag and all(f.correct for f in s.fields if f.name in AMOUNT_FIELDS)
+        ),
         "sent_to_human": {
             str(t): rate(sum(not s.auto_approved(t) for s in tampered), len(tampered))
             for t in thresholds

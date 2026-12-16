@@ -190,15 +190,17 @@ def render_report(split: str, run: Path, metrics: dict, scores, run_info: dict) 
         "## Tampered invoices (planted arithmetic inconsistencies)",
         "",
         "| Group | Tampered | Flagged by arithmetic check | Sent to human at 0.7 | "
-        "at 0.8 | at 0.9 | Clean invoices wrongly flagged |",
-        "|---|---|---|---|---|---|---|",
+        "at 0.8 | at 0.9 | Clean invoices flagged | ...of which all amounts were extracted "
+        "correctly (false alarm) |",
+        "|---|---|---|---|---|---|---|---|",
     ]
     for name, _ in GROUPS:
         tp = g[name]["tampering"]
         lines.append(
             f"| {name} | {tp['n_tampered']} | {pct(tp['flagged_by_arithmetic_check'], ci=False)} | "
             + " | ".join(pct(tp["sent_to_human"][str(t)], ci=False) for t in THRESHOLDS)
-            + f" | {pct(tp['clean_invoices_flagged'], ci=False)} |"
+            + f" | {pct(tp['clean_invoices_flagged'], ci=False)} | "
+            f"{tp['clean_flagged_amounts_correct']} |"
         )
     lines += [
         "",
