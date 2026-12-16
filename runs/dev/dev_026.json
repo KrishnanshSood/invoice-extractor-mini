@@ -1,0 +1,144 @@
+{
+  "file": "dev_026.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 13.16,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "vendor_name"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Smith Group",
+      "vendor_address": "0049 Hayley Road, Morganland, FL 62047",
+      "invoice_number": "#2025-3879",
+      "invoice_date": "2025-09-25",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Website maintenance",
+          "quantity": "4",
+          "unit_price": "938.18",
+          "total": "3752.72"
+        }
+      ],
+      "subtotal": "3752.72",
+      "tax": "262.69",
+      "total": "4015.41",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No vendor name is explicitly printed on the invoice, but it is implied to be 'Smith Group' from the invoice header.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.95,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "0049 Hayley Road, Morganland, FL 62047",
+        "reason": "The vendor address is explicitly printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.9,
+        "supporting_quote": "#2025-3879",
+        "reason": "The invoice number is explicitly printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "Sep 25, 2025",
+        "reason": "The invoice date is explicitly printed on the invoice, but it needs to be converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "The due date is not printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Website maintenance   $938.18   4   $3,752.72",
+        "reason": "The first line item is explicitly printed on the invoice, and the number of items and every quantity, unit price, and line total match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "$3,752.72",
+        "reason": "The subtotal is explicitly printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "$262.69",
+        "reason": "The tax amount is explicitly printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "$4,015.41",
+        "reason": "The total amount is explicitly printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.9,
+        "supporting_quote": "$4,015.41",
+        "reason": "The currency is implied to be USD from the invoice total.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

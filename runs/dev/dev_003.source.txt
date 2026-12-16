@@ -1,0 +1,29 @@
+TAX   INVOICE
+Invoice no : RE-2024-8944
+Issued   : 11/10/2024
+Due   : 10/11/2024
+Terms   : Net 30
+To:   Marshall Ltd
+0 Wilkinson Squares
+Bullville
+SO9W 2GH
+From: Carr and Sons
+Flat 5
+Potts Port
+North Ann
+M12 5YU
+Tel +44116 496 0784
+----------------------------------------------------------------------------------------
+DESCRIPTION   QTY   PRICE   AMOUNT
+----------------------------------------------------------------------------------------
+Office chair   2   1,197.49   2,394.98
+Discovery and requirements workshop with 10   1,154.54   11,545.40
+finance stakeholders, including written
+summary of findings and recommendations
+Website maintenance   10   1,626.24   16,262.40
+Logo design   24   381.04   9,144.96
+Printer toner cartridge   1   1,817.00   1,817.00
+----------------------------------------------------------------------------------------
+Subtotal   41,164.74
+VAT (20%)   8,232.95
+Total GBP   49,397.69

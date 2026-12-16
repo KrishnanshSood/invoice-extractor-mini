@@ -1,0 +1,29 @@
+BRUN
+92, rue de Clément - 09132 Perrot-sur-Joubert
+Tel 02 50 99 72 23 accounts@joly.com
+Invoice
+Invoiced to:   Number   FAC-20083
+Langlois Marques S.A.R.L.   Invoice date   06/01/2024
+boulevard de Lagarde
+44574 Saint Roger
+Particulars   Amount
+Project management
+3 x 560,09 €   1 680,27 €
+Migration of legacy customer database to managed cloud instance with
+validation scripts and rollback plan
+5 x 2 303,49 €   11 517,45 €
+Bookkeeping
+5 x 164,88 €   824,40 €
+USB-C docking station
+12 x 2 262,46 €   27 149,52 €
+Annual software licence renewal for the project management suite, 25
+named seats, billed upfront for the period of twelve months
+12 x 531,24 €   6 374,88 €
+Security review
+7,5 x 1 223,58 €   9 176,85 €
+SEO audit
+3,75 x 1 154,41 €   4 329,04 €
+Sub-total   61 052,41 €
+TVA (20%)   12 210,48 €
+Total payable   73 262,89 €
+Settlement terms: Net 45

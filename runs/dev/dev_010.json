@@ -1,0 +1,169 @@
+{
+  "file": "dev_010.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 18.45,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "vendor_address"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "vendor_name",
+    "vendor_address"
+  ],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Pearson PLC",
+      "vendor_address": "63/16 Smith Pass, East Michael, ACT, 2975",
+      "invoice_number": "2024-4479",
+      "invoice_date": "2024-03-18",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Website maintenance",
+          "quantity": "3",
+          "unit_price": "1663.00",
+          "total": "4989.00"
+        },
+        {
+          "description": "UX design workshop",
+          "quantity": "5",
+          "unit_price": "1020.30",
+          "total": "5101.50"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+          "quantity": "12.5",
+          "unit_price": "1235.91",
+          "total": "15448.88"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months - phase 4",
+          "quantity": "1.5",
+          "unit_price": "294.00",
+          "total": "441.00"
+        }
+      ],
+      "subtotal": "25980.38",
+      "tax": "2598.04",
+      "total": "28578.42",
+      "currency": "AUD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.5,
+        "supporting_quote": "Pearson PLC",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "vendor_name appears under a customer label (bill to / customer); likely the buyer"
+        ]
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "63/16 Smith Pass, East Michael, ACT, 2975",
+        "reason": "Exact match in the source invoice, minor formatting difference.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "vendor_address appears under a customer label (bill to / customer); likely the buyer"
+        ]
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "2024-4479",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "18 March 2024",
+        "reason": "Exact match in the source invoice, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No due date is printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Website maintenance   A$1,663.00   3   A$4,989.00",
+        "reason": "All line items match the source invoice, minor formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "A$25,980.38",
+        "reason": "Exact match in the source invoice, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "A$2,598.04",
+        "reason": "Exact match in the source invoice, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "A$28,578.42",
+        "reason": "Exact match in the source invoice, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "All amounts in AUD",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

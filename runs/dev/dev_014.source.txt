@@ -1,0 +1,19 @@
+Begum,   French   and   Simpson   Invoice
+4 Patel Circle, Gillianton, M51 2LT
+BILLED TO   INVOICE NUMBER   CUSTOMER ID
+Field PLC   FAC-2024-4513   C77750
+4 James Bridge
+Baxtermouth   DATE OF ISSUE   PAYMENT DUE
+OL0N 4UH   06/10/2024   05/12/2024
+Item   Rate   Qty   Line Total
+Laptop stand   £1,771.00   10   £17,710.00
+Photography (half day)   £725.91   1   £725.91
+Domain renewal   £2,054.11   1   £2,054.11
+Design and print of trade show banners (2 x roll-up, 1 x backdrop), £1,435.46 12 £17,225.52
+delivered to venue
+Bookkeeping   £120.73   12   £1,448.76
+Software licence   £673.80   10   £6,738.00
+Subtotal   £45,902.30
+VAT (20%)   £9,180.46
+Amount Due   £55,082.76
+Terms: Net 60. Thank you for your business.

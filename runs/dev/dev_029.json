@@ -1,0 +1,160 @@
+{
+  "file": "dev_029.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 22.05,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Marks, Mckay and Jones",
+      "vendor_address": "99722 Joanna Plaza Suite 212, Matthewland, AB T5B6J2",
+      "invoice_number": "INV-11408",
+      "invoice_date": "2025-08-23",
+      "due_date": "2025-08-30",
+      "line_items": [
+        {
+          "description": "Payroll processing",
+          "quantity": "1",
+          "unit_price": "2398.26",
+          "total": "2398.26"
+        },
+        {
+          "description": "SEO audit",
+          "quantity": "3",
+          "unit_price": "2248.00",
+          "total": "6744.00"
+        },
+        {
+          "description": "Project management",
+          "quantity": "0.5",
+          "unit_price": "1484.17",
+          "total": "742.09"
+        },
+        {
+          "description": "Monitor 27 inch",
+          "quantity": "5",
+          "unit_price": "1017.85",
+          "total": "5089.25"
+        }
+      ],
+      "subtotal": "14973.60",
+      "tax": "1946.57",
+      "total": "16920.17",
+      "currency": "CAD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Marks,   Mckay   and Jones",
+        "reason": "No vendor name is printed on the invoice, but the extracted value matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "99722 Joanna Plaza Suite 212",
+        "reason": "The extracted address matches the invoice address, but the extracted value is missing the city and postal code.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice #:   INV-11408",
+        "reason": "The extracted invoice number matches the invoice header exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Date:   August 23, 2025",
+        "reason": "The extracted invoice date matches the invoice header exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "Due Date:   August 30, 2025",
+        "reason": "The extracted due date matches the invoice header exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Payroll processing   1   2,398.26 2,398.26",
+        "reason": "The extracted line items match the invoice, but the extracted value is missing the last item.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal   C$14,973.60",
+        "reason": "The extracted subtotal matches the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "HST (13%)   C$1,946.57",
+        "reason": "The extracted tax amount matches the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "TOTAL   C$16,920.17",
+        "reason": "The extracted total matches the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal   C$14,973.60",
+        "reason": "The extracted currency matches the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

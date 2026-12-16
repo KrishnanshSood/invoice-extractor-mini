@@ -1,0 +1,175 @@
+{
+  "file": "dev_014.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 23.06,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [
+    "invoice_date: 2024-06-10 -> 2024-10-06 (document uses day/month order)",
+    "due_date: 2024-05-12 -> 2024-12-05 (document uses day/month order)"
+  ],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Begum, French and Simpson",
+      "vendor_address": "4 Patel Circle, Gillianton, M51 2LT",
+      "invoice_number": "FAC-2024-4513",
+      "invoice_date": "2024-10-06",
+      "due_date": "2024-12-05",
+      "line_items": [
+        {
+          "description": "Laptop stand",
+          "quantity": "10",
+          "unit_price": "1771.00",
+          "total": "17710.00"
+        },
+        {
+          "description": "Photography (half day)",
+          "quantity": "1",
+          "unit_price": "725.91",
+          "total": "725.91"
+        },
+        {
+          "description": "Domain renewal",
+          "quantity": "1",
+          "unit_price": "2054.11",
+          "total": "2054.11"
+        },
+        {
+          "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+          "quantity": "12",
+          "unit_price": "1435.46",
+          "total": "17225.52"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "12",
+          "unit_price": "120.73",
+          "total": "1448.76"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "10",
+          "unit_price": "673.80",
+          "total": "6738.00"
+        }
+      ],
+      "subtotal": "45902.30",
+      "tax": "9180.46",
+      "total": "55082.76",
+      "currency": "GBP"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Begum,   French   and   Simpson",
+        "reason": "No vendor name is explicitly printed on the invoice, but the company name is mentioned in the header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "4 Patel Circle, Gillianton, M51 2LT",
+        "reason": "The vendor address is printed on the first line of the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "FAC-2024-4513",
+        "reason": "The invoice number is explicitly printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "06/10/2024",
+        "reason": "The invoice date is printed on the invoice, but the month and day are in the wrong order.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "05/12/2024",
+        "reason": "The due date is printed on the invoice, but the month and day are in the wrong order.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Laptop stand   £1,771.00   10   £17,710.00",
+        "reason": "The line items are printed on the invoice, but there are some discrepancies in the quantities and prices.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "£45,902.30",
+        "reason": "The subtotal is explicitly printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "£9,180.46",
+        "reason": "The tax amount is printed on the invoice, but it's not clear if this is the total tax or just the VAT.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "£55,082.76",
+        "reason": "The total amount is explicitly printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "£45,902.30",
+        "reason": "The currency is explicitly printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

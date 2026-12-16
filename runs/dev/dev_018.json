@@ -1,0 +1,176 @@
+{
+  "file": "dev_018.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 21.17,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "vendor_name"
+  ],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Evans Ltd",
+      "vendor_address": "00 Butler Crossing, New Barbaramouth, E2H 1LA",
+      "invoice_number": "RE-99770",
+      "invoice_date": "2024-02-20",
+      "due_date": "2024-02-27",
+      "line_items": [
+        {
+          "description": "Laptop stand",
+          "quantity": "0.5",
+          "unit_price": "2074.66",
+          "total": "1037.33"
+        },
+        {
+          "description": "Project management",
+          "quantity": "1",
+          "unit_price": "1422.95",
+          "total": "1422.95"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "12.5",
+          "unit_price": "608.53",
+          "total": "7606.63"
+        },
+        {
+          "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+          "quantity": "1",
+          "unit_price": "519.00",
+          "total": "519.00"
+        },
+        {
+          "description": "Network switch 24-port",
+          "quantity": "3",
+          "unit_price": "592.71",
+          "total": "1778.13"
+        },
+        {
+          "description": "Security review",
+          "quantity": "24",
+          "unit_price": "1046.57",
+          "total": "25117.68"
+        }
+      ],
+      "subtotal": "37481.72",
+      "tax": "7496.34",
+      "total": "44978.06",
+      "currency": "GBP"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.5,
+        "supporting_quote": "Evans Ltd",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "vendor_name appears under a customer label (bill to / customer); likely the buyer"
+        ]
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 1.0,
+        "supporting_quote": "00 Butler Crossing, New Barbaramouth, E2H 1LA",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "RE-99770",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "20/02/2024",
+        "reason": "Exact match in the source invoice, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "27/02/2024",
+        "reason": "Exact match in the source invoice, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Laptop stand £2,074.66 0.5 £1,037.33",
+        "reason": "All items match, but quantity of items is 6 in the source and 6 in the extracted data.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "£37,481.72",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "£7,496.34",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "£44,978.06",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "£1,037.33",
+        "reason": "Exact match in the source invoice, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

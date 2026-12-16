@@ -1,0 +1,187 @@
+{
+  "file": "dev_008.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 17.77,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 9,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 7: 3.75 x 1154.41 = 4329.04, not 4339.04",
+    "line totals sum to 61062.41, subtotal is 61052.41"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "BRUN",
+      "vendor_address": "92, rue de Clément - 09132 Perrot-sur-Joubert",
+      "invoice_number": "FAC-20083",
+      "invoice_date": "2024-01-06",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Project management",
+          "quantity": "3",
+          "unit_price": "560.09",
+          "total": "1680.27"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "5",
+          "unit_price": "2303.49",
+          "total": "11517.45"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "5",
+          "unit_price": "164.88",
+          "total": "824.40"
+        },
+        {
+          "description": "USB-C docking station",
+          "quantity": "12",
+          "unit_price": "2262.46",
+          "total": "27149.52"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+          "quantity": "12",
+          "unit_price": "531.24",
+          "total": "6374.88"
+        },
+        {
+          "description": "Security review",
+          "quantity": "7.5",
+          "unit_price": "1223.58",
+          "total": "9176.85"
+        },
+        {
+          "description": "SEO audit",
+          "quantity": "3.75",
+          "unit_price": "1154.41",
+          "total": "4339.04"
+        }
+      ],
+      "subtotal": "61052.41",
+      "tax": "12210.48",
+      "total": "73262.89",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "BRUN",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 1.0,
+        "supporting_quote": "92, rue de Clément - 09132 Perrot-sur-Joubert",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Number   FAC-20083",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "06/01/2024",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No due date is printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "Project management\n3 x 560,09 €   1 680,27 €",
+        "reason": "All line items match the source invoice text, including quantities, unit prices, and totals.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "item 7: 3.75 x 1154.41 = 4329.04, not 4339.04",
+          "line totals sum to 61062.41, subtotal is 61052.41",
+          "item 7 total 4339.04 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Sub-total   61 052,41 €",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "TVA (20%)   12 210,48 €",
+        "reason": "Exact match in the source invoice text, calculated as the sum of tax lines.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Total payable   73 262,89 €",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "3 x 560,09 €",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

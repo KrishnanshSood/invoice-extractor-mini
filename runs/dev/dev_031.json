@@ -1,0 +1,177 @@
+{
+  "file": "dev_031.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 24.02,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "vendor_address"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items",
+    "subtotal"
+  ],
+  "arithmetic_problems": [
+    "line totals sum to 22697.36, subtotal is 22947.36"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Berg, Munoz and Martinez",
+      "vendor_address": "812/61 Smith Interchange, East Tina, QLD, 2642",
+      "invoice_number": "RE-2025-2220",
+      "invoice_date": "2025-07-19",
+      "due_date": "2025-08-02",
+      "line_items": [
+        {
+          "description": "Translation services",
+          "quantity": "3",
+          "unit_price": "1051.62",
+          "total": "3154.86"
+        },
+        {
+          "description": "Monitor 27 inch",
+          "quantity": "10",
+          "unit_price": "1222.25",
+          "total": "12222.50"
+        },
+        {
+          "description": "Security review",
+          "quantity": "1.5",
+          "unit_price": "672.00",
+          "total": "1008.00"
+        },
+        {
+          "description": "Laptop stand",
+          "quantity": "5",
+          "unit_price": "1054.00",
+          "total": "5270.00"
+        },
+        {
+          "description": "Training session",
+          "quantity": "1",
+          "unit_price": "1042.00",
+          "total": "1042.00"
+        }
+      ],
+      "subtotal": "22947.36",
+      "tax": null,
+      "total": "22947.36",
+      "currency": "AUD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Berg, Munoz and Martinez",
+        "reason": "No vendor name is printed on the invoice, but the extracted value matches the 'From' field.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "812/61 Smith Interchange, East Tina, QLD, 2642",
+        "reason": "The extracted value matches the 'From' address on the invoice.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "RE-2025-2220",
+        "reason": "The extracted value matches the 'Invoice no' field exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "19 July 2025",
+        "reason": "The extracted value matches the 'Issued' field exactly after converting the date to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "02 August 2025",
+        "reason": "The extracted value matches the 'Due' field exactly after converting the date to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "Translation services   3   1,051.62   3,154.86",
+        "reason": "The extracted value matches the first item's line exactly, and the number of items and every quantity, unit price, and line total match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "line totals sum to 22697.36, subtotal is 22947.36"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.5,
+        "supporting_quote": "22,947.36",
+        "reason": "The extracted value matches the 'Subtotal' field exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "line totals sum to 22697.36, subtotal is 22947.36"
+        ]
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "The invoice does not print a tax amount, but the extracted value is null.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "22,947.36",
+        "reason": "The extracted value matches the 'Total AUD' field exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "AUD",
+        "reason": "The extracted value matches the 'Total AUD' field exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

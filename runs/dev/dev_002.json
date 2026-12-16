@@ -1,0 +1,166 @@
+{
+  "file": "dev_002.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 15.44,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 9,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Baker, Walker and Powell",
+      "vendor_address": "Flat 8, Mandy Forges, Danielleborough, LA1 3GD",
+      "invoice_number": "INV91335",
+      "invoice_date": "2024-06-28",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "SEO audit",
+          "quantity": "1.5",
+          "unit_price": "660.40",
+          "total": "990.60"
+        },
+        {
+          "description": "Photography (half day)",
+          "quantity": "4",
+          "unit_price": "646.00",
+          "total": "2584.00"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "10",
+          "unit_price": "1724.50",
+          "total": "17245.00"
+        },
+        {
+          "description": "Translation services",
+          "quantity": "12",
+          "unit_price": "1559.83",
+          "total": "18717.96"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "2.25",
+          "unit_price": "2348.98",
+          "total": "5285.21"
+        }
+      ],
+      "subtotal": "44822.77",
+      "tax": "8964.55",
+      "total": "53787.32",
+      "currency": "GBP"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.9,
+        "supporting_quote": "Baker,   Walker   and   Powell",
+        "reason": "Matches exactly with the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Flat 8, Mandy Forges, Danielleborough, LA1 3GD",
+        "reason": "Matches exactly with the invoice address.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.9,
+        "supporting_quote": "INV91335",
+        "reason": "Matches exactly with the invoice table.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "28/06/2024",
+        "reason": "Matches exactly with the invoice date, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No due date is printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "SEO audit   £660.40   1.5   £990.60",
+        "reason": "All line items match exactly with the invoice table, including quantities, prices, and totals.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "£44,822.77",
+        "reason": "Matches exactly with the subtotal line.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "£8,964.55",
+        "reason": "Matches exactly with the VAT line.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "£53,787.32",
+        "reason": "Matches exactly with the Amount Due line.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.9,
+        "supporting_quote": "£",
+        "reason": "Matches exactly with the currency symbol used throughout the invoice.",
+        "grounded": true,
+        "grounding_note": "currency symbol found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

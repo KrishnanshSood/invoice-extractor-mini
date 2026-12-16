@@ -1,0 +1,25 @@
+BOONE, KERR AND RYAN
+839 Samantha Oval - West Teresa, CA 33956
+Tel 521.878.5375
+a
+Invoice
+Invoiced to:   Number   2024/667
+|   Clark-Jordan   Invoice date   03/21/2024
+954 Casey Forks   Payment due by   04/04/2024
+Joneschester, AL 61332
+I
+Particulars   Amount
+a
+Website maintenance
+12 x $2,474.07   $29,688.84
+Consulting services
+12.5 x $2,374.00   $29,675.00
+Annual software licence renewal for the project management suite, 25 named
+seats, billed upfront for the period of twelve months
+24 x $1,873.29   $44,958.96
+|   Data migration
+1 x $760.58   $760.58
+Sub-total   $105,083.38
+Sales Tax (6.25%)   $6,567.71
+Total payable   $111,651.09
+» Settlement terms: Net 14

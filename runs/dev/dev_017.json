@@ -1,0 +1,190 @@
+{
+  "file": "dev_017.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 32.62,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items",
+    "subtotal",
+    "tax",
+    "total"
+  ],
+  "arithmetic_problems": [
+    "line totals sum to 52095.55, subtotal is 52195.55",
+    "subtotal 52195.55 + tax 10419.11 != total 62514.66"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Wright, Saunders and Brown",
+      "vendor_address": "Flat 56z, Gerald Path, East Seanville, N15 7HQ",
+      "invoice_number": "A-2024-0784",
+      "invoice_date": "2024-07-05",
+      "due_date": "2024-07-12",
+      "line_items": [
+        {
+          "description": "UX design workshop with validation scripts and rollback plan",
+          "quantity": "2.25",
+          "unit_price": "1676.96",
+          "total": "3773.16"
+        },
+        {
+          "description": "Laptop stand",
+          "quantity": "1",
+          "unit_price": "1805.75",
+          "total": "1805.75"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "5",
+          "unit_price": "2101.28",
+          "total": "10506.40"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "10",
+          "unit_price": "1959.76",
+          "total": "19597.60"
+        },
+        {
+          "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+          "quantity": "4",
+          "unit_price": "2424.00",
+          "total": "9696.00"
+        },
+        {
+          "description": "Printer toner cartridge",
+          "quantity": "24",
+          "unit_price": "279.86",
+          "total": "6716.64"
+        }
+      ],
+      "subtotal": "52195.55",
+      "tax": "10419.11",
+      "total": "62514.66",
+      "currency": "GBP"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Wright, Saunders   and Brown",
+        "reason": "No vendor name is printed on the invoice, but the extracted value matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Flat 56z",
+        "reason": "The extracted address matches the first line of the vendor's address, but the invoice does not include the full address.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice #:   A-2024-0784",
+        "reason": "The extracted invoice number matches the invoice header exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Date:   05 Jul 2024",
+        "reason": "The extracted invoice date matches the invoice header exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "Due Date:   12 Jul 2024",
+        "reason": "The extracted due date matches the invoice header exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "UX design workshop   2.25   1,676.96 3,773.16",
+        "reason": "The extracted line items match the invoice exactly, but the invoice does not include the full description of the last item.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "line totals sum to 52095.55, subtotal is 52195.55"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.5,
+        "supporting_quote": "Subtotal   £52,095.55",
+        "reason": "The extracted subtotal matches the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "line totals sum to 52095.55, subtotal is 52195.55",
+          "subtotal 52195.55 + tax 10419.11 != total 62514.66",
+          "52195.55 does not appear in the source"
+        ]
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.5,
+        "supporting_quote": "VAT (20%)   £10,419.11",
+        "reason": "The extracted tax amount matches the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "subtotal 52195.55 + tax 10419.11 != total 62514.66"
+        ]
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.5,
+        "supporting_quote": "TOTAL   £62,514.66",
+        "reason": "The extracted total matches the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "subtotal 52195.55 + tax 10419.11 != total 62514.66"
+        ]
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal   £52,095.55",
+        "reason": "The extracted currency matches the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

@@ -1,0 +1,18 @@
+TAX INVOICE
+Invoice no -: 2024-2598
+'   Issued   : 12.09.2024
+Due   : 27.10.2024
+Terms   : Net 45   .   .
+To:   Gasser Bucher & Sdéhne
+Wuthrichstrasse 26
+7607 Uster
+From: Riiegg GmbH
+Tel +41 56 853 75 36   3
+accounts@furrer.info
+DESCRIPTION   ory   ' ‘PRICE   AMOUNT
+Annual software licence renewal for the   1   ’   1'758.00   1°758.00
+project management suite, 25 named seats,
+billed upfront for the period of twelve
+months
+Subtotal   1'758.00
+Total CHF   1'758.00

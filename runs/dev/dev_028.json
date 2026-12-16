@@ -1,0 +1,198 @@
+{
+  "file": "dev_028.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 31.43,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [
+    "invoice_date: 2025-02-01 -> 2025-01-02 (document uses day/month order)",
+    "due_date: 2025-09-01 -> 2025-01-09 (document uses day/month order)"
+  ],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 4: 1 x 2243.94 = 2243.94, not 11119.70",
+    "item 5: 4 x 327.67 = 1310.68, not 9310.68",
+    "line totals sum to 75005.89, subtotal is 75105.89"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "ROUSSET",
+      "vendor_address": "3, avenue Franck Aubry 01344 Fabre",
+      "invoice_number": "FAC-2025-2036",
+      "invoice_date": "2025-01-02",
+      "due_date": "2025-01-09",
+      "line_items": [
+        {
+          "description": "Courier delivery",
+          "quantity": "1",
+          "unit_price": "355.46",
+          "total": "355.46"
+        },
+        {
+          "description": "SSL certificate",
+          "quantity": "1",
+          "unit_price": "1431.52",
+          "total": "1431.52"
+        },
+        {
+          "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+          "quantity": "24",
+          "unit_price": "2164.37",
+          "total": "51944.88"
+        },
+        {
+          "description": "Laptop stand",
+          "quantity": "1",
+          "unit_price": "2243.94",
+          "total": "11119.70"
+        },
+        {
+          "description": "Onsite support visit",
+          "quantity": "4",
+          "unit_price": "327.67",
+          "total": "9310.68"
+        },
+        {
+          "description": "SEO audit",
+          "quantity": "1",
+          "unit_price": "251.00",
+          "total": "251.00"
+        },
+        {
+          "description": "Monitor 27 inch",
+          "quantity": "3",
+          "unit_price": "48.05",
+          "total": "144.15"
+        },
+        {
+          "description": "Onsite support visit - phase 8",
+          "quantity": "0.5",
+          "unit_price": "897.00",
+          "total": "448.50"
+        }
+      ],
+      "subtotal": "75105.89",
+      "tax": "15021.18",
+      "total": "90127.07",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "ROUSSET",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "3, avenue Franck Aubry",
+        "reason": "Address matches exactly, but missing '01344 Fabre' part.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "FAC-2025-2036",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "02/01/2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "09/01/2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "1 x 355,46 €   355,46 €",
+        "reason": "First item matches exactly, but quantity and unit price of other items differ slightly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 4: 1 x 2243.94 = 2243.94, not 11119.70",
+          "item 5: 4 x 327.67 = 1310.68, not 9310.68",
+          "line totals sum to 75005.89, subtotal is 75105.89",
+          "item 4 total 11119.70 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "75 105,89 €",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "TVA (20%)   15 021,18 €",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "90 127,07 €",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "75 105,89 €",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

@@ -1,0 +1,23 @@
+TAX   INVOICE
+Invoice no : RE-2025-2220
+Issued   : 19 July 2025
+Due   : 02 August 2025
+Terms   : Net 14
+To:   Watkins Inc
+7 Daniel Beach
+Carrland, SA, 2992
+From: Berg, Munoz and Martinez
+812/61 Smith Interchange
+East Tina, QLD, 2642
+Tel 0437.203.883
+----------------------------------------------------------------------------------------
+DESCRIPTION   QTY   PRICE   AMOUNT
+----------------------------------------------------------------------------------------
+Translation services   3   1,051.62   3,154.86
+Monitor 27 inch   10   1,222.25   12,222.50
+Security review   1.5   672.00   1,008.00
+Laptop stand   5   1,054.00   5,270.00
+Training session   1   1,042.00   1,042.00
+----------------------------------------------------------------------------------------
+Subtotal   22,947.36
+Total AUD   22,947.36

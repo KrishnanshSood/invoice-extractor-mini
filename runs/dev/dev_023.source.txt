@@ -1,0 +1,23 @@
+TAX   INVOICE
+Invoice no : 2025-6907
+Issued   : 29.09.2025
+Due   : 29.10.2025
+Terms   : Net 30
+To:   Zobel GbR
+Kästergasse 645
+60381 Donaueschingen
+From: Hermann GmbH & Co. KG
+Annekatrin-Juncken-Platz 34
+06979 Husum
+----------------------------------------------------------------------------------------
+DESCRIPTION   QTY   PRICE   AMOUNT
+----------------------------------------------------------------------------------------
+Copywriting   2,25   275,74   620,42
+Printer toner cartridge   24   858,90   20.613,60
+Cloud hosting (monthly)   2   1.614,71   3.229,42
+Bookkeeping   12   779,00   9.348,00
+Training session   2   1.497,17   2.994,34
+----------------------------------------------------------------------------------------
+Subtotal   36.805,78
+MwSt. (7%)   2.576,40
+Total EUR   39.382,18

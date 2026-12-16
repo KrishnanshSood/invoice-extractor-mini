@@ -1,0 +1,184 @@
+{
+  "file": "dev_024.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 22.76,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "due_date",
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 6: 24 x 1545.64 = 37095.36, not 37195.36",
+    "line totals sum to 45645.75, subtotal is 45545.75"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "RAMIREZ LLC",
+      "vendor_address": "Suite 473 18 Sanchez Formation - North Alexis, VIC, 0879",
+      "invoice_number": "FAC-61816",
+      "invoice_date": "2024-08-28",
+      "due_date": "2024-09-11",
+      "line_items": [
+        {
+          "description": "Network switch 24-port",
+          "quantity": "3",
+          "unit_price": "317.86",
+          "total": "953.58"
+        },
+        {
+          "description": "Data migration",
+          "quantity": "1",
+          "unit_price": "1179.81",
+          "total": "1179.81"
+        },
+        {
+          "description": "SEO audit",
+          "quantity": "24",
+          "unit_price": "123.57",
+          "total": "2965.68"
+        },
+        {
+          "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+          "quantity": "2.25",
+          "unit_price": "1011.77",
+          "total": "2276.48"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "1.5",
+          "unit_price": "716.56",
+          "total": "1074.84"
+        },
+        {
+          "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+          "quantity": "24",
+          "unit_price": "1545.64",
+          "total": "37195.36"
+        }
+      ],
+      "subtotal": "45545.75",
+      "tax": "4554.58",
+      "total": "50100.33",
+      "currency": "AUD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "RAMIREZ   LLC",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 1.0,
+        "supporting_quote": "Suite 473 18 Sanchez Formation - North Alexis, VIC, 0879",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Number   FAC-61816",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice date 28 August 2024",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.5,
+        "supporting_quote": "Payment due b11y September 2024",
+        "reason": "Close match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "2024-09-11 is not printed in the source"
+        ]
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "Network switch 24-port\n3 x A$317.86   A$953.58",
+        "reason": "All line items match the source invoice text, but the quantity of the last item is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 6: 24 x 1545.64 = 37095.36, not 37195.36",
+          "line totals sum to 45645.75, subtotal is 45545.75",
+          "item 6 total 37195.36 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Sub-total   A$45,545.75",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "GST (10%)   A$4,554.58",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Total payable   A$50,100.33",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "All amounts in AUD",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

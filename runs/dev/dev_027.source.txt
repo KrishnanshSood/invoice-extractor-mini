@@ -1,0 +1,32 @@
+TAX   INVOICE
+Invoice no : 2025/147
+Issued   : 21/07/2025
+Terms   : Net 45
+To:   Rodriguez Albert S.A.S.
+44, rue Cécile Léger
+97115 Girard
+From: Lucas SARL
+76, rue de Vallet
+28628 Saint WilliamBourg
+Tel +33 4 84 15 07 35
+----------------------------------------------------------------------------------------
+DESCRIPTION   QTY   PRICE   AMOUNT
+----------------------------------------------------------------------------------------
+Discovery and requirements workshop with 2,25   645,00   1 451,25
+finance stakeholders, including written
+summary of findings and recommendations
+Photography (half day)   12,5   2 177,13   27 214,13
+Discovery and requirements workshop with 7,5   1 270,46   9 528,45
+finance stakeholders, including written
+summary of findings and recommendations -
+phase 3
+Emergency call-out for server room power 1   2 129,00   2 129,00
+fault outside business hours, engineer time
+and parts
+Laptop stand   10   1 161,00   11 610,00
+Data migration   2   1 249,89   2 499,78
+Data migration - phase 7   5   854,38   4 271,90
+----------------------------------------------------------------------------------------
+Subtotal   58 704,51
+TVA (10%)   5 870,45
+Total EUR   64 574,96

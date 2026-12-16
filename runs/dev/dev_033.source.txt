@@ -1,0 +1,26 @@
+INVOICE
+Bhandari-Hans
+H.No. 424
+Jayaraman Chowk, Gorakhpur 314200   Invoice #:   FAC-49233
+Tel 6979053473   Date:   22 Nov 2024
+accounts@wason.com   Due Date:   22 Dec 2024
+BILL TO
+Mani LLC
+03
+Bhatti Circle, Siliguri 251507
+Description   Qty   Unit Price Amount
+Software licence   5   302.30   1,511.50
+Monitor 27 inch   3   434.30   1,302.90
+Quarterly preventive maintenance of air conditioning units on floors 2 3.75 2,237.00 8,388.75
+and 3, including filter replacement and refrigerant check
+Monitor 27 inch - phase 4   0.5   341.60   170.80
+Cloud hosting (monthly)   1.5   1,777.00 2,665.50
+Cloud hosting (monthly) - phase 6   1   40.76   40.76
+Payroll processing   3   709.15   2,127.45
+Subtotal   Rs.16,297.66
+CGST 9%   Rs.1,458.69
+SGST 9%   Rs.1,458.69
+TOTAL   Rs.19,215.04
+All amounts in INR
+Payment terms: Net 30
+Bank account: 98-5618-297765

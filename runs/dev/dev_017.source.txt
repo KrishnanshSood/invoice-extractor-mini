@@ -1,0 +1,27 @@
+INVOICE
+Wright, Saunders   and Brown
+Flat 56z
+Gerald Path   Invoice #:   A-2024-0784
+East Seanville   Date:   05 Jul 2024
+N15 7HQ   Due Date:   12 Jul 2024
+Tel +44(0)1614960832
+accounts@kaur-stephens.co.uk
+BILL TO
+Newman-Smith
+40 Adam Prairie
+Jennifermouth
+BL4V 0TZ
+Description   Qty   Unit Price Amount
+UX design workshop   2.25   1,676.96 3,773.16
+Laptop stand   1   1,805.75 1,805.75
+Copywriting   5   2,101.28 10,506.40
+Migration of legacy customer database to managed cloud instance 10 1,959.76 19,597.60
+with validation scripts and rollback plan
+Emergency call-out for server room power fault outside business 4 2,424.00 9,696.00
+hours, engineer time and parts
+Printer toner cartridge   24   279.86   6,716.64
+Subtotal   £52,095.55
+VAT (20%)   £10,419.11
+TOTAL   £62,514.66
+Payment terms: Net 7
+Bank account: 62-7492-863068

@@ -1,0 +1,166 @@
+{
+  "file": "dev_003.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 25.07,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Carr and Sons",
+      "vendor_address": "Flat 5, Potts Port, North Ann, M12 5YU",
+      "invoice_number": "RE-2024-8944",
+      "invoice_date": "2024-10-11",
+      "due_date": "2024-11-10",
+      "line_items": [
+        {
+          "description": "Office chair",
+          "quantity": "2",
+          "unit_price": "1197.49",
+          "total": "2394.98"
+        },
+        {
+          "description": "Discovery and requirements workshop with 10 finance stakeholders, including written summary of findings and recommendations",
+          "quantity": "10",
+          "unit_price": "1154.54",
+          "total": "11545.40"
+        },
+        {
+          "description": "Website maintenance",
+          "quantity": "10",
+          "unit_price": "1626.24",
+          "total": "16262.40"
+        },
+        {
+          "description": "Logo design",
+          "quantity": "24",
+          "unit_price": "381.04",
+          "total": "9144.96"
+        },
+        {
+          "description": "Printer toner cartridge",
+          "quantity": "1",
+          "unit_price": "1817.00",
+          "total": "1817.00"
+        }
+      ],
+      "subtotal": "41164.74",
+      "tax": "8232.95",
+      "total": "49397.69",
+      "currency": "GBP"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "From: Carr and Sons",
+        "reason": "No vendor name is printed on the invoice, but the document does print the 'From' field, which is the vendor.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Flat 5\nPotts Port\nNorth Ann\nM12 5YU",
+        "reason": "The extracted address matches the source, but the line breaks are not exactly the same.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice no : RE-2024-8944",
+        "reason": "The extracted invoice number matches the source exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "Issued   : 11/10/2024",
+        "reason": "The extracted date matches the source, but the format is not exactly the same (source has day/month/year, while extracted has year-month-day).",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "Due   : 10/11/2024",
+        "reason": "The extracted date matches the source, but the format is not exactly the same (source has day/month/year, while extracted has year-month-day).",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Office chair   2   1,197.49   2,394.98",
+        "reason": "The extracted line items match the source, but the quantity and unit price formats are not exactly the same (source has commas, while extracted does not).",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal   41,164.74",
+        "reason": "The extracted subtotal matches the source exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "VAT (20%)   8,232.95",
+        "reason": "The extracted tax value matches the source, but the format is not exactly the same (source has 'VAT (20%)', while extracted is just the value).",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Total GBP   49,397.69",
+        "reason": "The extracted total matches the source exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Total GBP   49,397.69",
+        "reason": "The extracted currency matches the source exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

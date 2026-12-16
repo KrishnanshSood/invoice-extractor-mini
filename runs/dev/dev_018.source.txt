@@ -1,0 +1,19 @@
+Brown   Group   Invoice
+00 Butler Crossing, New Barbaramouth, E2H 1LA
+BILLED TO   INVOICE NUMBER   CUSTOMER ID
+Evans Ltd   RE-99770   C67420
+322 Lucy Dam
+East Georgiahaven   DATE OF ISSUE   PAYMENT DUE
+E98 5WF   20/02/2024   27/02/2024
+Item   Rate   Qty   Line Total
+Laptop stand   £2,074.66   0.5   £1,037.33
+Project management   £1,422.95   1   £1,422.95
+Software licence   £608.53   12.5   £7,606.63
+Discovery and requirements workshop with finance stakeholders, £519.00 1 £519.00
+including written summary of findings and recommendations
+Network switch 24-port   £592.71   3   £1,778.13
+Security review   £1,046.57   24   £25,117.68
+Subtotal   £37,481.72
+VAT (20%)   £7,496.34
+Amount Due   £44,978.06
+Terms: Net 7. Thank you for your business.

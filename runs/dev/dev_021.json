@@ -1,0 +1,166 @@
+{
+  "file": "dev_021.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 28.42,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Knowles, Walker and Griffiths",
+      "vendor_address": "Studio 99, Henry Lodge, Lake Darren, M8 1NN",
+      "invoice_number": "#1728",
+      "invoice_date": "2024-04-16",
+      "due_date": "2024-05-31",
+      "line_items": [
+        {
+          "description": "Office chair",
+          "quantity": "5",
+          "unit_price": "896.00",
+          "total": "4480.00"
+        },
+        {
+          "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+          "quantity": "12.5",
+          "unit_price": "403.00",
+          "total": "5037.50"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "7.5",
+          "unit_price": "1754.96",
+          "total": "13162.20"
+        },
+        {
+          "description": "Website maintenance",
+          "quantity": "24",
+          "unit_price": "2027.58",
+          "total": "48661.92"
+        },
+        {
+          "description": "Translation services",
+          "quantity": "24",
+          "unit_price": "265.90",
+          "total": "6381.60"
+        }
+      ],
+      "subtotal": "77723.22",
+      "tax": "15544.64",
+      "total": "93267.86",
+      "currency": "GBP"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Knowles,   Walker   and   Griffiths",
+        "reason": "No vendor name is printed on the invoice, but the extracted value matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Studio 99",
+        "reason": "The extracted address matches the invoice header, but the line 'Henry Lodge, Lake Darren, M8 1NN' is not quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "#1728",
+        "reason": "The extracted invoice number matches the invoice header exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "16 April 2024",
+        "reason": "The extracted invoice date matches the invoice header exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "31 May 2024",
+        "reason": "The extracted due date matches the invoice header exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Office chair   5   896.00   4,480.00",
+        "reason": "The extracted line items match the invoice body exactly, but the quantity of items is not quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "£77,723.22",
+        "reason": "The extracted subtotal matches the invoice footer exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "£15,544.64",
+        "reason": "The extracted tax amount matches the invoice footer exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "£93,267.86",
+        "reason": "The extracted total matches the invoice footer exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "£77,723.22",
+        "reason": "The extracted currency matches the invoice footer exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "file": "dev_015.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 37.57,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Boone, Kerr and Ryan",
+      "vendor_address": "83934 Schwartz Forest Suite 714 East Christopher, YT J4V7N7",
+      "invoice_number": "#64450",
+      "invoice_date": "2025-09-18",
+      "due_date": "2025-11-17",
+      "line_items": [
+        {
+          "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+          "quantity": "0.5",
+          "unit_price": "2395.00",
+          "total": "1197.50"
+        },
+        {
+          "description": "USB-C docking station",
+          "quantity": "3.75",
+          "unit_price": "2069.00",
+          "total": "7758.75"
+        },
+        {
+          "description": "Printer toner cartridge",
+          "quantity": "3",
+          "unit_price": "2322.01",
+          "total": "6966.03"
+        },
+        {
+          "description": "Design and print of trade show banners (2 x 1 roll-up, 1 x backdrop), delivered to venue",
+          "quantity": "1",
+          "unit_price": "1299.00",
+          "total": "1299.00"
+        },
+        {
+          "description": "Monitor 27 inch",
+          "quantity": "1",
+          "unit_price": "1638.68",
+          "total": "1638.68"
+        },
+        {
+          "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+          "quantity": "3",
+          "unit_price": "1320.82",
+          "total": "3962.46"
+        },
+        {
+          "description": "Office chair",
+          "quantity": "7.5",
+          "unit_price": "585.64",
+          "total": "4392.30"
+        }
+      ],
+      "subtotal": "27214.72",
+      "tax": "3537.91",
+      "total": "30752.63",
+      "currency": "CAD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "From: Boone, Kerr and Ryan",
+        "reason": "The invoice clearly states the vendor name as 'Boone, Kerr and Ryan'.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "83934 Schwartz Forest Suite 714 East Christopher, YT J4V7N7",
+        "reason": "The vendor address is clearly stated on the invoice, but the quote only includes one line.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.95,
+        "supporting_quote": "Invoice no : #64450",
+        "reason": "The invoice number is clearly stated on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.95,
+        "supporting_quote": "Issued   : September 18, 2025",
+        "reason": "The invoice date is clearly stated on the invoice, and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.95,
+        "supporting_quote": "Due   : November 17, 2025",
+        "reason": "The due date is clearly stated on the invoice, and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Emergency call-out for server room power fault 0.5 2,395.00   1,197.50",
+        "reason": "The line items are clearly stated on the invoice, and match the extracted values exactly. However, the quote only includes the first item's line.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "Subtotal   27,214.72",
+        "reason": "The subtotal is clearly stated on the invoice, and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "HST (13%)   3,537.91",
+        "reason": "The tax amount is clearly stated on the invoice, and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "Total CAD   30,752.63",
+        "reason": "The total amount is clearly stated on the invoice, and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.95,
+        "supporting_quote": "Total CAD   30,752.63",
+        "reason": "The currency is clearly stated on the invoice, and matches the extracted value exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}
