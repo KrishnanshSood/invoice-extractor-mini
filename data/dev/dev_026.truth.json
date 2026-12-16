@@ -1,0 +1,19 @@
+{
+  "vendor_name": "Smith Group",
+  "vendor_address": "0049 Hayley Road, Morganland, FL 62047",
+  "invoice_number": "#2025-3879",
+  "invoice_date": "2025-09-25",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "Website maintenance",
+      "quantity": "4",
+      "unit_price": "938.18",
+      "total": "3752.72"
+    }
+  ],
+  "subtotal": "3752.72",
+  "tax": "262.69",
+  "total": "4015.41",
+  "currency": "USD"
+}

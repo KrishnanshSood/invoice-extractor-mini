@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Brookes Ltd",
+  "vendor_address": "45 Turner Gardens, Kevinborough, IV89 5SG",
+  "invoice_number": "RE-2025-4712",
+  "invoice_date": "2025-04-15",
+  "due_date": "2025-05-15",
+  "line_items": [
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "1",
+      "unit_price": "527.74",
+      "total": "527.74"
+    },
+    {
+      "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+      "quantity": "2",
+      "unit_price": "953.17",
+      "total": "1906.34"
+    },
+    {
+      "description": "Consulting services",
+      "quantity": "12.5",
+      "unit_price": "2256.00",
+      "total": "28200.00"
+    },
+    {
+      "description": "Domain renewal",
+      "quantity": "2.25",
+      "unit_price": "787.66",
+      "total": "1772.24"
+    },
+    {
+      "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations - phase 5",
+      "quantity": "24",
+      "unit_price": "554.07",
+      "total": "13297.68"
+    },
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "12",
+      "unit_price": "1130.09",
+      "total": "13561.08"
+    }
+  ],
+  "subtotal": "59265.08",
+  "tax": "11853.02",
+  "total": "71118.10",
+  "currency": "GBP"
+}

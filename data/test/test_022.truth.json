@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Baker Ltd",
+  "vendor_address": "8 Leigh Junction, North Judith, SP9H 4HQ",
+  "invoice_number": "INV-79400",
+  "invoice_date": "2024-01-02",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "Security review",
+      "quantity": "24",
+      "unit_price": "2348.00",
+      "total": "56352.00"
+    },
+    {
+      "description": "Logo design",
+      "quantity": "24",
+      "unit_price": "1826.40",
+      "total": "43833.60"
+    },
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "12.5",
+      "unit_price": "2494.09",
+      "total": "31176.13"
+    }
+  ],
+  "subtotal": "131361.73",
+  "tax": "26272.35",
+  "total": "157634.08",
+  "currency": "GBP"
+}

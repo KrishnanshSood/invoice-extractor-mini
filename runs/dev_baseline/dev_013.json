@@ -1,0 +1,153 @@
+{
+  "file": "dev_013.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 22.46,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 8,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Robin",
+      "vendor_address": null,
+      "invoice_number": "BL72249",
+      "invoice_date": "2025-05-29",
+      "due_date": "2025-06-05",
+      "line_items": [
+        {
+          "description": "Printer toner. cartridge",
+          "quantity": "5",
+          "unit_price": "901.00",
+          "total": "4505.00"
+        },
+        {
+          "description": "Laptop stand ee",
+          "quantity": "14",
+          "unit_price": "71.62",
+          "total": "535.81"
+        },
+        {
+          "description": "Photography (half day) jhe Yipes",
+          "quantity": "2",
+          "unit_price": "16.27",
+          "total": "324.41"
+        },
+        {
+          "description": "Training session tes",
+          "quantity": "1",
+          "unit_price": "661.69",
+          "total": "661.69"
+        },
+        {
+          "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+          "quantity": "12.5",
+          "unit_price": "1039.97",
+          "total": "12999.63"
+        }
+      ],
+      "subtotal": "21726.54",
+      "tax": null,
+      "total": "21726.54",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Robin : INVOIC E",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice #: BL72249",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "; Date: 29/05/2025",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.8,
+        "supporting_quote": ": Due Date: 05/06/2025 “f",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.6,
+        "supporting_quote": "Printer toner. cartridge 5 901,00 4 505,00\nLaptop stand ee 14 071,62 535,81\nPhotography (half day) jhe Yipes 2 016,27 3 024,41\n; Training session tes 661,69 661,69\nDiscovery and requirements workshop with finance stakeholders, 12,5 1 039,97 12 999.63",
+        "reason": "The extracted values are close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal 21 726,54 €",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "TOTAL 21 726,54 €",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal 21 726,54 €",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

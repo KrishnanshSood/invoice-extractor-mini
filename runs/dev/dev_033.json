@@ -1,0 +1,190 @@
+{
+  "file": "dev_033.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 37.84,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 2,
+    "failed_fields": [
+      "vendor_address",
+      "line_items"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 5: 1.5 x 1777.00 = 2665.50, not 2655.50",
+    "line totals sum to 16197.66, subtotal is 16297.66"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Bhandari-Hans",
+      "vendor_address": "H.No. 424, Jayaraman Chowk, Gorakhpur 314200",
+      "invoice_number": "FAC-49233",
+      "invoice_date": "2024-11-22",
+      "due_date": "2024-12-22",
+      "line_items": [
+        {
+          "description": "Software licence",
+          "quantity": "5",
+          "unit_price": "302.30",
+          "total": "1511.50"
+        },
+        {
+          "description": "Monitor 27 inch",
+          "quantity": "3",
+          "unit_price": "434.30",
+          "total": "1302.90"
+        },
+        {
+          "description": "Quarterly preventive maintenance of air conditioning units on floors 2 3.75, and 3, including filter replacement and refrigerant check",
+          "quantity": "3.75",
+          "unit_price": "2237.00",
+          "total": "8388.75"
+        },
+        {
+          "description": "Monitor 27 inch - phase 4",
+          "quantity": "0.5",
+          "unit_price": "341.60",
+          "total": "170.80"
+        },
+        {
+          "description": "Cloud hosting (monthly)",
+          "quantity": "1.5",
+          "unit_price": "1777.00",
+          "total": "2655.50"
+        },
+        {
+          "description": "Cloud hosting (monthly) - phase 6",
+          "quantity": "1",
+          "unit_price": "40.76",
+          "total": "40.76"
+        },
+        {
+          "description": "Payroll processing",
+          "quantity": "3",
+          "unit_price": "709.15",
+          "total": "2127.45"
+        }
+      ],
+      "subtotal": "16297.66",
+      "tax": "2917.38",
+      "total": "19215.04",
+      "currency": "INR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Bhandari-Hans",
+        "reason": "No other name is printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "H.No. 424, Jayaraman Chowk, Gorakhpur 314200",
+        "reason": "The address is printed on the invoice and matches exactly.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "FAC-49233",
+        "reason": "The invoice number is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "22 Nov 2024",
+        "reason": "The invoice date is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "22 Dec 2024",
+        "reason": "The due date is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": "Software licence   5   302.30   1,511.50\nMonitor 27 inch   3   434.30   1,302.90\nQuarterly preventive maintenance of air conditioning units on floors 2 3.75, and 3, including filter replacement and refrigerant check   3.75   2,237.00   8,388.75\nMonitor 27 inch - phase 4   0.5   341.60   170.80\nCloud hosting (monthly)   1.5   1,777.00 2,665.50\nCloud hosting (monthly) - phase 6   1   40.76   40.76\nPayroll processing   3   709.15   2,127.45",
+        "reason": "The line items are printed on the invoice and match exactly.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 5: 1.5 x 1777.00 = 2665.50, not 2655.50",
+          "line totals sum to 16197.66, subtotal is 16297.66",
+          "item 5 total 2655.50 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Rs.16,297.66",
+        "reason": "The subtotal is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "CGST 9%   Rs.1,458.69\nSGST 9%   Rs.1,458.69",
+        "reason": "The tax amount is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Rs.19,215.04",
+        "reason": "The total is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "All amounts in INR",
+        "reason": "The currency is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

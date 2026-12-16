@@ -1,0 +1,25 @@
+{
+  "vendor_name": "Turner and Sons",
+  "vendor_address": "054 Harris Divide, Smithton, NL N7G1C8",
+  "invoice_number": "94033",
+  "invoice_date": "2025-06-08",
+  "due_date": "2025-08-07",
+  "line_items": [
+    {
+      "description": "Data migration",
+      "quantity": "1",
+      "unit_price": "1376.00",
+      "total": "1376.00"
+    },
+    {
+      "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+      "quantity": "0.5",
+      "unit_price": "1394.52",
+      "total": "697.26"
+    }
+  ],
+  "subtotal": "2073.26",
+  "tax": null,
+  "total": "2073.26",
+  "currency": "CAD"
+}

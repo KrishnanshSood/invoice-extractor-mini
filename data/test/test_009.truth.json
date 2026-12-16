@@ -1,0 +1,25 @@
+{
+  "vendor_name": "Newman-Ortiz",
+  "vendor_address": null,
+  "invoice_number": "#41631",
+  "invoice_date": "2025-11-01",
+  "due_date": "2025-12-16",
+  "line_items": [
+    {
+      "description": "Website maintenance",
+      "quantity": "1",
+      "unit_price": "2464.11",
+      "total": "2464.11"
+    },
+    {
+      "description": "Onsite support visit",
+      "quantity": "2.25",
+      "unit_price": "2262.66",
+      "total": "5090.99"
+    }
+  ],
+  "subtotal": "7555.10",
+  "tax": "623.30",
+  "total": "8178.40",
+  "currency": "USD"
+}

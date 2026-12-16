@@ -1,0 +1,16 @@
+{
+  "file": "dev_025.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 19.28,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 0,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "error": "ValueError: Extractor failed after 3 attempts. Last error: 2 validation errors for ExtractedInvoice\nline_items.1.quantity\n  Decimal input should be an integer, float, string or Decimal object [type=decimal_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.13/v/decimal_type\nline_items.1.unit_price\n  Decimal input should be an integer, float, string or Decimal object [type=decimal_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.13/v/decimal_type",
+  "result": null
+}

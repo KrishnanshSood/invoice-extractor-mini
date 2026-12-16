@@ -1,0 +1,155 @@
+{
+  "file": "test_025.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 23.66,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "line_items"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "due_date",
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 1: 2.25 x 2326.13 = 5233.79, not 233.79",
+    "line totals sum to 233.79, subtotal is 19615.31"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Smith-Johnson",
+      "vendor_address": "2916 Donna Missian Suite 244, Nguyenborough, KS 98900",
+      "invoice_number": "2025/295",
+      "invoice_date": "2025-06-11",
+      "due_date": "2025-07-11",
+      "line_items": [
+        {
+          "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+          "quantity": "2.25",
+          "unit_price": "2326.13",
+          "total": "233.79"
+        }
+      ],
+      "subtotal": "19615.31",
+      "tax": null,
+      "total": "19615.31",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Smith-Johnson",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "2916 Donna Missian Suite 244",
+        "reason": "Address line found in the source invoice, but missing 'Nguyenborough, KS 98900' which is also present.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "2025/295",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "June 11, 2025",
+        "reason": "Exact match in the source invoice, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.4,
+        "supporting_quote": "July 411, 2025",
+        "reason": "Plausible but unclear due date, as 'July 411' is ambiguous.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": [
+          "2025-07-11 is not printed in the source"
+        ]
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "Number of items and quantities do not match the source invoice.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0,
+        "check_failures": [
+          "item 1: 2.25 x 2326.13 = 5233.79, not 233.79",
+          "line totals sum to 233.79, subtotal is 19615.31"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "$19,615.31",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No tax line found in the source invoice. [absence confirmed: no tax line or tax keyword anywhere in the source]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "$19,615.31",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "USD",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

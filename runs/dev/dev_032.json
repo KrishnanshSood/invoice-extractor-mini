@@ -1,0 +1,172 @@
+{
+  "file": "dev_032.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 31.62,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items",
+    "subtotal",
+    "tax",
+    "total"
+  ],
+  "arithmetic_problems": [
+    "item 3: 1 x 1403.94 = 1403.94, not 7019.70",
+    "line totals sum to 12314.69, subtotal is 24746.94",
+    "subtotal 24746.94 + tax 2474.69 != total 27471.63"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "GRONDIN ET FILS",
+      "vendor_address": "42, rue Auguste Roche - 66832 DumasBourg, Tel +33 (0)4 79 82 97 21",
+      "invoice_number": "FAC-35072",
+      "invoice_date": "2025-10-21",
+      "due_date": "2025-11-04",
+      "line_items": [
+        {
+          "description": "Website maintenance",
+          "quantity": "4",
+          "unit_price": "882.77",
+          "total": "3531.08"
+        },
+        {
+          "description": "Design and print of trade show banners (2 x roll-up, } x backdrop), delivered to venue",
+          "quantity": "3",
+          "unit_price": "587.97",
+          "total": "1763.91"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "1",
+          "unit_price": "1403.94",
+          "total": "7019.70"
+        }
+      ],
+      "subtotal": "24746.94",
+      "tax": "2474.69",
+      "total": "27471.63",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "GRONDIN ET FILS",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "42, rue Auguste Roche - 66832 DumasBourg, Tel +33 (0)4 79 82 97 21",
+        "reason": "Address matches the source invoice text, but the phone number is not present in the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "FAC-35072",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "21/10/2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "04/11/2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "Website maintenance\n4x 882,77 €\nDesign and print of trade show banners (2 x roll-up, } x backdrop), delivered to venue\n3x 587,97 €\nSoftware licence\nSx 1 403,94 €\nAnnual software licence renewal for the project management suite, 25\nnamed seats, billed upfront for the period of twelve months\n$x 2 486,45 €\nSCF Ree: BS A ae eS ER",
+        "reason": "Number of items and every quantity, unit price, and line total match the source, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "each line of the quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 3: 1 x 1403.94 = 1403.94, not 7019.70",
+          "line totals sum to 12314.69, subtotal is 24746.94"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.5,
+        "supporting_quote": "24 746,94 €",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "subtotal 24746.94 + tax 2474.69 != total 27471.63"
+        ]
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.5,
+        "supporting_quote": "2 474,69 €",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "subtotal 24746.94 + tax 2474.69 != total 27471.63"
+        ]
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.5,
+        "supporting_quote": "27 471,63 €",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "subtotal 24746.94 + tax 2474.69 != total 27471.63"
+        ]
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "24 746,94 €",
+        "reason": "Currency symbol matches the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

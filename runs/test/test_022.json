@@ -1,0 +1,154 @@
+{
+  "file": "test_022.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 25.12,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 9,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Baker Ltd",
+      "vendor_address": "8 Leigh Junction, North Judith, SP9H 4HQ",
+      "invoice_number": "INV-79400",
+      "invoice_date": "2024-01-02",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Security review",
+          "quantity": "24",
+          "unit_price": "2348.00",
+          "total": "56352.00"
+        },
+        {
+          "description": "Logo design",
+          "quantity": "24",
+          "unit_price": "1826.40",
+          "total": "43833.60"
+        },
+        {
+          "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+          "quantity": "12.5",
+          "unit_price": "2494.09",
+          "total": "31176.13"
+        }
+      ],
+      "subtotal": "131361.73",
+      "tax": "26272.35",
+      "total": "157634.08",
+      "currency": "GBP"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Baker Ltd",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "8 Leigh Junction",
+        "reason": "Address lines match, but only one line is quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Bill No.   INV-79400",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Issued   02/01/2024",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No due date is printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "24 @ 2,348.00   56,352.00",
+        "reason": "First item's line matches, but only one line is quoted. Quantity, unit price, and line total match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Items total   131,361.73",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "VAT (20%)   26,272.35",
+        "reason": "Exact match in the source invoice text, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (GBP)   £157,634.08",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (GBP)   £157,634.08",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

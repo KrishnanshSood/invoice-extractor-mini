@@ -1,0 +1,175 @@
+{
+  "file": "dev_023.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 21.95,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 5: 2 x 1497.17 = 2994.34, not 2989.34",
+    "line totals sum to 36800.78, subtotal is 36805.78"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Hermann GmbH & Co. KG",
+      "vendor_address": "Annekatrin-Juncken-Platz 34, 06979 Husum",
+      "invoice_number": "2025-6907",
+      "invoice_date": "2025-09-29",
+      "due_date": "2025-10-29",
+      "line_items": [
+        {
+          "description": "Copywriting",
+          "quantity": "2.25",
+          "unit_price": "275.74",
+          "total": "620.42"
+        },
+        {
+          "description": "Printer toner cartridge",
+          "quantity": "24",
+          "unit_price": "858.90",
+          "total": "20613.60"
+        },
+        {
+          "description": "Cloud hosting (monthly)",
+          "quantity": "2",
+          "unit_price": "1614.71",
+          "total": "3229.42"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "12",
+          "unit_price": "779.00",
+          "total": "9348.00"
+        },
+        {
+          "description": "Training session",
+          "quantity": "2",
+          "unit_price": "1497.17",
+          "total": "2989.34"
+        }
+      ],
+      "subtotal": "36805.78",
+      "tax": "2576.40",
+      "total": "39382.18",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Hermann GmbH & Co. KG",
+        "reason": "No vendor name is printed on the invoice, but the extracted value matches the 'From' field.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Annekatrin-Juncken-Platz 34",
+        "reason": "The extracted address matches the 'From' field, but the invoice also includes the city and postal code.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice no : 2025-6907",
+        "reason": "The extracted value matches the 'Invoice no' field exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Issued   : 29.09.2025",
+        "reason": "The extracted value matches the 'Issued' field exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "Due   : 29.10.2025",
+        "reason": "The extracted value matches the 'Due' field exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "Copywriting   2,25   275,74   620,42",
+        "reason": "The extracted values match the first item's line, but the invoice also includes the other items.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 5: 2 x 1497.17 = 2994.34, not 2989.34",
+          "line totals sum to 36800.78, subtotal is 36805.78",
+          "item 5 total 2989.34 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal   36.805,78",
+        "reason": "The extracted value matches the 'Subtotal' field exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "MwSt. (7%)   2.576,40",
+        "reason": "The extracted value matches the 'MwSt.' field exactly, but the invoice also includes the tax rate.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Total EUR   39.382,18",
+        "reason": "The extracted value matches the 'Total EUR' field exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Total EUR   39.382,18",
+        "reason": "The extracted value matches the 'Total EUR' field exactly, which includes the currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

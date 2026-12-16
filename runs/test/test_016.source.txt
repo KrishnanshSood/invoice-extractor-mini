@@ -1,0 +1,16 @@
+Stadelmann Meili & Co.   INVOICE
+Moser Hauser AG
+REFERENCE   Kesslerstrasse 3
+DATED
+12.06.2025
+SETTLE BY   Service   Units   Price/unit   Total
+27.07.2025
+Photography (half day)   12   CHF 338.63 CHF 4'063.56
+Ney   Migration of legacy customer database to managed cloud instance with validation   3.75   CHF 65.38   CHF 245.18
+Net 45   scripts and rollback plan
+Cloud hosting (monthly)   12   CHF 610.97 . CHF 7'331.64
+Security review   1   CHF 2°318.00 CHF 2'318.00
+Payroll processing   24   CHF 2183.89 CHF 52'413.36
+Subtotal   CHF 66'371.74
+MWST (8.1%)   CHF 5'376.11
+Total due   CHF 71'747.85

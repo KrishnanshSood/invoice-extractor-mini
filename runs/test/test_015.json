@@ -1,0 +1,186 @@
+{
+  "file": "test_015.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 21.73,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 1,
+    "failed_fields": [
+      "tax"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Trujillo Inc",
+      "vendor_address": "3813 Mcdonald Camp, Katelynfort, IA 85753",
+      "invoice_number": "73208",
+      "invoice_date": "2024-01-22",
+      "due_date": "2024-02-21",
+      "line_items": [
+        {
+          "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+          "quantity": "3.75",
+          "unit_price": "883.34",
+          "total": "3312.53"
+        },
+        {
+          "description": "Courier delivery",
+          "quantity": "5",
+          "unit_price": "1662.00",
+          "total": "8310.00"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "1",
+          "unit_price": "1939.70",
+          "total": "1939.70"
+        },
+        {
+          "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+          "quantity": "2.25",
+          "unit_price": "1182.53",
+          "total": "2660.69"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "5",
+          "unit_price": "1077.00",
+          "total": "5385.00"
+        },
+        {
+          "description": "Training session",
+          "quantity": "12",
+          "unit_price": "1068.01",
+          "total": "12816.12"
+        },
+        {
+          "description": "Consulting services",
+          "quantity": "5",
+          "unit_price": "943.77",
+          "total": "4718.85"
+        },
+        {
+          "description": "Laptop stand",
+          "quantity": "1",
+          "unit_price": "1446.72",
+          "total": "1446.72"
+        }
+      ],
+      "subtotal": "40589.61",
+      "tax": "0",
+      "total": "40589.61",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Trujillo Inc",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "3813 Mcdonald Camp",
+        "reason": "Address lines match, but the source has an extra line with the city and state.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "73208",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "01/22/2024",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "02/21/2024",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "1   Discovery and requirements workshop with finance stakeholders, including 3.75 883.34 3,312.53",
+        "reason": "All line items match, but the source has an extra line with the total before tax.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "$40,589.61",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "The source invoice text does not mention any tax amount.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "$40,589.61",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "$40,589.61",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

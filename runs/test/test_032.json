@@ -1,0 +1,165 @@
+{
+  "file": "test_032.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 19.14,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "invoice_number"
+    ]
+  },
+  "date_corrections": [
+    "invoice_date: 2025-03-11 -> 2025-11-03 (document uses day/month order)",
+    "due_date: 2025-03-12 -> 2025-12-03 (document uses day/month order)"
+  ],
+  "checks_failed_fields": [
+    "subtotal",
+    "tax",
+    "total"
+  ],
+  "arithmetic_problems": [
+    "subtotal 3283.98 + tax 0 != total 3373.98"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Rousset Ferrand S.A.S",
+      "vendor_address": "12. boulevard de Bourgeois, 97670 Leblanc",
+      "invoice_number": "6, chemin de Couturier",
+      "invoice_date": "2025-11-03",
+      "due_date": "2025-12-03",
+      "line_items": [
+        {
+          "description": "Office chair et : Security review",
+          "quantity": "1",
+          "unit_price": "960.98",
+          "total": "960.98"
+        },
+        {
+          "description": "et : Security review",
+          "quantity": "1",
+          "unit_price": "2323.00",
+          "total": "2323.00"
+        }
+      ],
+      "subtotal": "3283.98",
+      "tax": null,
+      "total": "3373.98",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Rousset Ferrand S.A.S",
+        "reason": "No vendor name is printed on the invoice, but the extracted value matches the reference.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "12. boulevard de Bourgeois",
+        "reason": "The extracted address matches the first line of the vendor's address in the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "The extracted invoice number does not match the reference number printed on the invoice.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "03/11/2025",
+        "reason": "The extracted date matches the date printed on the invoice, but the format is different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "03/12/2025",
+        "reason": "The extracted date matches the date printed on the invoice, but the format is different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": "Office chair   1   960,98 €   960,98 €\net :   Security review   1   2 323,00 €   2 323,00 €",
+        "reason": "The extracted line items do not match the line items printed on the invoice. The quantities and prices are incorrect.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.5,
+        "supporting_quote": "3 283,98 €",
+        "reason": "The extracted subtotal matches the subtotal printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "subtotal 3283.98 + tax 0 != total 3373.98"
+        ]
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "The extracted tax value is null, but the invoice prints a subtotal and a total, indicating that tax is included.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null,
+        "check_failures": [
+          "subtotal 3283.98 + tax 0 != total 3373.98"
+        ]
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.5,
+        "supporting_quote": "3 373,98 €",
+        "reason": "The extracted total matches the total printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "subtotal 3283.98 + tax 0 != total 3373.98"
+        ]
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.9,
+        "supporting_quote": "€",
+        "reason": "The extracted currency matches the currency symbol printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "currency symbol found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

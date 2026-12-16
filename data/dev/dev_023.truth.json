@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Hermann GmbH & Co. KG",
+  "vendor_address": "Annekatrin-Juncken-Platz 34, 06979 Husum",
+  "invoice_number": "2025-6907",
+  "invoice_date": "2025-09-29",
+  "due_date": "2025-10-29",
+  "line_items": [
+    {
+      "description": "Copywriting",
+      "quantity": "2.25",
+      "unit_price": "275.74",
+      "total": "620.42"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "24",
+      "unit_price": "858.90",
+      "total": "20613.60"
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": "2",
+      "unit_price": "1614.71",
+      "total": "3229.42"
+    },
+    {
+      "description": "Bookkeeping",
+      "quantity": "12",
+      "unit_price": "779.00",
+      "total": "9348.00"
+    },
+    {
+      "description": "Training session",
+      "quantity": "2",
+      "unit_price": "1497.17",
+      "total": "2994.34"
+    }
+  ],
+  "subtotal": "36805.78",
+  "tax": "2576.40",
+  "total": "39382.18",
+  "currency": "EUR"
+}

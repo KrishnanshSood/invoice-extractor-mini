@@ -1,0 +1,160 @@
+{
+  "file": "test_003.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 21.03,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 9,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Walker Group",
+      "vendor_address": "300 Levy Circle, Williamhaven, QC R5V3P4",
+      "invoice_number": "FAC-2025-3838",
+      "invoice_date": "2025-08-30",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Domain renewal",
+          "quantity": "1",
+          "unit_price": "1457.00",
+          "total": "1457.00"
+        },
+        {
+          "description": "Website maintenance",
+          "quantity": "12",
+          "unit_price": "1650.20",
+          "total": "19802.40"
+        },
+        {
+          "description": "Translation services",
+          "quantity": "3",
+          "unit_price": "405.00",
+          "total": "1215.00"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "10",
+          "unit_price": "1305.02",
+          "total": "13050.20"
+        }
+      ],
+      "subtotal": "35524.60",
+      "tax": "4618.20",
+      "total": "40142.80",
+      "currency": "CAD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Walker Group",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "300 Levy Circle",
+        "reason": "Address found in the source invoice text, but only one line is quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "FAC-2025-3838",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "August 30, 2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No due date is printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "#   Description   Hours/Qty   Rate   Amount\n1   Domain renewal   1   1,457.00 1,457.00",
+        "reason": "Number of items and every quantity, unit price, and line total match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "C$35,524.60",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "HST (13%)   C$4,618.20",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Balance Due   C$40,142.80",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Total before tax   C$35,524.60",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Grondin et Fils",
+  "vendor_address": "42, rue Auguste Roche, 66832 DumasBourg",
+  "invoice_number": "FAC-35072",
+  "invoice_date": "2025-10-21",
+  "due_date": "2025-11-04",
+  "line_items": [
+    {
+      "description": "Website maintenance",
+      "quantity": "4",
+      "unit_price": "882.77",
+      "total": "3531.08"
+    },
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "3",
+      "unit_price": "587.97",
+      "total": "1763.91"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "5",
+      "unit_price": "1403.94",
+      "total": "7019.70"
+    },
+    {
+      "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+      "quantity": "5",
+      "unit_price": "2486.45",
+      "total": "12432.25"
+    }
+  ],
+  "subtotal": "24746.94",
+  "tax": "2474.69",
+  "total": "27471.63",
+  "currency": "EUR"
+}

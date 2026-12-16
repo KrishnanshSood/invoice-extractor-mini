@@ -1,0 +1,184 @@
+{
+  "file": "dev_020.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 24.61,
+  "threshold": 0.9,
+  "routed_to_human": false,
+  "overall_confidence": 0.9,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "BAKER AND SONS",
+      "vendor_address": "Suite 412 59 Jackson Quadrangle - Mirandaburgh, ACT, 2410",
+      "invoice_number": "2025/515",
+      "invoice_date": "2025-10-05",
+      "due_date": "2025-11-04",
+      "line_items": [
+        {
+          "description": "UX design workshop",
+          "quantity": "4",
+          "unit_price": "385.16",
+          "total": "1540.64"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "12",
+          "unit_price": "2480.60",
+          "total": "29767.20"
+        },
+        {
+          "description": "Translation services",
+          "quantity": "2",
+          "unit_price": "1512.05",
+          "total": "3024.10"
+        },
+        {
+          "description": "Translation services - phase 4",
+          "quantity": "1",
+          "unit_price": "854.59",
+          "total": "854.59"
+        },
+        {
+          "description": "Cloud hosting (monthly)",
+          "quantity": "1",
+          "unit_price": "72.28",
+          "total": "72.28"
+        },
+        {
+          "description": "Website maintenance",
+          "quantity": "1",
+          "unit_price": "1968.00",
+          "total": "1968.00"
+        },
+        {
+          "description": "Cloud hosting (monthly) - phase 7",
+          "quantity": "3.75",
+          "unit_price": "1593.29",
+          "total": "5974.84"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "10",
+          "unit_price": "1870.23",
+          "total": "18702.30"
+        }
+      ],
+      "subtotal": "61903.95",
+      "tax": "6190.40",
+      "total": "68094.35",
+      "currency": "AUD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "BAKER   AND   SONS",
+        "reason": "The vendor name is printed at the top of the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.95,
+        "supporting_quote": "Suite 412 59 Jackson Quadrangle - Mirandaburgh, ACT, 2410",
+        "reason": "The vendor address is printed on the first line of the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.95,
+        "supporting_quote": "Number   2025/515",
+        "reason": "The invoice number is printed on the second line of the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.95,
+        "supporting_quote": "Invoice date 05 October 2025",
+        "reason": "The invoice date is printed on the third line of the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.95,
+        "supporting_quote": "Payment due b0y4 November 2025",
+        "reason": "The due date is printed on the fourth line of the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "UX design workshop\n4 x A$385.16   A$1,540.64",
+        "reason": "The line items are printed below the vendor address, and the first item matches the extracted data.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.95,
+        "supporting_quote": "Sub-total   A$61,903.95",
+        "reason": "The subtotal is printed on the line below the line items.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.95,
+        "supporting_quote": "GST (10%)   A$6,190.40",
+        "reason": "The tax amount is printed on the line below the subtotal.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.95,
+        "supporting_quote": "Total payable   A$68,094.35",
+        "reason": "The total amount is printed on the line below the tax amount.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.95,
+        "supporting_quote": "All amounts in AUD",
+        "reason": "The currency is printed at the bottom of the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+}

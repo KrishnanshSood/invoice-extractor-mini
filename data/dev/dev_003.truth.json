@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Carr and Sons",
+  "vendor_address": "Flat 5, Potts Port, North Ann, M12 5YU",
+  "invoice_number": "RE-2024-8944",
+  "invoice_date": "2024-10-11",
+  "due_date": "2024-11-10",
+  "line_items": [
+    {
+      "description": "Office chair",
+      "quantity": "2",
+      "unit_price": "1197.49",
+      "total": "2394.98"
+    },
+    {
+      "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+      "quantity": "10",
+      "unit_price": "1154.54",
+      "total": "11545.40"
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": "10",
+      "unit_price": "1626.24",
+      "total": "16262.40"
+    },
+    {
+      "description": "Logo design",
+      "quantity": "24",
+      "unit_price": "381.04",
+      "total": "9144.96"
+    },
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "1",
+      "unit_price": "1817.00",
+      "total": "1817.00"
+    }
+  ],
+  "subtotal": "41164.74",
+  "tax": "8232.95",
+  "total": "49397.69",
+  "currency": "GBP"
+}

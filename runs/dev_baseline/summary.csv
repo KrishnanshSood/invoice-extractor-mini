@@ -1,0 +1,37 @@
+file,path_taken,overall_confidence,routed_to_human,seconds,grounding_checked,grounding_failed,error
+dev_001.pdf,ocr,0.00,yes,45.0,10,1,
+dev_002.pdf,text_layer,0.00,yes,18.0,9,1,
+dev_003.pdf,text_layer,0.00,yes,18.8,10,2,
+dev_004.pdf,ocr,0.80,yes,23.6,10,0,
+dev_005.pdf,text_layer,0.00,yes,18.4,9,0,
+dev_006.pdf,text_layer,0.00,yes,17.0,10,5,
+dev_007.pdf,ocr,0.00,yes,31.4,7,3,
+dev_008.pdf,text_layer,0.00,yes,35.2,9,1,
+dev_009.pdf,text_layer,0.00,yes,20.4,10,1,
+dev_010.pdf,ocr,0.00,yes,23.6,9,0,
+dev_011.pdf,text_layer,0.00,yes,15.6,8,0,
+dev_012.pdf,text_layer,0.00,yes,34.1,9,2,
+dev_013.pdf,ocr,0.00,yes,22.5,8,0,
+dev_014.pdf,text_layer,0.00,yes,24.3,10,1,
+dev_015.pdf,text_layer,0.80,yes,29.8,10,0,
+dev_016.pdf,ocr,0.00,yes,20.9,9,0,
+dev_017.pdf,text_layer,0.00,yes,28.9,10,3,
+dev_018.pdf,text_layer,0.00,yes,27.9,10,2,
+dev_019.pdf,ocr,0.00,yes,25.5,9,1,
+dev_020.pdf,text_layer,0.60,yes,34.5,10,0,
+dev_021.pdf,text_layer,0.00,yes,26.2,10,2,
+dev_022.pdf,ocr,0.00,yes,33.1,10,1,
+dev_023.pdf,text_layer,0.00,yes,36.3,10,1,
+dev_024.pdf,text_layer,0.00,yes,27.6,10,1,
+dev_025.pdf,ocr,0.00,yes,19.3,0,0,"ValueError: Extractor failed after 3 attempts. Last error: 2 validation errors for ExtractedInvoice
+line_items.1.quantity
+  Decimal input should be an integer, float, string or Decimal object [type=decimal_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/decimal_type
+line_items.1.unit_price
+  Decimal input should be an integer, float, string or Decimal object [type=decimal_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/decimal_type"
+dev_026.pdf,text_layer,0.00,yes,18.5,9,1,
+dev_027.pdf,text_layer,0.00,yes,27.4,9,0,
+dev_028.pdf,ocr,0.00,yes,56.9,9,1,
+dev_029.pdf,text_layer,0.00,yes,24.5,10,1,
+dev_030.pdf,text_layer,0.00,yes,26.2,10,1,

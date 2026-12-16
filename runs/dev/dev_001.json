@@ -1,0 +1,192 @@
+{
+  "file": "dev_001.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 22.09,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [
+    "invoice_date: 2024-05-09 -> 2024-09-05 (document uses day/month order)"
+  ],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 2: 1 x 1112.00 = 1112.00, not 5560.00"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Gimenez Pelletier S.A.R.L.",
+      "vendor_address": "439, avenue Marine Lecomte 42548 Sainte Léon-les-Bains",
+      "invoice_number": "INV-38817",
+      "invoice_date": "2024-09-05",
+      "due_date": "2024-09-19",
+      "line_items": [
+        {
+          "description": "Quarterly preventive maintenance of air conditioning units on floors 2 7, 5 and 3, including filter replacement and refrigerant check",
+          "quantity": "7.5",
+          "unit_price": "2023.22",
+          "total": "15174.15"
+        },
+        {
+          "description": "Office chair",
+          "quantity": "1",
+          "unit_price": "1112.00",
+          "total": "5560.00"
+        },
+        {
+          "description": "UX design workshop",
+          "quantity": "24",
+          "unit_price": "1787.96",
+          "total": "42911.04"
+        },
+        {
+          "description": "Office chair - phase 4",
+          "quantity": "5",
+          "unit_price": "1956.58",
+          "total": "9782.90"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+          "quantity": "0.5",
+          "unit_price": "977.30",
+          "total": "488.65"
+        },
+        {
+          "description": "Data migration",
+          "quantity": "5",
+          "unit_price": "479.00",
+          "total": "2395.00"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "24",
+          "unit_price": "1251.00",
+          "total": "30024.00"
+        },
+        {
+          "description": "Network switch 24-port",
+          "quantity": "1",
+          "unit_price": "178.00",
+          "total": "178.00"
+        }
+      ],
+      "subtotal": "106513.74",
+      "tax": "10651.37",
+      "total": "117165.11",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Gimenez Pelletier S.A.R.L.",
+        "reason": "Exact match in the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "439, avenue Marine Lecomte",
+        "reason": "Address matches exactly, but only one line is quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "INV-38817",
+        "reason": "Exact match in the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "05/09/2024",
+        "reason": "Exact match in the invoice header, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "19/09/2024",
+        "reason": "Exact match in the invoice header, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "Quarterly preventive maintenance of air conditioning units on floors 2 7,5 2.023,22 15.174,15",
+        "reason": "First item's line matches exactly, but quantity and unit price formats differ slightly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 2: 1 x 1112.00 = 1112.00, not 5560.00"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "106 513,74 €",
+        "reason": "Exact match in the subtotal line, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "10 651,37 €",
+        "reason": "Exact match in the tax line, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "117 165,11 €",
+        "reason": "Exact match in the total line, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "€",
+        "reason": "Exact match in the subtotal, tax, and total lines, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "currency symbol found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Boone, Kerr and Ryan",
+  "vendor_address": "839 Samantha Oval, West Teresa, CA 33956",
+  "invoice_number": "2024/667",
+  "invoice_date": "2024-03-21",
+  "due_date": "2024-04-04",
+  "line_items": [
+    {
+      "description": "Website maintenance",
+      "quantity": "12",
+      "unit_price": "2474.07",
+      "total": "29688.84"
+    },
+    {
+      "description": "Consulting services",
+      "quantity": "12.5",
+      "unit_price": "2374.00",
+      "total": "29675.00"
+    },
+    {
+      "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+      "quantity": "24",
+      "unit_price": "1873.29",
+      "total": "44958.96"
+    },
+    {
+      "description": "Data migration",
+      "quantity": "1",
+      "unit_price": "760.58",
+      "total": "760.58"
+    }
+  ],
+  "subtotal": "105083.38",
+  "tax": "6567.71",
+  "total": "111651.09",
+  "currency": "USD"
+}

@@ -1,0 +1,167 @@
+{
+  "file": "dev_001.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 45.03,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 1,
+    "failed_fields": [
+      "currency"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Gimenez Pelletier S.A.R.L. eae",
+      "vendor_address": "439, avenue Marine Lecomte ; sath ie treaty ; r 42548 Sainte Léon-les-Bains",
+      "invoice_number": "INV-38817",
+      "invoice_date": "2024-05-09",
+      "due_date": "2024-09-19",
+      "line_items": [
+        {
+          "description": "Quarterly preventive maintenance of air conditioning Units on floors 2.. 7,5 ' 2:023,22 1517415 - and 3, including filter replacement and refrigerant check ° sate st “hie",
+          "quantity": "7.5",
+          "unit_price": "2023.22",
+          "total": "1517.41"
+        },
+        {
+          "description": "AR Office chair. a a) ~  4112,00 5 560,00",
+          "quantity": "1",
+          "unit_price": "4112.00",
+          "total": "560.00"
+        },
+        {
+          "description": "UX design workshop Spey . ars. & 4 787,96 42 911,04 etait",
+          "quantity": "4",
+          "unit_price": "787.96",
+          "total": "2911.04"
+        },
+        {
+          "description": "eas Office chair-phase 4 - ETS of eA DY gat ees GOOD 9 782,90 .",
+          "quantity": "9",
+          "unit_price": "782.90",
+          "total": "7028.10"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite, = 0,5 97730. .- 48865.",
+          "quantity": "0.5",
+          "unit_price": "97730.00",
+          "total": "48865.00"
+        },
+        {
+          "description": "Software licence ral at ee 24 125100  30.024,00 .",
+          "quantity": "24",
+          "unit_price": "125100.00",
+          "total": "30024.00"
+        },
+        {
+          "description": "Network switch 24-port res eae : Sas a eS 178,00 178,00 ;",
+          "quantity": "1",
+          "unit_price": "178.00",
+          "total": "178.00"
+        }
+      ],
+      "subtotal": "106513.74",
+      "tax": "10651.37",
+      "total": "117165.11",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Gimenez Pelletier S.A.R.L. eae ~~. INVOICE 3",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "439, avenue Marine Lecomte ; sath ie treaty ; r 42548 Sainte Léon-les-Bains",
+        "reason": "The extracted value is almost identical to the source text, with minor formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice #: ~ INV-38817)",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.8,
+        "supporting_quote": "Date: 05/09/2024",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.6,
+        "supporting_quote": "DueDate: =: 1909/2024",
+        "reason": "The extracted value is not exactly the same as the source text, and the formatting is different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "Perret S.A.R.L. Tey Ay s % pices\n- 6, chemin de Delaunay = gh ey e at ; z grace ;\n97658 Briand : . If) ti",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "ae fi J). Subtotal. 106 513,74 €",
+        "reason": "The extracted value is almost identical to the source text, with minor formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.8,
+        "supporting_quote": "TVA(10%) —=—-~--:« 10 651,37 €",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "Fahy s Raines eat ma ~ TOTAL 117 165,11 €",
+        "reason": "The extracted value is almost identical to the source text, with minor formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.0,
+        "supporting_quote": "€",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": false,
+        "grounding_note": "quote is only whitespace or currency symbols",
+        "original_confidence": 1.0
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

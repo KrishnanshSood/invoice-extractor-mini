@@ -1,0 +1,23 @@
+INVOICE
+Gude
+Gilda-Paffrath-Platz 6473
+14321 Pirmasens Invoice #: 2024/196
+Tel 03753663167 Date: 17.06.2024
+accounts@hahn.de
+BILL TO
+Hethur
+Sigmar-Buchholz-Straße 1-8
+81505 Amberg
+Description Qty Unit Price Amount
+Migration of legacy customer database to managed cloud instance 12,5 2.160,47 27.005,88
+with validation scripts and rollback plan
+Printer toner cartridge 1 1.193,29 1.193,29
+Security review 1 2.238,94 2.238,94
+Annual software licence renewal for the project management suite, 10 1.031,21 10.312,10
+25 named seats, billed upfront for the period of twelve months
+Photography (half day) 10 711,87 7.118,70
+Subtotal 47.868,91 €
+MwSt. (7%) 3.350,82 €
+TOTAL 51.219,73 €
+Payment terms: Net 7
+Bank account: 76-8994-411660

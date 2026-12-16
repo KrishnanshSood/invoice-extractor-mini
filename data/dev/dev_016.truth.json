@@ -1,0 +1,19 @@
+{
+  "vendor_name": "Sahota-Ahuja",
+  "vendor_address": "15/05, Andra Path, Phusro-062412",
+  "invoice_number": "A-2025-0868",
+  "invoice_date": "2025-07-30",
+  "due_date": "2025-08-06",
+  "line_items": [
+    {
+      "description": "Photography (half day)",
+      "quantity": "10",
+      "unit_price": "883.00",
+      "total": "8830.00"
+    }
+  ],
+  "subtotal": "8830.00",
+  "tax": null,
+  "total": "8830.00",
+  "currency": "INR"
+}

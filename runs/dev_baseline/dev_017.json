@@ -1,0 +1,163 @@
+{
+  "file": "dev_017.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 28.85,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 3,
+    "failed_fields": [
+      "vendor_address",
+      "line_items",
+      "currency"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Wright, Saunders and Brown",
+      "vendor_address": "Flat 56z, Gerald Path, N15 7HQ",
+      "invoice_number": "A-2024-0784",
+      "invoice_date": "2024-07-05",
+      "due_date": "2024-07-12",
+      "line_items": [
+        {
+          "description": "UX design workshop",
+          "quantity": "2.25",
+          "unit_price": "1676.96",
+          "total": "3773.16"
+        },
+        {
+          "description": "Laptop stand",
+          "quantity": "1",
+          "unit_price": "1805.75",
+          "total": "1805.75"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "5",
+          "unit_price": "2101.28",
+          "total": "10506.40"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "10",
+          "unit_price": "1959.76",
+          "total": "19597.60"
+        },
+        {
+          "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+          "quantity": "4",
+          "unit_price": "2424.00",
+          "total": "9696.00"
+        },
+        {
+          "description": "Printer toner cartridge",
+          "quantity": "24",
+          "unit_price": "279.86",
+          "total": "6716.64"
+        }
+      ],
+      "subtotal": "52195.55",
+      "tax": "10419.11",
+      "total": "62514.66",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Wright, Saunders and Brown",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "Flat 56z, Gerald Path, N15 7HQ",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.8
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "A-2024-0784",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.6,
+        "supporting_quote": "05 Jul 2024",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.6,
+        "supporting_quote": "12 Jul 2024",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": "UX design workshop 2.25 1,676.96 3,773.16\nLaptop stand 1 1,805.75 1,805.75\nCopywriting 5 2,101.28 10,506.40\nMigration of legacy customer database to managed cloud instance 10 1,959.76 19,597.60\nwith validation scripts and rollback plan\nEmergency call-out for server room power fault outside business hours, engineer time and parts 4 2,424.00 9,696.00\nPrinter toner cartridge 24 279.86 6,716.64",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.8
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "£52,095.55",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "£10,419.11",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "£62,514.66",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

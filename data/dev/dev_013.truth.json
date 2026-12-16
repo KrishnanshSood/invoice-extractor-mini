@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Robin",
+  "vendor_address": null,
+  "invoice_number": "BL72249",
+  "invoice_date": "2025-05-29",
+  "due_date": "2025-06-05",
+  "line_items": [
+    {
+      "description": "Printer toner cartridge",
+      "quantity": "5",
+      "unit_price": "901.00",
+      "total": "4505.00"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "0.5",
+      "unit_price": "1071.62",
+      "total": "535.81"
+    },
+    {
+      "description": "Photography (half day)",
+      "quantity": "1.5",
+      "unit_price": "2016.27",
+      "total": "3024.41"
+    },
+    {
+      "description": "Training session",
+      "quantity": "1",
+      "unit_price": "661.69",
+      "total": "661.69"
+    },
+    {
+      "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+      "quantity": "12.5",
+      "unit_price": "1039.97",
+      "total": "12999.63"
+    }
+  ],
+  "subtotal": "21726.54",
+  "tax": null,
+  "total": "21726.54",
+  "currency": "EUR"
+}

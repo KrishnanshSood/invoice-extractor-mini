@@ -1,0 +1,25 @@
+Moore-Peters
+39501 Hudson Island Apt. 424
+Mullenport, QC Y8H 3Y8
+accounts@rich.com
+* * * BILL * * *
+Bill No.   FAC-2024-5717
+Issued   2024-06-25
+Pay by   2024-07-02
+Customer   Santos, Owens and Munoz
+......................................................................
+Cloud hosting (monthly)
+12 @ 1,027.14   12,325.68
+Software licence
+12.5 @ 1,780.74   22,259.25
+Network switch 24-port
+1 @ 1,158.00   1,158.00
+SSL certificate
+24 @ 362.00   8,688.00
+Laptop stand
+1 @ 2,115.56   2,115.56
+......................................................................
+Items total   46,546.49
+HST (13%)   6,051.04
+TO PAY (CAD)   C$52,597.53
+Thank you!

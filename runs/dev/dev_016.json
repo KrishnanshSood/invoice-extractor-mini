@@ -1,0 +1,144 @@
+{
+  "file": "dev_016.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 19.22,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 1,
+    "failed_fields": [
+      "tax"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "SAHOTA-AHUJA",
+      "vendor_address": "15/08, Andra Path, Phusro-062412, Tel 05972784280 accounts(@)bhatti.org",
+      "invoice_number": "A-2025-0868",
+      "invoice_date": "2025-07-30",
+      "due_date": "2025-08-06",
+      "line_items": [
+        {
+          "description": "Photography (half day)",
+          "quantity": "10",
+          "unit_price": "883.00",
+          "total": "8830.00"
+        }
+      ],
+      "subtotal": "8830.00",
+      "tax": "0.00",
+      "total": "8830.00",
+      "currency": "INR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "SAHOTA-AHUJA",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "15/08, Andra Path, Phusro-062412",
+        "reason": "Address found in the source invoice, but the email address is not present.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "A-2025-0868",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "30-07-2025",
+        "reason": "Exact match in the source invoice, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "06-08-2025",
+        "reason": "Exact match in the source invoice, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Photography (half day) 10x Rs.883.00 Rs.8,830.00",
+        "reason": "First item's line matches, but the number of items and line totals should be verified.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Rs.8,830.00",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No tax amount is printed on the invoice.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Rs.8,830.00",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "All amounts in INR",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

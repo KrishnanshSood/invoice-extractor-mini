@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Collins-Wright",
+  "vendor_address": "6881 Underwood Gardens Suite 781, Lindsaystad, PA 55265",
+  "invoice_number": "INV2025-2175",
+  "invoice_date": "2025-05-04",
+  "due_date": "2025-05-18",
+  "line_items": [
+    {
+      "description": "Project management",
+      "quantity": "1.5",
+      "unit_price": "328.00",
+      "total": "492.00"
+    },
+    {
+      "description": "Bookkeeping",
+      "quantity": "2",
+      "unit_price": "827.01",
+      "total": "1654.02"
+    },
+    {
+      "description": "Copywriting",
+      "quantity": "1.5",
+      "unit_price": "1000.78",
+      "total": "1501.17"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "12",
+      "unit_price": "903.74",
+      "total": "10844.88"
+    },
+    {
+      "description": "Office chair",
+      "quantity": "12.5",
+      "unit_price": "409.00",
+      "total": "5112.50"
+    },
+    {
+      "description": "SEO audit",
+      "quantity": "1",
+      "unit_price": "535.55",
+      "total": "535.55"
+    },
+    {
+      "description": "Training session",
+      "quantity": "1",
+      "unit_price": "952.00",
+      "total": "952.00"
+    }
+  ],
+  "subtotal": "21092.12",
+  "tax": "1318.26",
+  "total": "22410.38",
+  "currency": "USD"
+}

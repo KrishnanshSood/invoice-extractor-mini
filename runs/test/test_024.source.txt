@@ -1,0 +1,19 @@
+Lüthi GmbH   INVOICE
+Hoffmannstrasse 47
+6093 Ostermundigen
+Prepared for
+Jost Lang AG
+Bucherstrasse 250
+REFERENCE
+9695 Lutry
+2024-5496
+DATED
+24.09.2024
+SETTLE BY   Service   Units   Price/unit   Total
+23.11.2024
+Consulting services   12.5   CHF 1'098.54 CHF 13'731.75
+TERMS
+Net 60
+Subtotal   CHF 13'731.75
+MWST (8.1%)   CHF 1'112.27
+Total due   CHF 14'844.02

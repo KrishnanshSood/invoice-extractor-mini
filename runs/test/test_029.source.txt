@@ -1,0 +1,25 @@
+Document No.   Document date
+SUPPLIER
+Haas & Söhne   2025/636   31.01.2025
+Tel +41 21 713 92 00
+Due   Currency
+07.02.2025   CHF
+INVOICE
+CUSTOMER   CUSTOMER NO.
+Müller & Co.   C37409
+Probststrasse 86
+1846 Küssnacht
+PAYMENT TERMS
+Net 7
+Art. no. Description   Quantity Unit price Net amount
+R4534   Payroll processing   2   841.90   1'683.80
+N4718   Emergency call-out for server room power fault outside business hours, 0.5 700.00 350.00
+engineer time and parts
+T6894   Courier delivery   5   1'502.00   7'510.00
+S1345   SEO audit   7.5   358.61   2'689.58
+K4710   Courier delivery - phase 5   2.25   345.17   776.63
+E2753   Cloud hosting (monthly)   5   869.00   4'345.00
+Net total   CHF 17'355.01
+MWST (8.1%)   CHF 1'405.76
+Gross total   CHF 18'760.77
+Bank details: 72-9101-191262

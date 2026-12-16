@@ -1,0 +1,30 @@
+BAKER   AND   SONS
+Suite 412 59 Jackson Quadrangle - Mirandaburgh, ACT, 2410
+Invoice
+Invoiced to:   Number   2025/515
+Reed, Shah and Liu   Invoice date 05 October 2025
+Suite 238 21 Nicole Gully   Payment due b0y4 November 2025
+Jonesside, TAS, 2900
+Particulars   Amount
+UX design workshop
+4 x A$385.16   A$1,540.64
+Copywriting
+12 x A$2,480.60   A$29,767.20
+Translation services
+2 x A$1,512.05   A$3,024.10
+Translation services - phase 4
+1 x A$854.59   A$854.59
+Cloud hosting (monthly)
+1 x A$72.28   A$72.28
+Website maintenance
+1 x A$1,968.00   A$1,968.00
+Cloud hosting (monthly) - phase 7
+3.75 x A$1,593.29   A$5,974.84
+Migration of legacy customer database to managed cloud instance with
+validation scripts and rollback plan
+10 x A$1,870.23   A$18,702.30
+Sub-total   A$61,903.95
+GST (10%)   A$6,190.40
+Total payable   A$68,094.35
+Settlement terms: Net 30
+All amounts in AUD

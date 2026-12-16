@@ -1,0 +1,19 @@
+{
+  "vendor_name": "Lüthi GmbH",
+  "vendor_address": "Hoffmannstrasse 47, 6093 Ostermundigen",
+  "invoice_number": "2024-5496",
+  "invoice_date": "2024-09-24",
+  "due_date": "2024-11-23",
+  "line_items": [
+    {
+      "description": "Consulting services",
+      "quantity": "12.5",
+      "unit_price": "1098.54",
+      "total": "13731.75"
+    }
+  ],
+  "subtotal": "13731.75",
+  "tax": "1112.27",
+  "total": "14844.02",
+  "currency": "CHF"
+}

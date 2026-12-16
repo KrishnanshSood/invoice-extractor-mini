@@ -1,0 +1,180 @@
+{
+  "file": "dev_019.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 24.59,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 6: 1 x 1811.00 = 1811.00, not 2811.00",
+    "line totals sum to 37912.10, subtotal is 36912.10"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Rose Fliegner AG",
+      "vendor_address": "Bolzmannallee 865, 78428 Borna",
+      "invoice_number": "2025/197",
+      "invoice_date": "2025-07-14",
+      "due_date": "2025-09-12",
+      "line_items": [
+        {
+          "description": "Courier delivery",
+          "quantity": "3.75",
+          "unit_price": "2065.71",
+          "total": "7746.41"
+        },
+        {
+          "description": "Consulting services —",
+          "quantity": "3",
+          "unit_price": "1223.63",
+          "total": "3670.89"
+        },
+        {
+          "description": "Payroll processing",
+          "quantity": "12",
+          "unit_price": "1611.00",
+          "total": "19332.00"
+        },
+        {
+          "description": "UX design workshop",
+          "quantity": "12",
+          "unit_price": "190.00",
+          "total": "2280.00"
+        },
+        {
+          "description": "Project management",
+          "quantity": "1.5",
+          "unit_price": "1381.20",
+          "total": "2071.80"
+        },
+        {
+          "description": "Logo design",
+          "quantity": "1",
+          "unit_price": "1811.00",
+          "total": "2811.00"
+        }
+      ],
+      "subtotal": "36912.10",
+      "tax": null,
+      "total": "36912.10",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Rose Fliegner AG",
+        "reason": "No vendor name is printed on the invoice, but the extracted value matches the 'From' field.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Bolzmannallee 865",
+        "reason": "The extracted value matches the address printed on the invoice, but the city is missing.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice no :-2025/197",
+        "reason": "The extracted value matches the invoice number printed on the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Issued   :. 14.07.2025",
+        "reason": "The extracted value matches the invoice date printed on the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "Due   ¢ 12.09.2025",
+        "reason": "The extracted value matches the due date printed on the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "Courier delivery   3,75   2.065, 71   7.746,41",
+        "reason": "The extracted values match the first line item printed on the invoice, but the quantity and unit price formats are different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 6: 1 x 1811.00 = 1811.00, not 2811.00",
+          "line totals sum to 37912.10, subtotal is 36912.10"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal   36.912,10",
+        "reason": "The extracted value matches the subtotal printed on the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "The invoice does not print a tax amount, but the extracted value is null.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Total EUR   36.912,10",
+        "reason": "The extracted value matches the total printed on the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Total EUR   36.912,10",
+        "reason": "The extracted value matches the currency printed on the invoice exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

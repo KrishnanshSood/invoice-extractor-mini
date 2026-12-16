@@ -1,0 +1,154 @@
+{
+  "file": "test_020.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 14.88,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 9,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 2: 25.0 x 1394.52 = 34863.00, not 697.26"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Turner and Sons",
+      "vendor_address": "Smithton, NL N7G1C8",
+      "invoice_number": "054",
+      "invoice_date": "2025-06-08",
+      "due_date": "2025-08-07",
+      "line_items": [
+        {
+          "description": "Data migration",
+          "quantity": "1",
+          "unit_price": "1376.00",
+          "total": "1376.00"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite",
+          "quantity": "25.0",
+          "unit_price": "1394.52",
+          "total": "697.26"
+        }
+      ],
+      "subtotal": "2073.26",
+      "tax": null,
+      "total": "2073.26",
+      "currency": "CAD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Turner and   Sons   INVOICE",
+        "reason": "Exact match in the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Smithton, NL N7G1C8",
+        "reason": "Address found in the invoice header, matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "054",
+        "reason": "Exact match in the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "2025-06-08",
+        "reason": "Exact match in the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "2025-08-07",
+        "reason": "Exact match in the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "Data migration   1   C$1,376.00 C$1,376.00",
+        "reason": "First item's line matches exactly, and number of items and totals match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 2: 25.0 x 1394.52 = 34863.00, not 697.26"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "C$2,073.26",
+        "reason": "Exact match in the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No tax line is printed in the invoice. [absence confirmed: no tax line or tax keyword anywhere in the source]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "C$2,073.26",
+        "reason": "Exact match in the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "All amounts in CAD",
+        "reason": "Exact match in the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

@@ -1,0 +1,25 @@
+Singh-Rout   INVOICE
+60/677, Wable Nagar
+Panihati-798365
+Prepared for
+Dave-Sandal
+34/77, Madan Chowk, Belgaum-064023
+REFERENCE
+2025/921
+DATED
+28 Jan 2025
+SETTLE BY   Service   Units   Price/unit   Total
+04 Feb 2025
+Courier delivery   7.5   Rs.715.36 Rs.5,365.20
+TERMS
+Payroll processing   3   Rs.1,742.19 Rs.5,226.57
+Net 7
+Software licence   12   Rs.50.00 Rs.600.00
+Courier delivery - phase 4   2   Rs.1,891.35 Rs.3,782.70
+Annual software licence renewal for the project management suite, 25 named 3.75 Rs.603.81 Rs.2,264.29
+seats, billed upfront for the period of twelve months
+Subtotal   Rs.17,238.76
+CGST 9%   Rs.1,551.49
+SGST 9%   Rs.1,551.49
+Total due   Rs.20,341.74
+All amounts in INR

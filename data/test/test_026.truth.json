@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Didier SA",
+  "vendor_address": "10, rue de Mahe, 49106 Leclercq",
+  "invoice_number": "RE-2025-4066",
+  "invoice_date": "2025-07-27",
+  "due_date": "2025-08-26",
+  "line_items": [
+    {
+      "description": "Project management",
+      "quantity": "2",
+      "unit_price": "967.07",
+      "total": "1934.14"
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": "0.5",
+      "unit_price": "80.77",
+      "total": "40.39"
+    },
+    {
+      "description": "Project management - phase 3",
+      "quantity": "12",
+      "unit_price": "2350.57",
+      "total": "28206.84"
+    },
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "24",
+      "unit_price": "666.79",
+      "total": "16002.96"
+    }
+  ],
+  "subtotal": "46184.33",
+  "tax": "4618.43",
+  "total": "50802.76",
+  "currency": "EUR"
+}

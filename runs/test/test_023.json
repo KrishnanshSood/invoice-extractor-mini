@@ -1,0 +1,187 @@
+{
+  "file": "test_023.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 20.2,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 5: 12.5 x 409.00 = 5112.50, not 5125.00",
+    "line totals sum to 21104.62, subtotal is 21092.12"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Collins-Wright",
+      "vendor_address": "6881 Underwood Gardens Suite 781, Lindsaystad, PA 55265",
+      "invoice_number": "INV2025-2175",
+      "invoice_date": "2025-05-04",
+      "due_date": "2025-05-18",
+      "line_items": [
+        {
+          "description": "Project management",
+          "quantity": "1.5",
+          "unit_price": "328.00",
+          "total": "492.00"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "2",
+          "unit_price": "827.01",
+          "total": "1654.02"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "1.5",
+          "unit_price": "1000.78",
+          "total": "1501.17"
+        },
+        {
+          "description": "Monitor 27 inch",
+          "quantity": "12",
+          "unit_price": "903.74",
+          "total": "10844.88"
+        },
+        {
+          "description": "Office chair",
+          "quantity": "12.5",
+          "unit_price": "409.00",
+          "total": "5125.00"
+        },
+        {
+          "description": "SEO audit",
+          "quantity": "1",
+          "unit_price": "535.55",
+          "total": "535.55"
+        },
+        {
+          "description": "Training session",
+          "quantity": "1",
+          "unit_price": "952.00",
+          "total": "952.00"
+        }
+      ],
+      "subtotal": "21092.12",
+      "tax": "1318.26",
+      "total": "22410.38",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Collins-Wright",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "6881 Underwood Gardens Suite 781",
+        "reason": "Address found in the source invoice text, but missing the city and state.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "INV2025-2175",
+        "reason": "Exact match in the source invoice text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "05/04/2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "05/18/2025",
+        "reason": "Exact match in the source invoice text, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "1   Project management   1.5   328.00   492.00",
+        "reason": "First item's line matches, but quantity and unit price for the last item differ slightly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "item 5: 12.5 x 409.00 = 5112.50, not 5125.00",
+          "line totals sum to 21104.62, subtotal is 21092.12",
+          "item 5 total 5125.00 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "$21,092.12",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "$1,318.26",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "$22,410.38",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "$21,092.12",
+        "reason": "Exact match in the source invoice text, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "file": "dev_009.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 20.45,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 1,
+    "failed_fields": [
+      "currency"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Nichols LLC",
+      "vendor_address": "accounts@alvarez.com",
+      "invoice_number": "2025/179",
+      "invoice_date": "2025-10-02",
+      "due_date": "2025-10-16",
+      "line_items": [
+        {
+          "description": "Copywriting",
+          "quantity": "12.5",
+          "unit_price": "273.97",
+          "total": "3424.63"
+        },
+        {
+          "description": "Consulting services",
+          "quantity": "24",
+          "unit_price": "1092.10",
+          "total": "26210.40"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "3.75",
+          "unit_price": "1338.30",
+          "total": "5018.63"
+        }
+      ],
+      "subtotal": "34653.66",
+      "tax": "2165.85",
+      "total": "36819.51",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Nichols LLC",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "accounts@alvarez.com",
+        "reason": "The extracted value exactly matches the source text, but the source text is an email address which is a bit unusual for an invoice address.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice #: 2025/179",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.8,
+        "supporting_quote": "Date: October 02, 2025",
+        "reason": "The extracted value is close to the source text, but the source text includes the word 'Date:' which is not present in the extracted value.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.8,
+        "supporting_quote": "Due Date: October 16, 2025",
+        "reason": "The extracted value is close to the source text, but the source text includes the word 'Due Date:' which is not present in the extracted value.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "Copywriting 12.5 273.97 3,424.63\nConsulting services 24 1,092.10 26,210.40\nSoftware licence 3.75 1,338.30 5,018.63",
+        "reason": "The extracted value is close to the source text, but the source text includes the column headers and formatting which are not present in the extracted value.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "$34,653.66",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "Sales Tax (6.25%) $2,165.85",
+        "reason": "The extracted value exactly matches the source text, but the source text includes the phrase 'Sales Tax (6.25%)' which is not present in the extracted value.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "$36,819.51",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "The source text does not explicitly mention the currency, but it is implied to be USD based on the context.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.6
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

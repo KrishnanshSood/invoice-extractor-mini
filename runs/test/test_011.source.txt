@@ -1,0 +1,18 @@
+Lee, Cruz and Boyd
+L
+2385 Rodriguez Flat Suite 018
+Hudsonmouth, CT 38238
+accounts@jackson.com
+Statement   / Invoice
+Invoice No   Issue Date   Due Date   Customer ID
+2025/275   11/05/2025   11/19/2025   C12121
+Account: Curtis, Barron and Hansen, 70025 Owens Rapids Apt. 071, New Linda, SC 02181
+#   Description   Hours/Qty   Rate   Amount
+1   Training session   1   1,606.00 1,606.00
+2   Security review   2   2,044.72 4,089.44
+3   Software licence   1.5   1,351.06 2,026.59
+4   Photography (half day)   3   1,599.91 4,799.73
+Total before tax   $12,521.76
+Sales Tax (8.25%)   $1,033.05
+Balance Due   $13,554.81
+Remit to account 34-7870-117160 within net 14 days.

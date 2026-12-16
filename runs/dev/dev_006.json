@@ -1,0 +1,175 @@
+{
+  "file": "dev_006.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 17.11,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 4: 3.75 x 2193.50 = 8225.63, not 8252.63",
+    "line totals sum to 16306.38, subtotal is 16279.38"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Lebon et Fils",
+      "vendor_address": "rue Élisabeth Gauthier, 44914 Sainte Maryse",
+      "invoice_number": "2024/502",
+      "invoice_date": "2024-05-26",
+      "due_date": "2024-07-10",
+      "line_items": [
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "1.5",
+          "unit_price": "2023.95",
+          "total": "3035.93"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan - phase 2",
+          "quantity": "12.5",
+          "unit_price": "165.54",
+          "total": "2069.25"
+        },
+        {
+          "description": "Onsite support visit",
+          "quantity": "0.5",
+          "unit_price": "1459.23",
+          "total": "729.62"
+        },
+        {
+          "description": "Monitor 27 inch",
+          "quantity": "3.75",
+          "unit_price": "2193.50",
+          "total": "8252.63"
+        },
+        {
+          "description": "Monitor 27 inch - phase 5",
+          "quantity": "1.5",
+          "unit_price": "1479.30",
+          "total": "2218.95"
+        }
+      ],
+      "subtotal": "16279.38",
+      "tax": "3255.88",
+      "total": "19535.26",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.95,
+        "supporting_quote": "Lebon   et Fils",
+        "reason": "No other name is printed on the invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "rue Élisabeth Gauthier, 44914 Sainte Maryse",
+        "reason": "The address is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.9,
+        "supporting_quote": "2024/502",
+        "reason": "The invoice number is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "26/05/2024",
+        "reason": "The invoice date is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "10/07/2024",
+        "reason": "The due date is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "Migration of legacy customer database to managed cloud instance with 2 023,95 € 1,5 3 035,93 €",
+        "reason": "The first item's line matches exactly, but there are 5 items in total, and the quantities, unit prices, and line totals must match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 0.8,
+        "check_failures": [
+          "item 4: 3.75 x 2193.50 = 8225.63, not 8252.63",
+          "line totals sum to 16306.38, subtotal is 16279.38",
+          "item 4 total 8252.63 not in the source"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "16 279,38 €",
+        "reason": "The subtotal is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "3 255,88 €",
+        "reason": "The tax amount is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "19 535,26 €",
+        "reason": "The total amount is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.9,
+        "supporting_quote": "€ 16 279,38",
+        "reason": "The currency symbol is printed on the invoice and matches exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}

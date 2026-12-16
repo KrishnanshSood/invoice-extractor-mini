@@ -1,0 +1,23 @@
+Steiger & Partner
+S
+Tel 052 975 42 33
+accounts@schumacher.net
+Statement   / Invoice
+Invoice No   Issue Date   Due Date   Customer ID
+RE-2024-3881   26.10.2024   09.11.2024   C10819
+Account: Moser Knecht & Cie., Siegriststrasse 28, 5359 Zollikofen
+#   Description   Hours/Qty   Rate   Amount
+1   Domain renewal   1   491.18   491.18
+2   Annual software licence renewal for the project management suite, 25 4 1'037.20 4'148.80
+named seats, billed upfront for the period of twelve months
+3   Discovery and requirements workshop with finance stakeholders, 7.5 586.81 4'401.08
+including written summary of findings and recommendations
+4   Translation services   3   657.00   1'971.00
+5   Translation services - phase 5   2   2'200.16 4'400.32
+6   USB-C docking station   4   1'578.95 6'315.80
+7   Training session   1   2'169.43 2'169.43
+8   Data migration   7.5   2'026.07 15'195.53
+Total before tax   CHF 40'593.14
+MWST (8.1%)   CHF 3'166.54
+Balance Due   CHF 43'759.68
+Remit to account 69-7620-592014 within net 14 days.

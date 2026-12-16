@@ -1,0 +1,19 @@
+Walker Group
+W
+300 Levy Circle
+Williamhaven, QC R5V3P4
+Tel (919) 888-7768
+accounts@king.com
+Statement   / Invoice
+Invoice No   Issue Date   Due Date   Customer ID
+FAC-2025-3838   August 30, 2025   -   C96672
+Account: Vasquez, Randall and Tapia, 9697 Brett Ramp, Port Thomas, NT J6K 5C4
+#   Description   Hours/Qty   Rate   Amount
+1   Domain renewal   1   1,457.00 1,457.00
+2   Website maintenance   12   1,650.20 19,802.40
+3   Translation services   3   405.00   1,215.00
+4   Software licence   10   1,305.02 13,050.20
+Total before tax   C$35,524.60
+HST (13%)   C$4,618.20
+Balance Due   C$40,142.80   All amounts in CAD
+Remit to account 72-9984-981613 within net 60 days.

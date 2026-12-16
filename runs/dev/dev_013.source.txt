@@ -1,0 +1,20 @@
+Robin   INVOIC E
+accounts@richard.fr
+Invoice #:   BL72249
+Date:   29/05/2025
+Due Date:   05/06/2025
+BILL TO
+Bégue
+84, rue de Courtois
+75648 Daniel
+Description   Qty   Unit Price   Amount
+Printer toner cartridge   5   901,00   4 505,00
+Laptop stand   0,5   1 071,62   535,81
+Photography (half day)   1.5   2 016,27   3 024,41
+Training session   1   661,69   661,69
+Discovery and requirements workshop with finance stakeholders,   12,5   1 039,97   12 999,63
+including written summary of findings and recommendations
+Subtotal   21 726,54 €
+TOTAL   21 726,54 €
+Payment terms: Net 7
+Bank account: 27-1065-290433

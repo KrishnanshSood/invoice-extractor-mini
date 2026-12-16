@@ -1,0 +1,178 @@
+{
+  "file": "test_021.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 19.75,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 1,
+    "failed_fields": [
+      "due_date"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "due_date"
+  ],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Dijoux",
+      "vendor_address": "42, chemin de Barre 15302 Germain-sur-Garcia",
+      "invoice_number": "INV-2025-3446",
+      "invoice_date": "2025-09-30",
+      "due_date": "2025-11-29",
+      "line_items": [
+        {
+          "description": "Consulting services",
+          "quantity": "1",
+          "unit_price": "694.11",
+          "total": "694.11"
+        },
+        {
+          "description": "Security review",
+          "quantity": "1",
+          "unit_price": "2407.45",
+          "total": "2407.45"
+        },
+        {
+          "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+          "quantity": "1.5",
+          "unit_price": "1483.00",
+          "total": "2224.50"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "0.5",
+          "unit_price": "614.42",
+          "total": "307.21"
+        },
+        {
+          "description": "Translation services",
+          "quantity": "12",
+          "unit_price": "1866.00",
+          "total": "22392.00"
+        },
+        {
+          "description": "Security review - phase 6",
+          "quantity": "1",
+          "unit_price": "1681.12",
+          "total": "1681.12"
+        }
+      ],
+      "subtotal": "29706.39",
+      "tax": "2970.64",
+      "total": "32677.03",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Dijoux",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "42, chemin de Barre",
+        "reason": "Address matches exactly, but missing '15302 Germain-sur-Garcia' part.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "INV-2025-3446",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "30/09/2025",
+        "reason": "Exact match in the source invoice, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.0,
+        "supporting_quote": "2025-11-29",
+        "reason": "Due date calculated correctly, but not explicitly printed in the source invoice.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9,
+        "check_failures": [
+          "2025-11-29 is not printed in the source"
+        ]
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "B7622 Consulting services 1 694,11 694,11",
+        "reason": "All line items match exactly, but quantity and unit price for the last item are not explicitly printed in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "29 706,39 €",
+        "reason": "Exact match in the source invoice, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "2 970,64 €",
+        "reason": "Exact match in the source invoice, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "32 677,03 €",
+        "reason": "Exact match in the source invoice, converted to plain digits.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "€",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "currency symbol found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

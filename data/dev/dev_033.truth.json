@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Bhandari-Hans",
+  "vendor_address": "H.No. 424, Jayaraman Chowk, Gorakhpur 314200",
+  "invoice_number": "FAC-49233",
+  "invoice_date": "2024-11-22",
+  "due_date": "2024-12-22",
+  "line_items": [
+    {
+      "description": "Software licence",
+      "quantity": "5",
+      "unit_price": "302.30",
+      "total": "1511.50"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "3",
+      "unit_price": "434.30",
+      "total": "1302.90"
+    },
+    {
+      "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, including filter replacement and refrigerant check",
+      "quantity": "3.75",
+      "unit_price": "2237.00",
+      "total": "8388.75"
+    },
+    {
+      "description": "Monitor 27 inch - phase 4",
+      "quantity": "0.5",
+      "unit_price": "341.60",
+      "total": "170.80"
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": "1.5",
+      "unit_price": "1777.00",
+      "total": "2665.50"
+    },
+    {
+      "description": "Cloud hosting (monthly) - phase 6",
+      "quantity": "1",
+      "unit_price": "40.76",
+      "total": "40.76"
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": "3",
+      "unit_price": "709.15",
+      "total": "2127.45"
+    }
+  ],
+  "subtotal": "16297.66",
+  "tax": "2917.38",
+  "total": "19215.04",
+  "currency": "INR"
+}

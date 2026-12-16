@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Moore-Peters",
+  "vendor_address": "39501 Hudson Island Apt. 424, Mullenport, QC Y8H 3Y8",
+  "invoice_number": "FAC-2024-5717",
+  "invoice_date": "2024-06-25",
+  "due_date": "2024-07-02",
+  "line_items": [
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": "12",
+      "unit_price": "1027.14",
+      "total": "12325.68"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "12.5",
+      "unit_price": "1780.74",
+      "total": "22259.25"
+    },
+    {
+      "description": "Network switch 24-port",
+      "quantity": "1",
+      "unit_price": "1158.00",
+      "total": "1158.00"
+    },
+    {
+      "description": "SSL certificate",
+      "quantity": "24",
+      "unit_price": "362.00",
+      "total": "8688.00"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "1",
+      "unit_price": "2115.56",
+      "total": "2115.56"
+    }
+  ],
+  "subtotal": "46546.49",
+  "tax": "6051.04",
+  "total": "52597.53",
+  "currency": "CAD"
+}

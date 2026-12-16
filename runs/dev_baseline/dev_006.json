@@ -1,0 +1,159 @@
+{
+  "file": "dev_006.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 17.01,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 5,
+    "failed_fields": [
+      "line_items",
+      "subtotal",
+      "tax",
+      "total",
+      "currency"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Lebon et Fils",
+      "vendor_address": "rue Élisabeth Gauthier, 44914 Sainte Maryse",
+      "invoice_number": "2024/502 C28397",
+      "invoice_date": "2024-05-26",
+      "due_date": "2024-07-10",
+      "line_items": [
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "2",
+          "unit_price": "23.95",
+          "total": "47.90"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan - phase 2",
+          "quantity": "12.5",
+          "unit_price": "16.554",
+          "total": "206.925"
+        },
+        {
+          "description": "Onsite support visit",
+          "quantity": "0.5",
+          "unit_price": "1459.23",
+          "total": "729.62"
+        },
+        {
+          "description": "Monitor 27 inch",
+          "quantity": "3.75",
+          "unit_price": "2193.50",
+          "total": "8225.63"
+        },
+        {
+          "description": "Monitor 27 inch - phase 5",
+          "quantity": "1.5",
+          "unit_price": "1479.30",
+          "total": "2218.95"
+        }
+      ],
+      "subtotal": "16279.38",
+      "tax": "3255.88",
+      "total": "19535.26",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Lebon et Fils Invoice",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 1.0,
+        "supporting_quote": "rue Élisabeth Gauthier, 44914 Sainte Maryse",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Fontaine Lesage S.A. 2024/502 C28397",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.6,
+        "supporting_quote": "26/05/2024",
+        "reason": "The extracted value is close to the source text, but the format is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.6,
+        "supporting_quote": "10/07/2024",
+        "reason": "The extracted value is close to the source text, but the format is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.0,
+        "supporting_quote": "€",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": false,
+        "grounding_note": "quote is only whitespace or currency symbols",
+        "original_confidence": 1.0
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

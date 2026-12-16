@@ -27,9 +27,25 @@ Why Pydantic and why these fields:
 
 from datetime import date
 from decimal import Decimal
-from typing import Optional
 
 from pydantic import BaseModel, Field
+
+# The fields the verifier scores and the evaluation compares. line_items is
+# scored as a whole.
+CANONICAL_FIELDS = [
+    "vendor_name",
+    "vendor_address",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "line_items",
+    "subtotal",
+    "tax",
+    "total",
+    "currency",
+]
+
+MISSING_ASSESSMENT_REASON = "verifier returned no assessment for this field"
 
 
 class LineItem(BaseModel):
@@ -43,18 +59,18 @@ class LineItem(BaseModel):
 
 class ExtractedInvoice(BaseModel):
     """
-    Raw output from the Extractor agent. No confidences yet — those are added
+    Raw output from the Extractor agent. No confidences yet: those are added
     by the Verifier in a separate pass.
     """
 
     vendor_name: str
-    vendor_address: Optional[str] = None
+    vendor_address: str | None = None
     invoice_number: str
     invoice_date: date
-    due_date: Optional[date] = None
+    due_date: date | None = None
     line_items: list[LineItem]
     subtotal: Decimal
-    tax: Optional[Decimal] = None
+    tax: Decimal | None = None
     total: Decimal
     currency: str = "USD"
 
@@ -70,8 +86,14 @@ class FieldConfidence(BaseModel):
 
     field_name: str
     confidence: float = Field(ge=0.0, le=1.0)
-    supporting_quote: Optional[str] = None
+    supporting_quote: str | None = None
     reason: str
+    # Filled in by src.grounding after the verifier runs.
+    grounded: bool | None = None
+    grounding_note: str | None = None
+    original_confidence: float | None = None
+    # Filled in by src.checks: deterministic checks that failed for this field.
+    check_failures: list[str] = []
 
 
 class VerifiedInvoice(BaseModel):
@@ -86,6 +108,4 @@ class VerifiedInvoice(BaseModel):
 
     def low_confidence_fields(self, threshold: float = 0.7) -> list[str]:
         """Convenience: which fields would need human review?"""
-        return [
-            c.field_name for c in self.confidences if c.confidence < threshold
-        ]
+        return [c.field_name for c in self.confidences if c.confidence < threshold]

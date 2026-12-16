@@ -1,0 +1,145 @@
+{
+  "file": "dev_025.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 20.18,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 2,
+    "failed_fields": [
+      "vendor_name",
+      "vendor_address"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Dussen van",
+      "vendor_address": "Paulo-Barth-Straße 4588, 78854 Wittenberg",
+      "invoice_number": "2024/313",
+      "invoice_date": "2024-08-05",
+      "due_date": "2024-10-04",
+      "line_items": [
+        {
+          "description": "Logo design",
+          "quantity": "24",
+          "unit_price": "633.53",
+          "total": "15204.72"
+        }
+      ],
+      "subtotal": "15204.72",
+      "tax": "1064.33",
+      "total": "16269.05",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No vendor name is printed on the invoice, so the extracted value is correct.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.95,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "Paulo-Barth-Straße 4588",
+        "reason": "The extracted address matches the first line of the vendor's address in the source.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice #:   2024/313",
+        "reason": "The extracted invoice number matches the source exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "Date:   05.08.2024",
+        "reason": "The extracted date matches the source exactly after converting to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "Due Date:   04.10.2024",
+        "reason": "The extracted due date matches the source exactly after converting to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "Logo design   24   633,53   15.204,72",
+        "reason": "The extracted line item matches the source exactly, including quantity, unit price, and total.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal   15.204,72 €",
+        "reason": "The extracted subtotal matches the source exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "MwSt. (7%)   1.064 ,33 €",
+        "reason": "The extracted tax value matches the source exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "TOTAL   16.269,05 €",
+        "reason": "The extracted total matches the source exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal   15.204,72 €",
+        "reason": "The extracted currency matches the source exactly.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

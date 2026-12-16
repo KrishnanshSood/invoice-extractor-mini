@@ -1,0 +1,14 @@
+Smith   Group   Invoice
+0049 Hayley Road, Morganland, FL 62047
+Tel 001-461-440-3538x133
+BILLED TO   INVOICE NUMBER   CUSTOMER ID
+Hendricks, Casey and Stevenson   #2025-3879   C37148
+38831 Mason Pass
+New Donna, PW 17396   DATE OF ISSUE
+Sep 25, 2025
+Item   Rate   Qty   Line Total
+Website maintenance   $938.18   4   $3,752.72
+Subtotal   $3,752.72
+Sales Tax (7%)   $262.69
+Amount Due   $4,015.41
+Terms: Net 30. Thank you for your business.

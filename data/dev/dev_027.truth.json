@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Lucas SARL",
+  "vendor_address": "76, rue de Vallet, 28628 Saint WilliamBourg",
+  "invoice_number": "2025/147",
+  "invoice_date": "2025-07-21",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+      "quantity": "2.25",
+      "unit_price": "645.00",
+      "total": "1451.25"
+    },
+    {
+      "description": "Photography (half day)",
+      "quantity": "12.5",
+      "unit_price": "2177.13",
+      "total": "27214.13"
+    },
+    {
+      "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations - phase 3",
+      "quantity": "7.5",
+      "unit_price": "1270.46",
+      "total": "9528.45"
+    },
+    {
+      "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+      "quantity": "1",
+      "unit_price": "2129.00",
+      "total": "2129.00"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "10",
+      "unit_price": "1161.00",
+      "total": "11610.00"
+    },
+    {
+      "description": "Data migration",
+      "quantity": "2",
+      "unit_price": "1249.89",
+      "total": "2499.78"
+    },
+    {
+      "description": "Data migration - phase 7",
+      "quantity": "5",
+      "unit_price": "854.38",
+      "total": "4271.90"
+    }
+  ],
+  "subtotal": "58704.51",
+  "tax": "5870.45",
+  "total": "64574.96",
+  "currency": "EUR"
+}

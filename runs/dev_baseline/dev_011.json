@@ -1,0 +1,129 @@
+{
+  "file": "dev_011.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 15.59,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 8,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Hayer, Zacharia and Parmer",
+      "vendor_address": null,
+      "invoice_number": "RE-88795",
+      "invoice_date": "2024-03-27",
+      "due_date": "2024-05-11",
+      "line_items": [
+        {
+          "description": "USB-C docking station",
+          "quantity": "7.5",
+          "unit_price": "227.52",
+          "total": "1706.40"
+        }
+      ],
+      "subtotal": "1706.40",
+      "tax": null,
+      "total": "1706.40",
+      "currency": "INR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "From: Hayer, Zacharia and Parmer",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Invoice no : RE-88795",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "Issued : 27 Mar 2024",
+        "reason": "The extracted value is close to the source text, but the format is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "Due : 11 May 2024",
+        "reason": "The extracted value is close to the source text, but the format is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "USB-C docking station 7.5 227.52 1,706.40",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal 1,706.40",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found in the source text.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Total INR 1,706.40",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "Total INR 1,706.40",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

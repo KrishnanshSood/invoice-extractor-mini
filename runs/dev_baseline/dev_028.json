@@ -1,0 +1,185 @@
+{
+  "file": "dev_028.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 56.87,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "tax"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "pears j Way",
+      "vendor_address": null,
+      "invoice_number": "80S el ree",
+      "invoice_date": "2025-03-30",
+      "due_date": "2025-04-07",
+      "line_items": [
+        {
+          "description": "Quarterly preventive maintenance of air conditioning units on floors 2 and 3, inehuding filter replacement and refrigerant pede sss ke. Popa Wipe ot Ruane ee ines ates",
+          "quantity": "24",
+          "unit_price": "4164.37",
+          "total": "4164.37"
+        },
+        {
+          "description": "Laptop'stand | hee ae a WC es pene eae ath ae aa eet Segara y",
+          "quantity": "1",
+          "unit_price": "219.70",
+          "total": "219.70"
+        },
+        {
+          "description": "Onsite support visit See em yee sae Ho paar Ga ei Oats, Pease, 4 Piet ss",
+          "quantity": "1",
+          "unit_price": "327.67",
+          "total": "327.67"
+        },
+        {
+          "description": "SEO audit ius es, Sicciarne aoe hoe aces Bae pes: pete at TA Nee €",
+          "quantity": "1",
+          "unit_price": "448.50",
+          "total": "448.50"
+        },
+        {
+          "description": "Onsite support visit-phase8- DeSean els Gee) Up etic ee een ",
+          "quantity": "1",
+          "unit_price": "310.68",
+          "total": "310.68"
+        },
+        {
+          "description": "Monitor 27 inch - (See ae : Feith wee oni ees Sas",
+          "quantity": "1",
+          "unit_price": "0",
+          "total": "0"
+        },
+        {
+          "description": "PRE Sees SOS ROOT ODE arta oueet ease econ -  .' ",
+          "quantity": "1",
+          "unit_price": "0",
+          "total": "0"
+        },
+        {
+          "description": "Bi Ra Sig een ey eo renemin Ome TVA GOW oS 15 021,18€ eee",
+          "quantity": "1",
+          "unit_price": "0",
+          "total": "0"
+        },
+        {
+          "description": "Bh te ae Acre Geta arte ee Total payable” 90 127,07 € ",
+          "quantity": "1",
+          "unit_price": "0",
+          "total": "0"
+        },
+        {
+          "description": "CER Settlement terms: Net 7 i <a ne eis 2 ee me i eer ee | oF z",
+          "quantity": "1",
+          "unit_price": "0",
+          "total": "0"
+        }
+      ],
+      "subtotal": "51944.88",
+      "tax": "0",
+      "total": "51944.88",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.9,
+        "supporting_quote": "pears j Way |” Tel. 0630.49 2700 accounts@texier.com SS Ae eee es eee",
+        "reason": "The extracted vendor name exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found for vendor address.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.6,
+        "supporting_quote": "ae  eeboebaa 80S el ree",
+        "reason": "The extracted invoice number is close to the source text, but not exact.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "Invoice date ~ OWT 2025 30 co ee",
+        "reason": "The extracted invoice date exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "Payment due by GON12025 7",
+        "reason": "The extracted due date exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.6,
+        "supporting_quote": "aS ge, Courier delivery Fis ish Ue iee ' res ees ENA | ie SERA ES REAL See a Ele",
+        "reason": "The extracted line items are close to the source text, but not exact.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "° ERAS - 24x2,164,37€ = « let ee RG uit a iene ease 51944,88€ a",
+        "reason": "The extracted subtotal exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found for tax.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "° ERAS - 24x2,164,37€ = « let ee RG uit a iene ease 51944,88€ a",
+        "reason": "The extracted total exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.9,
+        "supporting_quote": "° ERAS - 24x2,164,37€ = « let ee RG uit a iene ease 51944,88€ a",
+        "reason": "The extracted currency exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

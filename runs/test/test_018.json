@@ -1,0 +1,174 @@
+{
+  "file": "test_018.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 19.84,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 8,
+    "failed": 1,
+    "failed_fields": [
+      "vendor_address"
+    ]
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [],
+  "arithmetic_problems": [],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Smith, Walker and Cartwright",
+      "vendor_address": "7 Rita Cape, Gerardmouth, G26 0BN",
+      "invoice_number": "RE-36882",
+      "invoice_date": "2024-07-16",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+          "quantity": "7.5",
+          "unit_price": "828.56",
+          "total": "6214.20"
+        },
+        {
+          "description": "Courier delivery",
+          "quantity": "3.75",
+          "unit_price": "373.13",
+          "total": "1399.24"
+        },
+        {
+          "description": "Photography (half day)",
+          "quantity": "12.5",
+          "unit_price": "705.85",
+          "total": "8823.13"
+        },
+        {
+          "description": "SEO audit",
+          "quantity": "3.75",
+          "unit_price": "761.00",
+          "total": "2853.75"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "24",
+          "unit_price": "2179.27",
+          "total": "52302.48"
+        },
+        {
+          "description": "Printer toner cartridge",
+          "quantity": "10",
+          "unit_price": "1204.21",
+          "total": "12042.10"
+        }
+      ],
+      "subtotal": "83634.90",
+      "tax": null,
+      "total": "83634.90",
+      "currency": "GBP"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Smith, Walker and Cartwright",
+        "reason": "Exact match found in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "7 Rita Cape, Gerardmouth, G26 0BN",
+        "reason": "Address found in the source invoice, with minor formatting differences.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Bill No.   RE-36882",
+        "reason": "Exact match found in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "Issued   16/07/2024",
+        "reason": "Exact match found in the source invoice, with date format conversion.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No due date is printed on the invoice. [absence confirmed: the only date printed is the invoice date]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.9,
+        "supporting_quote": "7.5 @ 828.56   6,214.20",
+        "reason": "All line items found in the source invoice, with minor formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Items total   83,634.90",
+        "reason": "Exact match found in the source invoice, with minor formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "",
+        "reason": "No tax amount is printed on the invoice. [absence confirmed: no tax line or tax keyword anywhere in the source]",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": 0.0,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (GBP)   £83,634.90",
+        "reason": "Exact match found in the source invoice, with currency symbol conversion.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "TO PAY (GBP)   £83,634.90",
+        "reason": "Exact match found in the source invoice, with currency symbol conversion.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

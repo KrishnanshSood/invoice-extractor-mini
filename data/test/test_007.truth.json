@@ -1,0 +1,25 @@
+{
+  "vendor_name": "Newman-Ortiz",
+  "vendor_address": "6 Ronald Parklands, Lake Jamesfort, QLD, 2995",
+  "invoice_number": "2024/356",
+  "invoice_date": "2024-03-31",
+  "due_date": null,
+  "line_items": [
+    {
+      "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+      "quantity": "1",
+      "unit_price": "2198.00",
+      "total": "2198.00"
+    },
+    {
+      "description": "Copywriting",
+      "quantity": "12",
+      "unit_price": "549.05",
+      "total": "6588.60"
+    }
+  ],
+  "subtotal": "8786.60",
+  "tax": "878.66",
+  "total": "9665.26",
+  "currency": "AUD"
+}

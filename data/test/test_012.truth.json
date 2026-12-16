@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Singh-Rout",
+  "vendor_address": "60/677, Wable Nagar, Panihati-798365",
+  "invoice_number": "2025/921",
+  "invoice_date": "2025-01-28",
+  "due_date": "2025-02-04",
+  "line_items": [
+    {
+      "description": "Courier delivery",
+      "quantity": "7.5",
+      "unit_price": "715.36",
+      "total": "5365.20"
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": "3",
+      "unit_price": "1742.19",
+      "total": "5226.57"
+    },
+    {
+      "description": "Software licence",
+      "quantity": "12",
+      "unit_price": "50.00",
+      "total": "600.00"
+    },
+    {
+      "description": "Courier delivery - phase 4",
+      "quantity": "2",
+      "unit_price": "1891.35",
+      "total": "3782.70"
+    },
+    {
+      "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+      "quantity": "3.75",
+      "unit_price": "603.81",
+      "total": "2264.29"
+    }
+  ],
+  "subtotal": "17238.76",
+  "tax": "3102.98",
+  "total": "20341.74",
+  "currency": "INR"
+}

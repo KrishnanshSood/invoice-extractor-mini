@@ -1,0 +1,169 @@
+{
+  "file": "test_013.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 16.02,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "vendor_name"
+    ]
+  },
+  "date_corrections": [
+    "invoice_date: 2024-10-02 -> 2024-02-10 (document uses day/month order)",
+    "due_date: 2024-11-03 -> 2024-03-11 (document uses day/month order)"
+  ],
+  "checks_failed_fields": [
+    "vendor_name",
+    "line_items",
+    "subtotal",
+    "tax",
+    "total"
+  ],
+  "arithmetic_problems": [
+    "item 1: 6 x 850.99 = 5105.94, not 382.43",
+    "line totals sum to 382.43, subtotal is 8351.18",
+    "subtotal 8351.18 + tax 0 != total 39110.6"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Nguyen Gomez SARL",
+      "vendor_address": "64, rue Adéle Lecog, 08727 Jacob",
+      "invoice_number": "A-2024-0772",
+      "invoice_date": "2024-02-10",
+      "due_date": "2024-03-11",
+      "line_items": [
+        {
+          "description": "Docurnent Gate",
+          "quantity": "6",
+          "unit_price": "850.99",
+          "total": "382.43"
+        }
+      ],
+      "subtotal": "8351.18",
+      "tax": null,
+      "total": "39110.6",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No vendor name is printed on the invoice.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.95,
+        "check_failures": [
+          "vendor_name appears under a customer label (bill to / customer); likely the buyer"
+        ]
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "64, rue Adéle Lecog",
+        "reason": "The extracted address is incomplete and does not match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "A-2024-0772",
+        "reason": "The invoice number matches exactly in the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "10/02/2024",
+        "reason": "The invoice date matches exactly in the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "11/03/2024",
+        "reason": "The due date matches exactly in the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": ":   75   850.99   6 382.43",
+        "reason": "The extracted line item does not match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": [
+          "item 1: 6 x 850.99 = 5105.94, not 382.43",
+          "line totals sum to 382.43, subtotal is 8351.18"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.5,
+        "supporting_quote": "8 351,18 €",
+        "reason": "The subtotal matches exactly in the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "subtotal 8351.18 + tax 0 != total 39110.6"
+        ]
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "The tax value is null, but the source does not print the tax amount.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null,
+        "check_failures": [
+          "subtotal 8351.18 + tax 0 != total 39110.6"
+        ]
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.0,
+        "supporting_quote": "0 391,106",
+        "reason": "The extracted total does not match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": [
+          "subtotal 8351.18 + tax 0 != total 39110.6",
+          "39110.6 does not appear in the source"
+        ]
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "EUR",
+        "reason": "The currency matches exactly in the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

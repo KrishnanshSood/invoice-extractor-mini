@@ -1,0 +1,161 @@
+{
+  "file": "dev_014.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 24.34,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 1,
+    "failed_fields": [
+      "currency"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Begum, French and Simpson",
+      "vendor_address": "4 Patel Circle, Gillianton, M51 2LT",
+      "invoice_number": "FAC-2024-4513",
+      "invoice_date": "2024-06-10",
+      "due_date": "2024-05-12",
+      "line_items": [
+        {
+          "description": "Laptop stand",
+          "quantity": "10",
+          "unit_price": "1771.00",
+          "total": "17710.00"
+        },
+        {
+          "description": "Photography (half day)",
+          "quantity": "1",
+          "unit_price": "725.91",
+          "total": "725.91"
+        },
+        {
+          "description": "Domain renewal",
+          "quantity": "1",
+          "unit_price": "2054.11",
+          "total": "2054.11"
+        },
+        {
+          "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+          "quantity": "12",
+          "unit_price": "1435.46",
+          "total": "17225.52"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "12",
+          "unit_price": "120.73",
+          "total": "1448.76"
+        },
+        {
+          "description": "Software licence",
+          "quantity": "10",
+          "unit_price": "673.80",
+          "total": "6738.00"
+        }
+      ],
+      "subtotal": "45902.30",
+      "tax": "9180.46",
+      "total": "55082.76",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Begum, French and Simpson Invoice",
+        "reason": "The vendor name exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 1.0,
+        "supporting_quote": "4 Patel Circle, Gillianton, M51 2LT",
+        "reason": "The vendor address exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Field PLC FAC-2024-4513 C77750",
+        "reason": "The invoice number exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "OL0N 4UH 06/10/2024",
+        "reason": "The invoice date is close to the extracted value, but the format is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "05/12/2024",
+        "reason": "The due date is close to the extracted value, but the format is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "Laptop stand £1,771.00 10 £17,710.00\nPhotography (half day) £725.91 1 £725.91\nDomain renewal £2,054.11 1 £2,054.11\nDesign and print of trade show banners (2 x roll-up, 1 x backdrop), £1,435.46 12 £17,225.52\ndelivered to venue\nBookkeeping £120.73 12 £1,448.76\nSoftware licence £673.80 10 £6,738.00",
+        "reason": "The line items are mostly correct, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "Subtotal £45,902.30",
+        "reason": "The subtotal exactly matches the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 1.0,
+        "supporting_quote": "VAT (20%) £9,180.46",
+        "reason": "The tax amount exactly matches the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "Amount Due £55,082.76",
+        "reason": "The total amount exactly matches the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No currency information is present in the invoice text.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

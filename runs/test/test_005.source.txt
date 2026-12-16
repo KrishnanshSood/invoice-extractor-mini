@@ -1,0 +1,23 @@
+Document No.   Document date
+SUPPLIER
+Imbert   2024/557   10/01/2024
+73, avenue Pichon
+Due   Currency
+57136 Germain-sur-Mer
+09/02/2024   EUR
+INVOICE
+CUSTOMER   CUSTOMER NO.
+Costa Lombard S.A.S.   C73564
+37, avenue Noémi Auger
+90772 Saint Odette
+PAYMENT TERMS
+Net 30
+Art. no. Description   Quantity Unit price Net amount
+G6085   Bookkeeping   24   622,45   14 938,80
+N7193   Laptop stand   24   2 037,23 48 893,52
+C6135   Onsite support visit   12   1 406,00 16 872,00
+F814   Photography (half day)   2   2 439,23   4 878,46
+Net total   85 582,78 €
+TVA (10%)   8 558,28 €
+Gross total   94 141,06 €
+Bank details: 40-1073-169657

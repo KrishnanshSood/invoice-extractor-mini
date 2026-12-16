@@ -1,0 +1,10 @@
+{
+  "input_folder": "data/dev",
+  "model": "llama3.1",
+  "model_digest": "46e0c10c039e",
+  "threshold": 0.9,
+  "git_commit": "257e545",
+  "git_dirty": false,
+  "started_at": "2026-12-16T07:19:23+00:00",
+  "finished_at": "2026-12-16T07:31:39+00:00"
+}

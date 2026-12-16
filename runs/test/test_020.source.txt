@@ -1,0 +1,20 @@
+Turner and   Sons   INVOICE
+054 Harris Divide
+Smithton, NL N7G1C8
+Tel 1 (424) 486-5234   Prepared for
+Bates-Parrish
+3087 Robin Plains
+REFERENCE   West Matthewborough, BC N6M 5J3
+94033
+DATED
+2025-06-08
+Service   Units   Price/unit   Total
+SETTLE BY
+2025-08-07   Data migration   1   C$1,376.00 C$1,376.00
+Annual software licence renewal for the project management suite, 25 0.5 C$1,394.52 C$697.26
+TERMS
+named seats, billed upfront for the period of twelve months
+Net 60
+Subtotal   C$2,073.26
+Total due   C$2,073.26
+All amounts in CAD

@@ -1,0 +1,31 @@
+TAX INVOICE
+Invoice no : #64450
+Issued : September 18, 2025
+Due : November 17, 2025
+Terms : Net 60
+To: Wiggins and Sons
+55049 Valerie Meadows Apt. 412
+Cohenstad, QC H5V3X9
+From: Boone, Kerr and Ryan
+83934 Schwartz Forest Suite 714
+East Christopher, YT J4V7N7
+Tel (716) 743-1954
+accounts@perez-jones.biz
+-------------------------------------------------------------------------------------------
+DESCRIPTION QTY PRICE AMOUNT
+-------------------------------------------------------------------------------------------
+Emergency call-out for server room power fault 0.5 2,395.00 1,197.50
+outside business hours, engineer time and parts
+USB-C docking station 3.75 2,069.00 7,758.75
+Printer toner cartridge 3 2,322.01 6,966.03
+Design and print of trade show banners (2 x 1 1,299.00 1,299.00
+roll-up, 1 x backdrop), delivered to venue
+Monitor 27 inch 1 1,638.68 1,638.68
+Quarterly preventive maintenance of air 3 1,320.82 3,962.46
+conditioning units on floors 2 and 3, including
+filter replacement and refrigerant check
+Office chair 7.5 585.64 4,392.30
+-------------------------------------------------------------------------------------------
+Subtotal 27,214.72
+HST (13%) 3,537.91
+Total CAD 30,752.63

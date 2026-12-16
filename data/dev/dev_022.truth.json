@@ -1,0 +1,61 @@
+{
+  "vendor_name": "Little-Mcgee",
+  "vendor_address": "12515 Seth Shores, Lake Emily, GU 48257",
+  "invoice_number": "2024/413",
+  "invoice_date": "2024-01-14",
+  "due_date": "2024-03-14",
+  "line_items": [
+    {
+      "description": "Discovery and requirements workshop with finance stakeholders, including written summary of findings and recommendations",
+      "quantity": "2",
+      "unit_price": "1304.00",
+      "total": "2608.00"
+    },
+    {
+      "description": "USB-C docking station",
+      "quantity": "7.5",
+      "unit_price": "248.31",
+      "total": "1862.33"
+    },
+    {
+      "description": "USB-C docking station - phase 3",
+      "quantity": "12.5",
+      "unit_price": "1976.00",
+      "total": "24700.00"
+    },
+    {
+      "description": "Website maintenance",
+      "quantity": "1",
+      "unit_price": "1785.00",
+      "total": "1785.00"
+    },
+    {
+      "description": "Onsite support visit",
+      "quantity": "2",
+      "unit_price": "267.62",
+      "total": "535.24"
+    },
+    {
+      "description": "Copywriting",
+      "quantity": "2.25",
+      "unit_price": "1188.25",
+      "total": "2673.56"
+    },
+    {
+      "description": "Security review",
+      "quantity": "10",
+      "unit_price": "1445.00",
+      "total": "14450.00"
+    },
+    {
+      "description": "SEO audit",
+      "quantity": "10",
+      "unit_price": "1621.32",
+      "total": "16213.20"
+    }
+  ],
+  "subtotal": "64827.33",
+  "tax": "4051.71",
+  "total": "68879.04",
+  "currency": "USD"
+}

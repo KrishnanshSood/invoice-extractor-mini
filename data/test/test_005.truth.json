@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Imbert",
+  "vendor_address": "73, avenue Pichon, 57136 Germain-sur-Mer",
+  "invoice_number": "2024/557",
+  "invoice_date": "2024-01-10",
+  "due_date": "2024-02-09",
+  "line_items": [
+    {
+      "description": "Bookkeeping",
+      "quantity": "24",
+      "unit_price": "622.45",
+      "total": "14938.80"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "24",
+      "unit_price": "2037.23",
+      "total": "48893.52"
+    },
+    {
+      "description": "Onsite support visit",
+      "quantity": "12",
+      "unit_price": "1406.00",
+      "total": "16872.00"
+    },
+    {
+      "description": "Photography (half day)",
+      "quantity": "2",
+      "unit_price": "2439.23",
+      "total": "4878.46"
+    }
+  ],
+  "subtotal": "85582.78",
+  "tax": "8558.28",
+  "total": "94141.06",
+  "currency": "EUR"
+}

@@ -1,0 +1,20 @@
+Carter-Grimes   INVOICE
+Apt. 936 89 Bailey Crescent
+Lake Olivia, NSW, 2669
+Tel (02).1869.5142   Prepared for
+Shields-Byrd
+2 Anderson Boulevard
+REFERENCE   West Michaelmouth, WA, 7207
+RE-2025-0389
+DATED
+10 March 2025
+Service   Units   Price/unit   Total
+SETTLE BY
+09 April 2025   SSL certificate   24   A$2,424.43 A$58,186.32
+Data migration   1   A$1,171.82 A$1,171.82
+TERMS
+Net 30
+Subtotal   A$59,358.14
+GST (10%)   A$5,935.81
+Total due   A$65,293.95
+All amounts in AUD

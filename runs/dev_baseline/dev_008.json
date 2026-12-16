@@ -1,0 +1,167 @@
+{
+  "file": "dev_008.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 35.19,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "currency"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "BRUN",
+      "vendor_address": "92, rue de Clément - 09132 Perrot-sur-Joubert",
+      "invoice_number": "FAC-20083",
+      "invoice_date": "2024-06-01",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Project management",
+          "quantity": "3",
+          "unit_price": "560.09",
+          "total": "1680.27"
+        },
+        {
+          "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+          "quantity": "5",
+          "unit_price": "2303.49",
+          "total": "11517.45"
+        },
+        {
+          "description": "Bookkeeping",
+          "quantity": "5",
+          "unit_price": "164.88",
+          "total": "824.40"
+        },
+        {
+          "description": "USB-C docking station",
+          "quantity": "12",
+          "unit_price": "2262.46",
+          "total": "27149.52"
+        },
+        {
+          "description": "Annual software licence renewal for the project management suite, 25 named seats, billed upfront for the period of twelve months",
+          "quantity": "12",
+          "unit_price": "531.24",
+          "total": "6374.88"
+        },
+        {
+          "description": "Security review",
+          "quantity": "7.5",
+          "unit_price": "1223.58",
+          "total": "9176.85"
+        },
+        {
+          "description": "SEO audit",
+          "quantity": "3.75",
+          "unit_price": "1154.41",
+          "total": "4339.04"
+        }
+      ],
+      "subtotal": "61052.41",
+      "tax": "12210.48",
+      "total": "73262.89",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "BRUN",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "92, rue de Clément - 09132 Perrot-sur-Joubert",
+        "reason": "The extracted value exactly matches the source text, with no formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "Number FAC-20083",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.8,
+        "supporting_quote": "Invoice date 06/01/2024",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence was found for the due date in the source text.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "Project management\n3 x 560,09 € 1 680,27 €\nMigration of legacy customer database to managed cloud instance with\nvalidation scripts and rollback plan\n5 x 2 303,49 € 11 517,45 €\nBookkeeping\n5 x 164,88 € 824,40 €\nUSB-C docking station\n12 x 2 262,46 € 27 149,52 €\nAnnual software licence renewal for the project management suite, 25\nnamed seats, billed upfront for the period of twelve months\n12 x 531,24 € 6 374,88 €\nSecurity review\n7,5 x 1 223,58 € 9 176,85 €\nSEO audit\n3,75 x 1 154,41 € 4 329,04 €",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly different.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "Sub-total 61 052,41 €",
+        "reason": "The extracted value exactly matches the source text, with no formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "TVA (20%) 12 210,48 €",
+        "reason": "The extracted value exactly matches the source text, with no formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "Total payable 73 262,89 €",
+        "reason": "The extracted value exactly matches the source text, with no formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.0,
+        "supporting_quote": "EUR",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 1.0
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

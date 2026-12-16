@@ -1,0 +1,151 @@
+{
+  "file": "dev_007.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 31.39,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 7,
+    "failed": 3,
+    "failed_fields": [
+      "subtotal",
+      "total",
+      "currency"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Riilegg GmbH",
+      "vendor_address": "Withrichstrasse 26, 7607 Uster",
+      "invoice_number": "2024-2598",
+      "invoice_date": "2024-10-27",
+      "due_date": null,
+      "line_items": [
+        {
+          "description": "Annual software licence renewal for the . ices Seed",
+          "quantity": "1",
+          "unit_price": "1758.00",
+          "total": "1758.00"
+        },
+        {
+          "description": "Spa tacos ‘project Management suite, 25 named seats",
+          "quantity": "25",
+          "unit_price": "1758.00",
+          "total": "43950.00"
+        },
+        {
+          "description": "COW RSE NDR fens ate aan tenn irae Ses Subtotal",
+          "quantity": "0",
+          "unit_price": "0",
+          "total": "41758.00"
+        },
+        {
+          "description": "os BP = SONI RC Fay te he IE a aks, Ei Rea RR ey nok che 158.00 ie",
+          "quantity": "0",
+          "unit_price": "158.00",
+          "total": "158.00"
+        }
+      ],
+      "subtotal": "41758.00",
+      "tax": null,
+      "total": "41758.00",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.9,
+        "supporting_quote": "From: Riilegg GmbH",
+        "reason": "The extracted vendor name exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.8,
+        "supporting_quote": "Withrichstrasse 26 - : sad ar a Naess : Site",
+        "reason": "The extracted vendor address is close to the source text, but has some formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.9,
+        "supporting_quote": "Invoice no -: 2024-2598",
+        "reason": "The extracted invoice number exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.6,
+        "supporting_quote": "ERE ‘Due- -: 27.10.2024",
+        "reason": "The extracted invoice date is close to the source text, but has some formatting differences.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found for the due date.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.0,
+        "supporting_quote": null,
+        "reason": "verifier returned no assessment for this field",
+        "grounded": null,
+        "grounding_note": "not checked: verifier gave no assessment",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.0,
+        "supporting_quote": "COW RSE NDR fens ate aan tenn irae Ses Subtotal  41°758.00",
+        "reason": "The extracted subtotal exactly matches the source text.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found for the tax.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.0,
+        "supporting_quote": "COW RSE NDR fens ate aan tenn irae Ses Subtotal  41°758.00",
+        "reason": "The extracted total exactly matches the source text.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.9
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found for the currency.",
+        "grounded": false,
+        "grounding_note": "no supporting quote given",
+        "original_confidence": 0.0
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Marks, Mckay and Jones",
+  "vendor_address": "99722 Joanna Plaza Suite 212, Matthewland, AB T5B6J2",
+  "invoice_number": "INV-11408",
+  "invoice_date": "2025-08-23",
+  "due_date": "2025-08-30",
+  "line_items": [
+    {
+      "description": "Payroll processing",
+      "quantity": "1",
+      "unit_price": "2398.26",
+      "total": "2398.26"
+    },
+    {
+      "description": "SEO audit",
+      "quantity": "3",
+      "unit_price": "2248.00",
+      "total": "6744.00"
+    },
+    {
+      "description": "Project management",
+      "quantity": "0.5",
+      "unit_price": "1484.17",
+      "total": "742.09"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "5",
+      "unit_price": "1017.85",
+      "total": "5089.25"
+    }
+  ],
+  "subtotal": "14973.60",
+  "tax": "1946.57",
+  "total": "16920.17",
+  "currency": "CAD"
+}

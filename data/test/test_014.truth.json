@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Martin, Thomas and Morgan",
+  "vendor_address": "Studio 98, Bartlett Lock, Singhport, L31 7RX",
+  "invoice_number": "A-38173",
+  "invoice_date": "2024-08-30",
+  "due_date": "2024-10-14",
+  "line_items": [
+    {
+      "description": "Training session",
+      "quantity": "1",
+      "unit_price": "1135.01",
+      "total": "1135.01"
+    },
+    {
+      "description": "Training session - phase 2",
+      "quantity": "24",
+      "unit_price": "333.22",
+      "total": "7997.28"
+    },
+    {
+      "description": "Bookkeeping",
+      "quantity": "0.5",
+      "unit_price": "2140.63",
+      "total": "1070.32"
+    },
+    {
+      "description": "Design and print of trade show banners (2 x roll-up, 1 x backdrop), delivered to venue",
+      "quantity": "1",
+      "unit_price": "1180.00",
+      "total": "1180.00"
+    },
+    {
+      "description": "Domain renewal",
+      "quantity": "12",
+      "unit_price": "818.56",
+      "total": "9822.72"
+    },
+    {
+      "description": "UX design workshop",
+      "quantity": "24",
+      "unit_price": "1465.99",
+      "total": "35183.76"
+    }
+  ],
+  "subtotal": "56389.09",
+  "tax": null,
+  "total": "56389.09",
+  "currency": "GBP"
+}

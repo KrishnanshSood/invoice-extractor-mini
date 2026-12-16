@@ -1,0 +1,147 @@
+{
+  "file": "dev_004.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 23.55,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.8,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "BOONE, KERR ANDRYAN",
+      "vendor_address": "839 Samantha Oval - West Teresa, CA 33956",
+      "invoice_number": "2024/667",
+      "invoice_date": "2024-03-21",
+      "due_date": "2024-04-04",
+      "line_items": [
+        {
+          "description": "Website maintenance.",
+          "quantity": "5",
+          "unit_price": "2474.07",
+          "total": "2474.07"
+        },
+        {
+          "description": "Consulting services",
+          "quantity": "12.5",
+          "unit_price": "2374.00",
+          "total": "29750.00"
+        },
+        {
+          "description": "Annual ‘software licence renewal for the project management suite, 25 named users.",
+          "quantity": "3",
+          "unit_price": "873.29",
+          "total": "2621.87"
+        },
+        {
+          "description": "BS Ciiasaigsitioh = eo ofa a PERL ts af Re tt ee,ot De$76058.. a er, : elueTts ea) hice, $760.58",
+          "quantity": "1",
+          "unit_price": "760.58",
+          "total": "760.58"
+        }
+      ],
+      "subtotal": "105083.38",
+      "tax": "6567.71",
+      "total": "105083.38",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.9,
+        "supporting_quote": "BOONE, KERR ANDRYAN ce",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.8,
+        "supporting_quote": "839 Samantha Oval - West Teresa, CA 33956",
+        "reason": "The extracted value is close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.9,
+        "supporting_quote": "Number . 2024/667",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.9,
+        "supporting_quote": "pa Charksloetan eo Pics peor ~ Invoicedate 03/21/2024",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.9,
+        "supporting_quote": "Payment due by 04/04/2024 aS es So",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "Bac pie Website maintenance. tg ya ey oc i TEI ay er see\n\"5 412 $2,474.07_ BS rere pete se eee  * $20,68884. 5\nten ‘Consulting services 3 ie =- cane qk . & ;\n; aires 12.5 x $2,374.00. at aan ete BS Sis ~- $29,675.00 : %\nar Annual ‘software licence renewal for the project management suite, 25 named | . - ge pee a ee 3\nAs pe seats, billed upfront for the period of twelve months .. wo ohas “i Bye haan oa ees seen ee\neect a 24x $873.29 2 > Pare ah 1 eos wn vs $44 958.96 = © , 7\nBS Ciiasaigsitioh = eo ofa a PERL ts af Re tt ee,ot De$76058.. a er, : elueTts ea) hice, $760.58 =~ ©",
+        "reason": "The extracted values are close to the source text, but the formatting is slightly off.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "Sub-total  . $105,083.38.",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "Ete : Siapine SANS Des sy es a Sales Tax (6.25%). . - $6,567.71: - 4",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "Sub-total  . $105,083.38.",
+        "reason": "The extracted value exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.9,
+        "supporting_quote": "Be potent $k ial Hd Oe corona FIT, ‘SUNVOIE ho i eater ee",
+        "reason": "The extracted value is implied by the source text, but not explicitly stated.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.8
+  }
+}

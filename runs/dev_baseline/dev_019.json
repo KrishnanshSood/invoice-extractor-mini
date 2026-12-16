@@ -1,0 +1,155 @@
+{
+  "file": "dev_019.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 25.54,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 9,
+    "failed": 1,
+    "failed_fields": [
+      "vendor_address"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Rose. Fliegner AG",
+      "vendor_address": "Bolzmannallee 865, 78428 Borna",
+      "invoice_number": "2025/197",
+      "invoice_date": "2025-07-14",
+      "due_date": "2025-09-12",
+      "line_items": [
+        {
+          "description": "Consulting services",
+          "quantity": "4",
+          "unit_price": "223.63",
+          "total": "223.63"
+        },
+        {
+          "description": "Payroll processing",
+          "quantity": "12",
+          "unit_price": "1611.00",
+          "total": "1611.00"
+        },
+        {
+          "description": "Bitlis \"YX design workshop",
+          "quantity": "1",
+          "unit_price": "190.00",
+          "total": "190.00"
+        },
+        {
+          "description": "Project management Smet FP",
+          "quantity": "1",
+          "unit_price": "1381.20",
+          "total": "1381.20"
+        },
+        {
+          "description": "Logo design | hea Rootes",
+          "quantity": "1",
+          "unit_price": "1811.00",
+          "total": "1811.00"
+        }
+      ],
+      "subtotal": "36912.10",
+      "tax": null,
+      "total": "36912.10",
+      "currency": "EUR"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 0.9,
+        "supporting_quote": "Rose. Fliegner AG",
+        "reason": "The vendor name exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.0,
+        "supporting_quote": "Bolzmannallee 865, 78428 Borna",
+        "reason": "The vendor address is mostly correct, but the source text has some formatting issues.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.8
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 0.9,
+        "supporting_quote": "°2025/197",
+        "reason": "The invoice number exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.6,
+        "supporting_quote": "14.07.2025",
+        "reason": "The invoice date is close, but the source text uses a different date format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.6,
+        "supporting_quote": "¥ 12.09.2025.",
+        "reason": "The due date is close, but the source text uses a different date format and has some extra characters.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "Consulting services ys ASiris Tente “4.223,63.° 3.670, 89",
+        "reason": "The line items are mostly correct, but the source text has some formatting issues.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "36.912,10",
+        "reason": "The subtotal exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.0,
+        "supporting_quote": "",
+        "reason": "No supporting evidence found for the tax amount.",
+        "grounded": null,
+        "grounding_note": "not checked: extracted value is null",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "36.912,10",
+        "reason": "The total exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.9,
+        "supporting_quote": "EUR",
+        "reason": "The currency exactly matches the source text.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

@@ -1,0 +1,21 @@
+Document No.   Document date
+SUPPLIER
+Newman-Ortiz   #41631   11/01/2025
+Tel +1-608-234-7774x02106
+Due   Currency
+accounts@lewis.com
+12/16/2025   USD
+INVOICE
+CUSTOMER   CUSTOMER NO.
+Anderson-Walker   C66788
+3453 Carter Way
+Brightbury, MI 08022
+PAYMENT TERMS
+Net 45
+Art. no. Description   Quantity Unit price Net amount
+F6041   Website maintenance   1   2,464.11 2,464.11
+R359   Onsite support visit   2.25   2,262.66 5,090.99
+Net total   $7,555.10
+Sales Tax (8.25%)   $623.30
+Gross total   $8,178.40
+Bank details: 84-2881-762929

@@ -1,0 +1,173 @@
+{
+  "file": "dev_022.pdf",
+  "model": "llama3.1",
+  "text_path": "ocr",
+  "elapsed_seconds": 33.14,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.0,
+  "grounding": {
+    "checked": 10,
+    "failed": 1,
+    "failed_fields": [
+      "due_date"
+    ]
+  },
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Little-Mcgee",
+      "vendor_address": "12515 Seth Shores, Lake Emily, GU 48257",
+      "invoice_number": "2024/413 C21870",
+      "invoice_date": "2024-01-14",
+      "due_date": "2024-03-14",
+      "line_items": [
+        {
+          "description": "Discovery and requirements workshop with finance stakeholders, including",
+          "quantity": "2",
+          "unit_price": "1304.00",
+          "total": "2608.00"
+        },
+        {
+          "description": "USB-C docking station",
+          "quantity": "1",
+          "unit_price": "248.31",
+          "total": "1862.33"
+        },
+        {
+          "description": "USB-C docking station-phase 3",
+          "quantity": "125",
+          "unit_price": "24700.00",
+          "total": "24700.00"
+        },
+        {
+          "description": "Website maintenance",
+          "quantity": "1",
+          "unit_price": "1785.00",
+          "total": "1785.00"
+        },
+        {
+          "description": "Onsite support visit",
+          "quantity": "1",
+          "unit_price": "267.62",
+          "total": "267.62"
+        },
+        {
+          "description": "Copywriting",
+          "quantity": "2.25",
+          "unit_price": "2.25",
+          "total": "2673.56"
+        },
+        {
+          "description": "Security review",
+          "quantity": "1",
+          "unit_price": "1445.00",
+          "total": "1445.00"
+        },
+        {
+          "description": "Boxy at eg SEO MRS Re Ge ae Pe eae te",
+          "quantity": "10",
+          "unit_price": "16213.20",
+          "total": "16213.20"
+        }
+      ],
+      "subtotal": "64827.33",
+      "tax": "4051.71",
+      "total": "68879.04",
+      "currency": "USD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "_Little-Mcgee Invoice",
+        "reason": "The vendor name exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": ", 12515 Seth Shores, Lake Emily, GU 48257",
+        "reason": "The vendor address exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "_. ‘Flores, Lowe and Navarro... ne es ‘2024/413 C21870 oe :",
+        "reason": "The invoice number exactly matches the invoice header.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 0.8,
+        "supporting_quote": " 3 Sees DES aie 01/14/2024 | ee os",
+        "reason": "The invoice date is close but slightly off due to formatting.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 0.0,
+        "supporting_quote": " 3 Sees DES aie 03/14/2024 ~",
+        "reason": "The due date is close but slightly off due to formatting.",
+        "grounded": false,
+        "grounding_note": "quote not found in source text",
+        "original_confidence": 0.8
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.8,
+        "supporting_quote": "2S oti Neer oA Sh0Ra ifesaips DATE OF ISSUE > PAYMENT DUE -",
+        "reason": "The line items are extracted correctly, but the supporting quote is not a direct match due to formatting.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 0.9,
+        "supporting_quote": "uke : eae ae Pe Subtotal «== $64,82733",
+        "reason": "The subtotal exactly matches the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "er} : Ko, Rest ne eee Sales Tax (6.25%) $4,051.71:",
+        "reason": "The tax amount exactly matches the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "total",
+        "confidence": 0.9,
+        "supporting_quote": "PHN avy caged eas te CE See §$Amount Due $68,879.04 re",
+        "reason": "The total amount exactly matches the invoice footer.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      },
+      {
+        "field_name": "currency",
+        "confidence": 0.6,
+        "supporting_quote": "Thank you for your business. : ae ses te ot : Sirs een nea",
+        "reason": "The currency is not explicitly mentioned in the invoice, but it is implied to be USD.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null
+      }
+    ],
+    "overall_confidence": 0.0
+  }
+}

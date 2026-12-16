@@ -1,0 +1,19 @@
+INVOICE
+Nichols LLC
+accounts@alvarez.com
+Invoice #:   2025/179
+Date:   October 02, 2025
+Due Date:   October 16, 2025
+BILL TO
+Vazquez Ltd
+09587 Emma Ridge
+Sparksberg, TX 23940
+Description   Qty   Unit Price Amount
+Copywriting   12.5   273.97   3,424.63
+Consulting services   24   1,092.10 26,210.40
+Software licence   3.75   1,338.30 5,018.63
+Subtotal   $34,653.66
+Sales Tax (6.25%)   $2,165.85
+TOTAL   $36,819.51
+Payment terms: Net 14
+Bank account: 35-4853-898265

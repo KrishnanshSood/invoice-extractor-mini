@@ -1,0 +1,156 @@
+{
+  "file": "test_008.pdf",
+  "model": "llama3.1",
+  "text_path": "text_layer",
+  "elapsed_seconds": 15.92,
+  "threshold": 0.9,
+  "routed_to_human": true,
+  "overall_confidence": 0.5,
+  "grounding": {
+    "checked": 10,
+    "failed": 0,
+    "failed_fields": []
+  },
+  "date_corrections": [],
+  "checks_failed_fields": [
+    "line_items"
+  ],
+  "arithmetic_problems": [
+    "item 1: 24 x 2424.43 = 58186.32, not 2424.43",
+    "line totals sum to 3596.25, subtotal is 59358.14"
+  ],
+  "error": null,
+  "result": {
+    "invoice": {
+      "vendor_name": "Carter-Grimes",
+      "vendor_address": "Apt. 936 89 Bailey Crescent, Lake Olivia, NSW, 2669",
+      "invoice_number": "RE-2025-0389",
+      "invoice_date": "2025-03-10",
+      "due_date": "2025-04-09",
+      "line_items": [
+        {
+          "description": "SSL certificate",
+          "quantity": "24",
+          "unit_price": "2424.43",
+          "total": "2424.43"
+        },
+        {
+          "description": "Data migration",
+          "quantity": "1",
+          "unit_price": "1171.82",
+          "total": "1171.82"
+        }
+      ],
+      "subtotal": "59358.14",
+      "tax": "5935.81",
+      "total": "65293.95",
+      "currency": "AUD"
+    },
+    "confidences": [
+      {
+        "field_name": "vendor_name",
+        "confidence": 1.0,
+        "supporting_quote": "Carter-Grimes",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "vendor_address",
+        "confidence": 0.9,
+        "supporting_quote": "Apt. 936 89 Bailey Crescent",
+        "reason": "Address matches exactly, but only one line is quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_number",
+        "confidence": 1.0,
+        "supporting_quote": "RE-2025-0389",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "invoice_date",
+        "confidence": 1.0,
+        "supporting_quote": "10 March 2025",
+        "reason": "Exact match in the source invoice, converted to ISO format.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "due_date",
+        "confidence": 1.0,
+        "supporting_quote": "09 April 2025",
+        "reason": "Exact match in the source invoice.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "line_items",
+        "confidence": 0.5,
+        "supporting_quote": "SSL certificate   24   A$2,424.43 A$58,186.32",
+        "reason": "Number of items and every quantity, unit price, and line total match the source.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": 1.0,
+        "check_failures": [
+          "item 1: 24 x 2424.43 = 58186.32, not 2424.43",
+          "line totals sum to 3596.25, subtotal is 59358.14"
+        ]
+      },
+      {
+        "field_name": "subtotal",
+        "confidence": 1.0,
+        "supporting_quote": "A$59,358.14",
+        "reason": "Exact match in the source invoice, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "tax",
+        "confidence": 0.9,
+        "supporting_quote": "GST (10%)   A$5,935.81",
+        "reason": "Tax value matches exactly, but only one line is quoted.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "total",
+        "confidence": 1.0,
+        "supporting_quote": "A$65,293.95",
+        "reason": "Exact match in the source invoice, including currency symbol.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      },
+      {
+        "field_name": "currency",
+        "confidence": 1.0,
+        "supporting_quote": "All amounts in AUD",
+        "reason": "Exact match in the source invoice, including currency code.",
+        "grounded": true,
+        "grounding_note": "quote found in source",
+        "original_confidence": null,
+        "check_failures": []
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+}
