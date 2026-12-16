@@ -22,8 +22,9 @@ def rows(split):
 @pytest.mark.parametrize("split", SPLITS)
 def test_split_size_and_templates(split):
     manifest = rows(split)
-    assert len(manifest) == 30
-    assert sum(r["kind"] == "scanned" for r in manifest) == 10
+    assert len(manifest) == 33
+    assert sum(r["kind"] == "scanned" for r in manifest) == 11
+    assert sum(r["tampered"] == "True" for r in manifest) == 3
 
 
 def test_templates_are_disjoint():
@@ -34,6 +35,7 @@ def test_templates_are_disjoint():
 
 @pytest.mark.parametrize("split", SPLITS)
 def test_truth_arithmetic(split):
+    """Clean invoices add up; tampered ones break exactly the planted check."""
     for r in rows(split):
         truth = ExtractedInvoice.model_validate_json(
             (DATA / split / f"{r['id']}.truth.json").read_text(encoding="utf-8")
@@ -42,8 +44,11 @@ def test_truth_arithmetic(split):
             assert (item.quantity * item.unit_price).quantize(
                 Decimal("0.01"), ROUND_HALF_UP
             ) == item.total
-        assert sum(i.total for i in truth.line_items) == truth.subtotal
-        assert truth.subtotal + (truth.tax or 0) == truth.total
+        items_ok = sum(i.total for i in truth.line_items) == truth.subtotal
+        total_ok = truth.subtotal + (truth.tax or 0) == truth.total
+        kind = r["tamper_type"]
+        assert items_ok == (kind != "items_vs_subtotal"), r["id"]
+        assert total_ok == (kind != "subtotal_tax_total"), r["id"]
 
 
 @pytest.mark.parametrize("split", SPLITS)

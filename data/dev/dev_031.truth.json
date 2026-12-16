@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Berg, Munoz and Martinez",
+  "vendor_address": "812/61 Smith Interchange, East Tina, QLD, 2642",
+  "invoice_number": "RE-2025-2220",
+  "invoice_date": "2025-07-19",
+  "due_date": "2025-08-02",
+  "line_items": [
+    {
+      "description": "Translation services",
+      "quantity": "3",
+      "unit_price": "1051.62",
+      "total": "3154.86"
+    },
+    {
+      "description": "Monitor 27 inch",
+      "quantity": "10",
+      "unit_price": "1222.25",
+      "total": "12222.50"
+    },
+    {
+      "description": "Security review",
+      "quantity": "1.5",
+      "unit_price": "672.00",
+      "total": "1008.00"
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": "5",
+      "unit_price": "1054.00",
+      "total": "5270.00"
+    },
+    {
+      "description": "Training session",
+      "quantity": "1",
+      "unit_price": "1042.00",
+      "total": "1042.00"
+    }
+  ],
+  "subtotal": "22947.36",
+  "tax": null,
+  "total": "22947.36",
+  "currency": "AUD"
+}

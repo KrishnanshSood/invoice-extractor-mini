@@ -1,31 +1,34 @@
-id,template,kind,profile,currency,date_format,n_items,has_vendor_address,has_due_date,n_tax_lines,scan
-dev_001,classic,scanned,FR,EUR,%d/%m/%Y,8,True,True,1,"{""dpi"": 150, ""rotation_deg"": 0.67, ""noise_sigma"": 15.2}"
-dev_002,modern,text,UK,GBP,%d/%m/%Y,5,True,False,1,
-dev_003,minimal,text,UK,GBP,%d/%m/%Y,5,True,True,1,
-dev_004,letterhead,scanned,US,USD,%m/%d/%Y,4,True,True,1,"{""dpi"": 150, ""rotation_deg"": 0.71, ""noise_sigma"": 8.4}"
-dev_005,classic,text,DE,EUR,%d.%m.%Y,5,True,False,1,
-dev_006,modern,text,FR,EUR,%d/%m/%Y,5,True,True,1,
-dev_007,minimal,scanned,CH,CHF,%d.%m.%Y,1,False,True,0,"{""dpi"": 150, ""rotation_deg"": -0.65, ""noise_sigma"": 13.7}"
-dev_008,letterhead,text,FR,EUR,%d/%m/%Y,7,True,False,1,
-dev_009,classic,text,US,USD,"%B %d, %Y",3,False,True,1,
-dev_010,modern,scanned,AU,AUD,%d %B %Y,4,True,False,1,"{""dpi"": 150, ""rotation_deg"": 1.33, ""noise_sigma"": 12.8}"
-dev_011,minimal,text,IN,INR,%d %b %Y,1,False,True,0,
-dev_012,letterhead,text,US,USD,"%B %d, %Y",8,True,False,1,
-dev_013,classic,scanned,FR,EUR,%d/%m/%Y,5,False,True,0,"{""dpi"": 200, ""rotation_deg"": -1.51, ""noise_sigma"": 16.0}"
-dev_014,modern,text,UK,GBP,%d/%m/%Y,6,True,True,1,
-dev_015,minimal,text,CA,CAD,"%B %d, %Y",7,True,True,1,
-dev_016,letterhead,scanned,IN,INR,%d-%m-%Y,1,True,True,0,"{""dpi"": 150, ""rotation_deg"": 1.71, ""noise_sigma"": 15.2}"
-dev_017,classic,text,UK,GBP,%d %b %Y,6,True,True,1,
-dev_018,modern,text,UK,GBP,%d/%m/%Y,6,True,True,1,
-dev_019,minimal,scanned,DE,EUR,%d.%m.%Y,6,True,True,0,"{""dpi"": 150, ""rotation_deg"": 1.13, ""noise_sigma"": 15.0}"
-dev_020,letterhead,text,AU,AUD,%d %B %Y,8,True,True,1,
-dev_021,classic,text,UK,GBP,%d %B %Y,5,True,True,1,
-dev_022,modern,scanned,US,USD,%m/%d/%Y,8,True,True,1,"{""dpi"": 150, ""rotation_deg"": -1.38, ""noise_sigma"": 13.5}"
-dev_023,minimal,text,DE,EUR,%d.%m.%Y,5,True,True,1,
-dev_024,letterhead,text,AU,AUD,%d %B %Y,6,True,True,1,
-dev_025,classic,scanned,DE,EUR,%d.%m.%Y,1,True,True,1,"{""dpi"": 150, ""rotation_deg"": -1.54, ""noise_sigma"": 8.3}"
-dev_026,modern,text,US,USD,"%b %d, %Y",1,True,False,1,
-dev_027,minimal,text,FR,EUR,%d/%m/%Y,7,True,False,1,
-dev_028,letterhead,scanned,FR,EUR,%d/%m/%Y,8,False,True,1,"{""dpi"": 150, ""rotation_deg"": 1.66, ""noise_sigma"": 8.4}"
-dev_029,classic,text,CA,CAD,"%B %d, %Y",4,True,True,1,
-dev_030,modern,text,AU,AUD,%d/%m/%Y,7,True,True,1,
+id,template,kind,profile,currency,date_format,n_items,has_vendor_address,has_due_date,n_tax_lines,scan,tampered,tamper_type
+dev_001,classic,scanned,FR,EUR,%d/%m/%Y,8,True,True,1,"{""dpi"": 150, ""rotation_deg"": 0.67, ""noise_sigma"": 15.2}",False,
+dev_002,modern,text,UK,GBP,%d/%m/%Y,5,True,False,1,,False,
+dev_003,minimal,text,UK,GBP,%d/%m/%Y,5,True,True,1,,False,
+dev_004,letterhead,scanned,US,USD,%m/%d/%Y,4,True,True,1,"{""dpi"": 150, ""rotation_deg"": 0.71, ""noise_sigma"": 8.4}",False,
+dev_005,classic,text,DE,EUR,%d.%m.%Y,5,True,False,1,,False,
+dev_006,modern,text,FR,EUR,%d/%m/%Y,5,True,True,1,,False,
+dev_007,minimal,scanned,CH,CHF,%d.%m.%Y,1,False,True,0,"{""dpi"": 150, ""rotation_deg"": -0.65, ""noise_sigma"": 13.7}",False,
+dev_008,letterhead,text,FR,EUR,%d/%m/%Y,7,True,False,1,,False,
+dev_009,classic,text,US,USD,"%B %d, %Y",3,False,True,1,,False,
+dev_010,modern,scanned,AU,AUD,%d %B %Y,4,True,False,1,"{""dpi"": 150, ""rotation_deg"": 1.33, ""noise_sigma"": 12.8}",False,
+dev_011,minimal,text,IN,INR,%d %b %Y,1,False,True,0,,False,
+dev_012,letterhead,text,US,USD,"%B %d, %Y",8,True,False,1,,False,
+dev_013,classic,scanned,FR,EUR,%d/%m/%Y,5,False,True,0,"{""dpi"": 200, ""rotation_deg"": -1.51, ""noise_sigma"": 16.0}",False,
+dev_014,modern,text,UK,GBP,%d/%m/%Y,6,True,True,1,,False,
+dev_015,minimal,text,CA,CAD,"%B %d, %Y",7,True,True,1,,False,
+dev_016,letterhead,scanned,IN,INR,%d-%m-%Y,1,True,True,0,"{""dpi"": 150, ""rotation_deg"": 1.71, ""noise_sigma"": 15.2}",False,
+dev_017,classic,text,UK,GBP,%d %b %Y,6,True,True,1,,False,
+dev_018,modern,text,UK,GBP,%d/%m/%Y,6,True,True,1,,False,
+dev_019,minimal,scanned,DE,EUR,%d.%m.%Y,6,True,True,0,"{""dpi"": 150, ""rotation_deg"": 1.13, ""noise_sigma"": 15.0}",False,
+dev_020,letterhead,text,AU,AUD,%d %B %Y,8,True,True,1,,False,
+dev_021,classic,text,UK,GBP,%d %B %Y,5,True,True,1,,False,
+dev_022,modern,scanned,US,USD,%m/%d/%Y,8,True,True,1,"{""dpi"": 150, ""rotation_deg"": -1.38, ""noise_sigma"": 13.5}",False,
+dev_023,minimal,text,DE,EUR,%d.%m.%Y,5,True,True,1,,False,
+dev_024,letterhead,text,AU,AUD,%d %B %Y,6,True,True,1,,False,
+dev_025,classic,scanned,DE,EUR,%d.%m.%Y,1,True,True,1,"{""dpi"": 150, ""rotation_deg"": -1.54, ""noise_sigma"": 8.3}",False,
+dev_026,modern,text,US,USD,"%b %d, %Y",1,True,False,1,,False,
+dev_027,minimal,text,FR,EUR,%d/%m/%Y,7,True,False,1,,False,
+dev_028,letterhead,scanned,FR,EUR,%d/%m/%Y,8,False,True,1,"{""dpi"": 150, ""rotation_deg"": 1.66, ""noise_sigma"": 8.4}",False,
+dev_029,classic,text,CA,CAD,"%B %d, %Y",4,True,True,1,,False,
+dev_030,modern,text,AU,AUD,%d/%m/%Y,7,True,True,1,,False,
+dev_031,minimal,text,AU,AUD,%d %B %Y,5,True,True,0,,True,items_vs_subtotal
+dev_032,letterhead,scanned,FR,EUR,%d/%m/%Y,4,True,True,1,"{""dpi"": 120, ""rotation_deg"": 0.73, ""noise_sigma"": 13.2}",True,subtotal_tax_total
+dev_033,classic,text,IN,INR,%d %b %Y,7,True,True,2,,True,items_vs_subtotal

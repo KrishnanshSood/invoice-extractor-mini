@@ -979,7 +979,31 @@ def scan_pdf(src: Path, dst: Path, rng: random.Random) -> dict:
     return {"dpi": dpi, "rotation_deg": round(angle, 2), "noise_sigma": round(noise, 1)}
 
 
-def generate(split: str, out: Path, n: int, n_scanned: int, seed: int) -> None:
+TAMPER_TYPES = ("items_vs_subtotal", "subtotal_tax_total")
+
+
+def tamper(inv: Invoice, kind: str, rng: random.Random) -> None:
+    """Make the printed amounts inconsistent, the way an altered invoice would be.
+
+    items_vs_subtotal: subtotal and total are both inflated by the same amount,
+        so subtotal + tax = total still holds but the line items no longer sum
+        to the subtotal.
+    subtotal_tax_total: only the total is inflated, so subtotal + tax != total.
+
+    Ground truth records the amounts as printed: a correct extraction copies
+    them, and it is the arithmetic check's job to notice they do not add up.
+    """
+    delta = Decimal(rng.choice(["100.00", "250.00", "1000.00", "1500.00", "90.00", "4000.00"]))
+    if kind == "items_vs_subtotal":
+        inv.subtotal += delta
+        inv.total += delta
+    elif kind == "subtotal_tax_total":
+        inv.total += delta
+    else:
+        raise ValueError(kind)
+
+
+def generate(split: str, out: Path, n: int, n_scanned: int, seed: int, n_tampered: int = 0) -> None:
     out.mkdir(parents=True, exist_ok=True)
     rng = random.Random(seed)
     fakers = {}
@@ -991,11 +1015,21 @@ def generate(split: str, out: Path, n: int, n_scanned: int, seed: int) -> None:
     # Scanned documents are spread evenly over the templates.
     scanned_idx = set(range(0, n, max(1, n // n_scanned))[:n_scanned]) if n_scanned else set()
 
+    # Tampered invoices are appended after the first n, so adding them does not
+    # change the random sequence (or the files) of invoices 1..n. The middle
+    # tampered document is scanned, the others are text PDFs.
+    tampered_idx = {n + k: TAMPER_TYPES[k % len(TAMPER_TYPES)] for k in range(n_tampered)}
+    if n_tampered:
+        scanned_idx.add(n + n_tampered // 2)
+
     manifest = []
-    for i in range(n):
+    for i in range(n + n_tampered):
         inv_id = f"{split}_{i + 1:03d}"
         template = templates[i % len(templates)]
         inv = make_invoice(inv_id, template, rng, fakers)
+        tamper_type = tampered_idx.get(i, "")
+        if tamper_type:
+            tamper(inv, tamper_type, rng)
         truth = inv.truth()
         pdf_path = out / f"{inv_id}.pdf"
         scanned = i in scanned_idx
@@ -1023,13 +1057,18 @@ def generate(split: str, out: Path, n: int, n_scanned: int, seed: int) -> None:
                 "has_due_date": inv.due_date is not None,
                 "n_tax_lines": len(inv.taxes),
                 "scan": json.dumps(scan_info) if scan_info else "",
+                "tampered": bool(tamper_type),
+                "tamper_type": tamper_type,
             }
         )
     with open(out / "manifest.csv", "w", newline="", encoding="utf-8") as fh:
         writer = csv.DictWriter(fh, fieldnames=list(manifest[0]))
         writer.writeheader()
         writer.writerows(manifest)
-    print(f"Wrote {n} invoices ({len(scanned_idx)} scanned) to {out}")
+    print(
+        f"Wrote {n + n_tampered} invoices ({len(scanned_idx)} scanned, "
+        f"{n_tampered} tampered) to {out}"
+    )
 
 
 def main() -> int:
@@ -1038,10 +1077,11 @@ def main() -> int:
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--n", type=int, default=30)
     ap.add_argument("--scanned", type=int, default=10, help="how many documents to 'scan'")
+    ap.add_argument("--tampered", type=int, default=3, help="extra invoices with bad arithmetic")
     ap.add_argument("--seed", type=int, default=None, help="default: 101 for dev, 202 for test")
     args = ap.parse_args()
     seed = args.seed if args.seed is not None else {"dev": 101, "test": 202}[args.split]
-    generate(args.split, args.out, args.n, args.scanned, seed)
+    generate(args.split, args.out, args.n, args.scanned, seed, args.tampered)
     return 0
 
 
