@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Dominguez, Park and Francis",
+  "vendor_address": "3011 Jones Center Suite 658, Jamesview, WY 03436",
+  "invoice_number": "BL38382",
+  "invoice_date": "2024-10-23",
+  "due_date": "2024-11-06",
+  "line_items": [
+    {
+      "description": "Emergency call-out for server room power fault outside business hours, engineer time and parts",
+      "quantity": "10",
+      "unit_price": "836.99",
+      "total": "8369.90"
+    },
+    {
+      "description": "Bookkeeping",
+      "quantity": "24",
+      "unit_price": "2012.86",
+      "total": "48308.64"
+    },
+    {
+      "description": "Payroll processing",
+      "quantity": "2",
+      "unit_price": "1878.79",
+      "total": "3757.58"
+    },
+    {
+      "description": "Cloud hosting (monthly)",
+      "quantity": "7.5",
+      "unit_price": "2428.00",
+      "total": "18210.00"
+    },
+    {
+      "description": "Cloud hosting (monthly) - phase 5",
+      "quantity": "24",
+      "unit_price": "2488.95",
+      "total": "59734.80"
+    },
+    {
+      "description": "Migration of legacy customer database to managed cloud instance with validation scripts and rollback plan",
+      "quantity": "3.75",
+      "unit_price": "2197.45",
+      "total": "8240.44"
+    },
+    {
+      "description": "SSL certificate",
+      "quantity": "4",
+      "unit_price": "1184.60",
+      "total": "4738.40"
+    }
+  ],
+  "subtotal": "155359.76",
+  "tax": "12487.18",
+  "total": "167846.94",
+  "currency": "USD"
+}

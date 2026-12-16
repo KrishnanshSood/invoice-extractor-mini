@@ -1,0 +1,25 @@
+{
+  "vendor_name": "Seguin",
+  "vendor_address": "12, boulevard de Bourgeois, 97670 Leblanc",
+  "invoice_number": "2025/366",
+  "invoice_date": "2025-11-03",
+  "due_date": "2025-12-03",
+  "line_items": [
+    {
+      "description": "Office chair",
+      "quantity": "1",
+      "unit_price": "960.98",
+      "total": "960.98"
+    },
+    {
+      "description": "Security review",
+      "quantity": "1",
+      "unit_price": "2323.00",
+      "total": "2323.00"
+    }
+  ],
+  "subtotal": "3283.98",
+  "tax": null,
+  "total": "3373.98",
+  "currency": "EUR"
+}
