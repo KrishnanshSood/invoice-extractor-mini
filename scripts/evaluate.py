@@ -51,7 +51,18 @@ def load_scores(split: str, run: Path):
             (data / f"{row['id']}.truth.json").read_text(encoding="utf-8")
         )
         output = json.loads(out_path.read_text(encoding="utf-8"))
-        scores.append(score_invoice(row["id"], row["kind"], output, truth))
+        src_path = run / f"{row['id']}.source.txt"
+        source = src_path.read_text(encoding="utf-8") if src_path.exists() else None
+        scores.append(
+            score_invoice(
+                row["id"],
+                row["kind"],
+                output,
+                truth,
+                tamper_type=row.get("tamper_type", ""),
+                source=source,
+            )
+        )
     if missing:
         raise SystemExit(f"Run {run} is missing outputs for: {', '.join(missing)}")
     return scores
@@ -87,7 +98,8 @@ def render_report(split: str, run: Path, metrics: dict, scores, run_info: dict) 
         lines.append(f"- Test set digest verified: `{metrics['test_set_sha256']}`")
     lines += [
         f"- Invoices: {g['all']['n_invoices']} ({g['text']['n_invoices']} text PDF, "
-        f"{g['scanned']['n_invoices']} scanned)",
+        f"{g['scanned']['n_invoices']} scanned; {g['all']['tampering']['n_tampered']} of them "
+        f"tampered)",
         f"- Processing errors (no output): {g['all']['processing_errors']}",
         "",
         "Rates show k/n and a 95% Wilson confidence interval in brackets.",
@@ -167,10 +179,28 @@ def render_report(split: str, run: Path, metrics: dict, scores, run_info: dict) 
         f"- Of the fields zeroed by grounding: {gr['zeroed_fields_that_were_wrong']} had a wrong "
         f"value, {gr['zeroed_fields_that_were_correct']} had a correct value",
         f"- By field: {', '.join(f'{k} {v}' for k, v in gr['by_field'].items()) or 'none'}",
+        f"- For comparison, a strict raw exact-substring test (no normalisation) would reject "
+        f"{gr['strict_exact_substring']['quotes_not_found']}/"
+        f"{gr['strict_exact_substring']['quotes_checked']} quotes",
         f"- Text PDF: {g['text']['grounding']['quotes_not_found']}/"
         f"{g['text']['grounding']['quotes_checked']} not found; scanned: "
         f"{g['scanned']['grounding']['quotes_not_found']}/"
         f"{g['scanned']['grounding']['quotes_checked']} not found",
+        "",
+        "## Tampered invoices (planted arithmetic inconsistencies)",
+        "",
+        "| Group | Tampered | Flagged by arithmetic check | Sent to human at 0.7 | "
+        "at 0.8 | at 0.9 | Clean invoices wrongly flagged |",
+        "|---|---|---|---|---|---|---|",
+    ]
+    for name, _ in GROUPS:
+        tp = g[name]["tampering"]
+        lines.append(
+            f"| {name} | {tp['n_tampered']} | {pct(tp['flagged_by_arithmetic_check'], ci=False)} | "
+            + " | ".join(pct(tp["sent_to_human"][str(t)], ci=False) for t in THRESHOLDS)
+            + f" | {pct(tp['clean_invoices_flagged'], ci=False)} |"
+        )
+    lines += [
         "",
         f"Mean processing time: {g['all']['mean_seconds_per_invoice']:.1f} s per invoice "
         f"(text {g['text']['mean_seconds_per_invoice'] or 0:.1f} s, scanned "

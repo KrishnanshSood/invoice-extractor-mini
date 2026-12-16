@@ -121,3 +121,20 @@ def test_wilson_interval():
     lo, hi = wilson(28, 30)
     assert 0.77 < lo < 0.80 and 0.97 < hi < 0.99
     assert wilson(0, 0) is None
+
+
+def test_tampering_and_strict_grounding_metrics():
+    out = _output(TRUTH, {})
+    out["arithmetic_problems"] = ["subtotal 1 + tax 0 != total 2"]
+    flagged = score_invoice(
+        "t", "text", out, TRUTH, tamper_type="subtotal_tax_total", source="no quotes here"
+    )
+    clean = score_invoice("c", "text", _output(TRUTH, {}), TRUTH, source="q q")
+    m = aggregate([flagged, clean])
+    assert m["tampering"]["n_tampered"] == 1
+    assert m["tampering"]["flagged_by_arithmetic_check"]["k"] == 1
+    assert m["tampering"]["clean_invoices_flagged"]["k"] == 0
+    assert m["tampering"]["sent_to_human"]["0.9"]["k"] == 0  # all confidences 1.0
+    # quotes "q" are exact substrings of the clean source but not the other one
+    strict = m["grounding"]["strict_exact_substring"]
+    assert strict["quotes_not_found"] == 0  # grounded flag absent in _output -> not checked

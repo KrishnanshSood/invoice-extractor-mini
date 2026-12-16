@@ -187,6 +187,14 @@ class InvoiceScore:
     grounding_failed: int = 0
     grounding_failed_fields: list[str] = field(default_factory=list)
     seconds: float = 0.0
+    tamper_type: str = ""  # planted arithmetic inconsistency, from the manifest
+    arithmetic_flag: bool = False  # pipeline said the amounts do not add up
+    strict_checked: int = 0  # quotes checked by grounding ...
+    strict_failed: int = 0  # ... that are not a raw, exact substring of the source
+
+    @property
+    def tampered(self) -> bool:
+        return bool(self.tamper_type)
 
     @property
     def all_correct(self) -> bool:
@@ -209,7 +217,30 @@ def _display(name: str, inv: ExtractedInvoice) -> str:
     return None if v is None else str(v)
 
 
-def score_invoice(inv_id: str, kind: str, output: dict, truth: ExtractedInvoice) -> InvoiceScore:
+def score_invoice(
+    inv_id: str,
+    kind: str,
+    output: dict,
+    truth: ExtractedInvoice,
+    tamper_type: str = "",
+    source: str | None = None,
+) -> InvoiceScore:
+    score = _score_fields(inv_id, kind, output, truth)
+    score.tamper_type = tamper_type
+    score.arithmetic_flag = bool(output.get("arithmetic_problems"))
+    if source is not None and output.get("result"):
+        # The pipeline grounds quotes with a normalised match. Also count how
+        # many would fail a strict, raw exact-substring test.
+        for c in output["result"]["confidences"]:
+            if c.get("grounded") is None:
+                continue
+            score.strict_checked += 1
+            quote = c.get("supporting_quote") or ""
+            score.strict_failed += not (quote and quote in source)
+    return score
+
+
+def _score_fields(inv_id: str, kind: str, output: dict, truth: ExtractedInvoice) -> InvoiceScore:
     """`output` is a batch.py JSON (InvoiceResult) as a dict."""
     result = output.get("result")
     error = output.get("error")
@@ -327,6 +358,38 @@ def aggregate(scores: list[InvoiceScore], thresholds=THRESHOLDS) -> dict:
     ungrounded = [f for f in all_fields if f.grounded is False]
     out["grounding"]["zeroed_fields_that_were_wrong"] = sum(1 for f in ungrounded if not f.correct)
     out["grounding"]["zeroed_fields_that_were_correct"] = sum(1 for f in ungrounded if f.correct)
+    strict_checked = sum(s.strict_checked for s in scores)
+    strict_failed = sum(s.strict_failed for s in scores)
+    out["grounding"]["strict_exact_substring"] = {
+        "quotes_checked": strict_checked,
+        "quotes_not_found": strict_failed,
+        "rate": (strict_failed / strict_checked) if strict_checked else None,
+    }
+
+    tampered = [s for s in scores if s.tampered]
+    clean = [s for s in scores if not s.tampered and not s.error]
+    out["tampering"] = {
+        "n_tampered": len(tampered),
+        "flagged_by_arithmetic_check": rate(
+            sum(s.arithmetic_flag for s in tampered), len(tampered)
+        ),
+        "clean_invoices_flagged": rate(sum(s.arithmetic_flag for s in clean), len(clean)),
+        "sent_to_human": {
+            str(t): rate(sum(not s.auto_approved(t) for s in tampered), len(tampered))
+            for t in thresholds
+        },
+        "by_invoice": [
+            {
+                "id": s.id,
+                "kind": s.kind,
+                "tamper_type": s.tamper_type,
+                "arithmetic_flag": s.arithmetic_flag,
+                "min_confidence": s.min_confidence,
+                "error": s.error,
+            }
+            for s in tampered
+        ],
+    }
     out["mean_seconds_per_invoice"] = (sum(s.seconds for s in scores) / n) if n else None
     return out
 
