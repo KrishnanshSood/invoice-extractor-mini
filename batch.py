@@ -10,7 +10,8 @@ For each <name>.pdf this writes:
     <out>/<name>.source.txt    the text the models saw (text layer or OCR)
 and one <out>/summary.csv with:
     file, path_taken, overall_confidence, routed_to_human, seconds,
-    grounding_checked, grounding_failed, checks_failed, error
+    grounding_checked, grounding_failed, checks_failed,
+    arithmetic_flag (amounts on the document do not add up), error
 
 --resume skips PDFs that already have a JSON in <out>.
 """
@@ -36,6 +37,7 @@ SUMMARY_FIELDS = [
     "grounding_checked",
     "grounding_failed",
     "checks_failed",
+    "arithmetic_flag",
     "error",
 ]
 
@@ -50,6 +52,7 @@ def summary_row(r: InvoiceResult) -> dict:
         "grounding_checked": r.grounding.checked,
         "grounding_failed": r.grounding.failed,
         "checks_failed": ";".join(r.checks_failed_fields),
+        "arithmetic_flag": "yes" if r.arithmetic_problems else "no",
         "error": r.error or "",
     }
 

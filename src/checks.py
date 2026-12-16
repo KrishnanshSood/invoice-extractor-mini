@@ -150,8 +150,12 @@ def normalise_dates(inv: ExtractedInvoice, source: str) -> tuple[ExtractedInvoic
 # --------------------------------------------------------------------------
 
 
-def run_checks(inv: ExtractedInvoice, source: str) -> dict[str, list[str]]:
-    """field name -> list of failed checks."""
+def arithmetic_checks(inv: ExtractedInvoice) -> dict[str, list[str]]:
+    """field name -> arithmetic inconsistencies in the extracted amounts.
+
+    On an invoice whose amounts were copied correctly, any failure here means
+    the document itself does not add up (an error or an altered invoice).
+    """
     problems: dict[str, list[str]] = {}
 
     def flag(field: str, msg: str) -> None:
@@ -178,6 +182,23 @@ def run_checks(inv: ExtractedInvoice, source: str) -> dict[str, list[str]]:
         msg = f"subtotal {inv.subtotal} + tax {tax} != total {inv.total}"
         for f in ("subtotal", "tax", "total"):
             flag(f, msg)
+    return problems
+
+
+def arithmetic_problems(inv: ExtractedInvoice) -> list[str]:
+    """Distinct arithmetic inconsistencies, in order."""
+    seen: list[str] = []
+    for msgs in arithmetic_checks(inv).values():
+        seen += [m for m in msgs if m not in seen]
+    return seen
+
+
+def run_checks(inv: ExtractedInvoice, source: str) -> dict[str, list[str]]:
+    """field name -> list of failed checks (arithmetic, presence, dates)."""
+    problems = arithmetic_checks(inv)
+
+    def flag(field: str, msg: str) -> None:
+        problems.setdefault(field, []).append(msg)
 
     numbers = source_numbers(source)
     for f in ("subtotal", "total"):

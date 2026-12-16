@@ -20,6 +20,7 @@ from pathlib import Path
 from pydantic import BaseModel
 
 from src.checks import apply_checks, normalise_dates
+from src.checks import arithmetic_problems as find_arithmetic_problems
 from src.extractor import extract_invoice
 from src.grounding import apply_grounding
 from src.pdf_utils import extract_text
@@ -47,6 +48,8 @@ class InvoiceResult(BaseModel):
     grounding: GroundingSummary = GroundingSummary()
     date_corrections: list[str] = []
     checks_failed_fields: list[str] = []
+    # Amounts on the document do not add up (possible error or tampering).
+    arithmetic_problems: list[str] = []
     error: str | None = None
     result: VerifiedInvoice | None = None
 
@@ -100,6 +103,7 @@ def process_invoice(
             grounding=grounding_summary(verified),
             date_corrections=date_notes,
             checks_failed_fields=[c.field_name for c in verified.confidences if c.check_failures],
+            arithmetic_problems=find_arithmetic_problems(verified.invoice),
             result=verified,
         ),
         source,
