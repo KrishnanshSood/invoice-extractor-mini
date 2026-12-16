@@ -20,7 +20,7 @@ Design choices:
 3. Exit codes matter. 0 for success, 1 for any failure. If anyone scripts
    against this tool, they need exit codes to work.
 
-4. NO API KEY CHECK. Unlike the OpenAI version, Ollama runs locally — there
+4. NO API KEY CHECK. Unlike the OpenAI version, Ollama runs locally: there
    is no key. We do verify the Ollama server is reachable before running,
    so we fail fast with a clear error instead of hanging on a bad connection.
 """

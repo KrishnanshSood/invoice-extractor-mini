@@ -24,7 +24,7 @@ Design choices to defend in an interview:
 
 4. OLLAMA'S `format="json"` MODE. Ollama supports a JSON-output mode similar
    to OpenAI's `response_format={"type": "json_object"}`. It forces the model
-   to produce parseable JSON. This is essential — without it, Llama 3 frequently
+   to produce parseable JSON. This is essential: without it, Llama 3 frequently
    wraps JSON in markdown fences (```json ... ```) and breaks parsing.
 
 5. LOW TEMPERATURE (0.0). For structured extraction we want deterministic

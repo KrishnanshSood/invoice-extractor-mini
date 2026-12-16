@@ -59,7 +59,7 @@ class LineItem(BaseModel):
 
 class ExtractedInvoice(BaseModel):
     """
-    Raw output from the Extractor agent. No confidences yet — those are added
+    Raw output from the Extractor agent. No confidences yet: those are added
     by the Verifier in a separate pass.
     """
 

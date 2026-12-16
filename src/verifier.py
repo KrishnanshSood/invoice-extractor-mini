@@ -15,18 +15,18 @@ Design choices to defend in an interview:
 2. GROUNDING VIA QUOTES. The verifier doesn't just score each field; it must
    return the exact supporting quote from the source text. This forces the
    LLM to find evidence rather than hallucinate a confidence. If the quote
-   isn't actually in the source text, the confidence is fake — and we can
+   isn't actually in the source text, the confidence is fake: and we can
    detect this with a substring check (TODO in v2).
 
 3. SEPARATE LLM CALL. Yes, two passes cost more compute. But:
-   - The extractor doesn't see its own output as "ground truth" — bias risk.
+   - The extractor doesn't see its own output as "ground truth": bias risk.
    - The verifier gets to focus only on supporting evidence.
    - We can swap models per agent without changing the architecture.
 
 4. AGGREGATE CONFIDENCE = MIN, not MEAN. If even ONE field is wrong on an
    invoice, the whole invoice is wrong from a payment perspective. We use
    min() rather than mean() so a single low-confidence field drags the
-   overall score down. Domain-specific choice — for, say, review summarization,
+   overall score down. Domain-specific choice: for, say, review summarization,
    mean would be correct.
 
 NOTE: Make sure Ollama is running locally:
