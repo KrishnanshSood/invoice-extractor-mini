@@ -3,8 +3,11 @@ from decimal import Decimal
 
 from src.checks import (
     CHECK_CAP,
+    absent_field_support,
+    all_dates,
     apply_checks,
     day_first,
+    in_customer_block,
     normalise_dates,
     run_checks,
     source_numbers,
@@ -138,3 +141,24 @@ def test_bad_line_does_not_blame_correct_subtotal():
     )
     problems = run_checks(bad, SOURCE)
     assert "line_items" in problems and "subtotal" not in problems
+
+
+def test_vendor_taken_from_customer_block_is_flagged():
+    src = "Brown   Group   Invoice\nBILLED TO   INVOICE NUMBER\nEvans Ltd   RE-99770\n" + SOURCE
+    assert "vendor_name" in run_checks(inv(vendor_name="Evans Ltd"), src)
+    assert "vendor_name" not in run_checks(inv(vendor_name="Brown Group"), src)
+    minimal = "To:   Rodriguez SAS\n44 rue Leger\nFrom: Lucas SARL\n76 rue de Vallet"
+    assert not in_customer_block("Lucas SARL", minimal)
+    assert in_customer_block("Rodriguez SAS", minimal)
+
+
+def test_absent_field_support():
+    no_tax_no_due = "Lucas SARL\nIssued : 05/09/2025\nSubtotal 14 109,78\nTotal 14 109,78"
+    v = inv(tax=None, due_date=None, total=Decimal("14109.78"))
+    support = absent_field_support(v, no_tax_no_due)
+    assert set(support) == {"tax", "due_date"}
+    assert absent_field_support(v, SOURCE) == {}  # TVA printed, second date printed
+    assert all_dates("Due 20 Oct 2025 and March 3, 2024", True) == {
+        date(2025, 10, 20),
+        date(2024, 3, 3),
+    }

@@ -52,7 +52,7 @@ be part of a number (for example "1 249,89" is one amount).
 Field rules:
 - vendor_name / vendor_address: the business that ISSUED the invoice (the
   seller), never the customer under "Bill to", "Billed to", "Invoiced to",
-  "To", "Customer" or "Prepared for". vendor_address is the seller's full
+  "To" or "Customer". vendor_address is the seller's full
   postal address with every line (street, town/city, postcode), joined with
   ", ". Phone numbers and e-mail addresses are not part of the address. If the
   seller's postal address is not printed, use null.

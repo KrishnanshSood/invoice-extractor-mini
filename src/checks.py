@@ -11,6 +11,12 @@ redundancy, so we check it directly:
                as a number somewhere in the source text (any common
                thousands/decimal convention).
   dates        the extracted date must be printed in the source.
+  parties      the vendor name/address must not sit under a customer label
+               ("Bill to", "Customer", ...).
+
+A null tax or due date whose absence the text confirms (no tax keyword at
+all; no date other than the invoice date) is raised to ABSENT_CONFIDENCE,
+because the LLM verifier tends to score a correctly empty field as 0.
 
 A failed check caps the confidence of the fields involved at CHECK_CAP, which
 is below every auto-approval threshold, and is recorded on the field.
@@ -214,11 +220,101 @@ def run_checks(inv: ExtractedInvoice, source: str) -> dict[str, list[str]]:
         d = getattr(inv, f)
         if d is not None and not date_in_source(d, source, dayfirst):
             flag(f, f"{d} is not printed in the source")
+    for f in ("vendor_name", "vendor_address"):
+        if in_customer_block(getattr(inv, f), source):
+            flag(f, f"{f} appears under a customer label (bill to / customer); likely the buyer")
     return problems
+
+
+# --------------------------------------------------------------------------
+# Seller vs customer, and correctly absent fields
+# --------------------------------------------------------------------------
+
+# Generic invoice vocabulary only (deliberately not tuned to specific layouts).
+_CUSTOMER_LABEL = re.compile(
+    r"\b(bill(?:ed)?\s*to|ship\s*to|invoiced\s*to|sold\s*to|customer)\b|^\s*to\s*:",
+    re.IGNORECASE,
+)
+_FROM_LABEL = re.compile(r"\b(from|supplier|seller|vendor)\b", re.IGNORECASE)
+_TAX_WORDS = re.compile(r"\b(tax|vat|gst|hst|pst|mwst|tva|iva|cgst|sgst|igst)\b", re.IGNORECASE)
+_MONTHS = (
+    "january|february|march|april|may|june|july|august|september|october|november|december|"
+    "jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec"
+)
+_TEXT_DATE_DMY = re.compile(rf"(?<!\d)(\d{{1,2}})\s+({_MONTHS})\.?\s+(\d{{4}})", re.IGNORECASE)
+_TEXT_DATE_MDY = re.compile(rf"\b({_MONTHS})\.?\s+(\d{{1,2}}),?\s+(\d{{4}})", re.IGNORECASE)
+CUSTOMER_BLOCK_LINES = 4
+ABSENT_CONFIDENCE = 0.9
+
+
+def _squash(text: str) -> str:
+    return re.sub(r"\s+", "", text.casefold())
+
+
+def customer_blocks(source: str) -> list[str]:
+    """Text following customer labels ("Bill to", "Customer", ...).
+
+    A block is the rest of the label's line plus the next few lines, stopping
+    early at a seller label ("From", "Supplier").
+    """
+    lines = source.splitlines()
+    blocks = []
+    for i, line in enumerate(lines):
+        m = _CUSTOMER_LABEL.search(line)
+        if not m:
+            continue
+        block = [line[m.end() :]]
+        for nxt in lines[i + 1 : i + 1 + CUSTOMER_BLOCK_LINES]:
+            if _FROM_LABEL.search(nxt):
+                break
+            block.append(nxt)
+        blocks.append("\n".join(block))
+    return blocks
+
+
+def in_customer_block(value: str | None, source: str) -> bool:
+    if not value:
+        return False
+    first = _squash(value.split(",")[0])
+    if len(first) < 4:
+        return False
+    return any(first in _squash(b) for b in customer_blocks(source))
+
+
+def _month_number(name: str) -> int:
+    return [m[:3] for m in _MONTHS.split("|")[:12]].index(name[:3].lower()) + 1
+
+
+def all_dates(source: str, dayfirst: bool) -> set[date]:
+    found = _numeric_dates(source, dayfirst)
+    for d, mon, y in _TEXT_DATE_DMY.findall(source):
+        try:
+            found.add(date(int(y), _month_number(mon), int(d)))
+        except ValueError:
+            pass
+    for mon, d, y in _TEXT_DATE_MDY.findall(source):
+        try:
+            found.add(date(int(y), _month_number(mon), int(d)))
+        except ValueError:
+            pass
+    return found
+
+
+def absent_field_support(inv: ExtractedInvoice, source: str) -> dict[str, str]:
+    """Null fields whose absence the source text confirms deterministically."""
+    support = {}
+    if inv.tax is None and not _TAX_WORDS.search(source):
+        support["tax"] = "no tax line or tax keyword anywhere in the source"
+    if inv.due_date is None:
+        dates = all_dates(source, day_first(source, inv.currency))
+        if dates <= {inv.invoice_date}:
+            support["due_date"] = "the only date printed is the invoice date"
+    return support
 
 
 def apply_checks(verified: VerifiedInvoice, source: str) -> VerifiedInvoice:
     problems = run_checks(verified.invoice, source)
+    absent = absent_field_support(verified.invoice, source)
     updated = []
     for conf in verified.confidences:
         conf = conf.model_copy()
@@ -228,6 +324,10 @@ def apply_checks(verified: VerifiedInvoice, source: str) -> VerifiedInvoice:
                 if conf.original_confidence is None:
                     conf.original_confidence = conf.confidence
                 conf.confidence = CHECK_CAP
+        elif conf.field_name in absent and conf.confidence < ABSENT_CONFIDENCE:
+            conf.original_confidence = conf.confidence
+            conf.confidence = ABSENT_CONFIDENCE
+            conf.reason = f"{conf.reason} [absence confirmed: {absent[conf.field_name]}]"
         updated.append(conf)
     overall = min((c.confidence for c in updated), default=0.0)
     return verified.model_copy(update={"confidences": updated, "overall_confidence": overall})
