@@ -127,6 +127,8 @@ python extract.py invoice.pdf -o result.json          # one invoice
 python batch.py path/to/folder --out runs/my_batch    # one JSON per invoice + summary.csv
 ```
 
+Example input and output: `samples/sample_invoice_6.pdf` and `samples/output/sample_invoice_6.json` (the output was produced by an earlier version of the pipeline, so it lacks the routing and quote-check fields).
+
 `summary.csv` has one row per invoice with these columns:
 
 - file

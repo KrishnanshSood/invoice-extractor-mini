@@ -16,7 +16,7 @@ Design choices to defend in an interview:
    return the exact supporting quote from the source text. This forces the
    LLM to find evidence rather than hallucinate a confidence. If the quote
    isn't actually in the source text, the confidence is fake: and we can
-   detect this with a substring check (TODO in v2).
+   detect this with a substring check, implemented in src/grounding.py.
 
 3. SEPARATE LLM CALL. Yes, two passes cost more compute. But:
    - The extractor doesn't see its own output as "ground truth": bias risk.
